@@ -131,8 +131,8 @@
   "coteModele": 4.85,
   "probaModele": 0.2061,
   "mise": 0.2041,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2041
  },
  {
   "idEvent": "2508823",
@@ -146,6 +146,36 @@
   "coteModele": 4.6,
   "probaModele": 0.2172,
   "mise": 0.1923,
+  "statut": "perdu",
+  "gain": -0.1923
+ },
+ {
+  "idEvent": "2540001",
+  "date": "2026-11-29",
+  "ligue": "Super League",
+  "equipeDomicile": "Atromitos",
+  "equipeExterieur": "Panathinaikos",
+  "issue": "domicile",
+  "coteBookmaker": 6.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.84,
+  "probaModele": 0.1713,
+  "mise": 0.1667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2398987",
+  "date": "2026-11-29",
+  "ligue": "Allsvenskan",
+  "equipeDomicile": "Halmstad",
+  "equipeExterieur": "Mjällby",
+  "issue": "exterieure",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 3.3,
+  "probaModele": 0.3028,
+  "mise": 0.2174,
   "statut": "en_attente",
   "gain": null
  }

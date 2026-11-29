@@ -13,5 +13,20 @@
   "mise": 0.1724,
   "statut": "gagne",
   "gain": 0.8275
+ },
+ {
+  "idEvent": "2398987",
+  "date": "2026-11-29",
+  "ligue": "Allsvenskan",
+  "equipeDomicile": "Halmstad",
+  "equipeExterieur": "Mjällby",
+  "issue": "exterieure",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 2.55,
+  "probaModele": 0.3921,
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

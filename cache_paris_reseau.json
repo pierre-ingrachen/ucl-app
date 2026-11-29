@@ -2300,8 +2300,8 @@
    1.43
   ],
   "mise": 0.2439,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2439
  },
  {
   "idEvent": "2489564",
@@ -2318,8 +2318,8 @@
    0.91
   ],
   "mise": 0.0952,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0952
  },
  {
   "idEvent": "2506300",
@@ -2336,8 +2336,8 @@
    1.45
   ],
   "mise": 0.2326,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2326
  },
  {
   "idEvent": "2506308",
@@ -2354,8 +2354,8 @@
    1.6
   ],
   "mise": 0.1818,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1818
  },
  {
   "idEvent": "2482263",
@@ -2372,8 +2372,8 @@
    0.98
   ],
   "mise": 0.125,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.125
  },
  {
   "idEvent": "2508823",
@@ -2390,8 +2390,8 @@
    1.07
   ],
   "mise": 0.1923,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1923
  },
  {
   "idEvent": "2508825",
@@ -2408,8 +2408,8 @@
    1.82
   ],
   "mise": 0.1481,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1481
  },
  {
   "idEvent": "2399207",
@@ -2426,8 +2426,8 @@
    0.89
   ],
   "mise": 0.0741,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0741
  },
  {
   "idEvent": "2494498",
@@ -2444,6 +2444,168 @@
    1.2
   ],
   "mise": 0.1299,
+  "statut": "perdu",
+  "gain": -0.1299
+ },
+ {
+  "idEvent": "2489183",
+  "date": "2026-11-29",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "PEC Zwolle",
+  "equipeExterieur": "AZ Alkmaar",
+  "issue": "domicile",
+  "coteBookmaker": 4.5,
+  "bookmaker": "Winamax",
+  "coteModele": 3.06,
+  "butsAttendus": [
+   1.35,
+   1.57
+  ],
+  "mise": 0.2222,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2496806",
+  "date": "2026-11-29",
+  "ligue": "Pro League",
+  "equipeDomicile": "Union Saint-Gilloise",
+  "equipeExterieur": "Gent",
+  "issue": "exterieure",
+  "coteBookmaker": 5.2,
+  "bookmaker": "Winamax",
+  "coteModele": 3.88,
+  "butsAttendus": [
+   1.72,
+   1.16
+  ],
+  "mise": 0.1923,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494113",
+  "date": "2026-11-29",
+  "ligue": "Premier League",
+  "equipeDomicile": "Everton",
+  "equipeExterieur": "Liverpool",
+  "issue": "domicile",
+  "coteBookmaker": 4.1,
+  "bookmaker": "Winamax",
+  "coteModele": 3.18,
+  "butsAttendus": [
+   1.22,
+   1.47
+  ],
+  "mise": 0.2439,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506306",
+  "date": "2026-11-29",
+  "ligue": "La Liga",
+  "equipeDomicile": "Deportivo de A Coruña",
+  "equipeExterieur": "Barcelona",
+  "issue": "domicile",
+  "coteBookmaker": 8.75,
+  "bookmaker": "Winamax",
+  "coteModele": 4.68,
+  "butsAttendus": [
+   1.03,
+   1.81
+  ],
+  "mise": 0.1143,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527833",
+  "date": "2026-11-29",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Fenerbahçe",
+  "equipeExterieur": "Erzurumspor",
+  "issue": "exterieure",
+  "coteBookmaker": 9.0,
+  "bookmaker": "Winamax",
+  "coteModele": 6.2,
+  "butsAttendus": [
+   2.06,
+   0.93
+  ],
+  "mise": 0.1111,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527838",
+  "date": "2026-11-29",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Eyüpspor",
+  "equipeExterieur": "İstanbul Başakşehir",
+  "issue": "domicile",
+  "coteBookmaker": 6.25,
+  "bookmaker": "Winamax",
+  "coteModele": 3.76,
+  "butsAttendus": [
+   1.1,
+   1.57
+  ],
+  "mise": 0.16,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2540001",
+  "date": "2026-11-29",
+  "ligue": "Super League",
+  "equipeDomicile": "Atromitos",
+  "equipeExterieur": "Panathinaikos",
+  "issue": "domicile",
+  "coteBookmaker": 6.0,
+  "bookmaker": "Winamax",
+  "coteModele": 4.51,
+  "butsAttendus": [
+   1.06,
+   1.8
+  ],
+  "mise": 0.1667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2398987",
+  "date": "2026-11-29",
+  "ligue": "Allsvenskan",
+  "equipeDomicile": "Halmstad",
+  "equipeExterieur": "Mjällby",
+  "issue": "exterieure",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 3.0,
+  "butsAttendus": [
+   1.36,
+   1.22
+  ],
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2398990",
+  "date": "2026-11-29",
+  "ligue": "Allsvenskan",
+  "equipeDomicile": "Västerås",
+  "equipeExterieur": "Hammarby",
+  "issue": "domicile",
+  "coteBookmaker": 7.5,
+  "bookmaker": "Winamax",
+  "coteModele": 4.08,
+  "butsAttendus": [
+   1.07,
+   1.66
+  ],
+  "mise": 0.1333,
   "statut": "en_attente",
   "gain": null
  }
