@@ -2462,8 +2462,8 @@
    1.57
   ],
   "mise": 0.2222,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2222
  },
  {
   "idEvent": "2496806",
@@ -2480,8 +2480,8 @@
    1.16
   ],
   "mise": 0.1923,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1923
  },
  {
   "idEvent": "2494113",
@@ -2498,8 +2498,8 @@
    1.47
   ],
   "mise": 0.2439,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2439
  },
  {
   "idEvent": "2506306",
@@ -2516,8 +2516,8 @@
    1.81
   ],
   "mise": 0.1143,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1143
  },
  {
   "idEvent": "2527833",
@@ -2534,8 +2534,8 @@
    0.93
   ],
   "mise": 0.1111,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1111
  },
  {
   "idEvent": "2527838",
@@ -2552,8 +2552,8 @@
    1.57
   ],
   "mise": 0.16,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.16
  },
  {
   "idEvent": "2540001",
@@ -2570,8 +2570,8 @@
    1.8
   ],
   "mise": 0.1667,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1667
  },
  {
   "idEvent": "2398987",
@@ -2588,8 +2588,8 @@
    1.22
   ],
   "mise": 0.2174,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2174
  },
  {
   "idEvent": "2398990",
@@ -2606,6 +2606,60 @@
    1.66
   ],
   "mise": 0.1333,
+  "statut": "gagne",
+  "gain": 0.8665
+ },
+ {
+  "idEvent": "2514033",
+  "date": "2026-11-30",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Benfica",
+  "equipeExterieur": "Famalicao",
+  "issue": "exterieure",
+  "coteBookmaker": 10.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.94,
+  "butsAttendus": [
+   2.07,
+   0.97
+  ],
+  "mise": 0.1,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2514041",
+  "date": "2026-11-30",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Casa Pia",
+  "equipeExterieur": "Braga",
+  "issue": "domicile",
+  "coteBookmaker": 5.6,
+  "bookmaker": "Winamax",
+  "coteModele": 2.59,
+  "butsAttendus": [
+   1.35,
+   1.28
+  ],
+  "mise": 0.1786,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482259",
+  "date": "2026-11-30",
+  "ligue": "Serie A",
+  "equipeDomicile": "Cagliari",
+  "equipeExterieur": "AC Milan",
+  "issue": "domicile",
+  "coteBookmaker": 4.4,
+  "bookmaker": "Winamax",
+  "coteModele": 3.55,
+  "butsAttendus": [
+   1.17,
+   1.59
+  ],
+  "mise": 0.2273,
   "statut": "en_attente",
   "gain": null
  }

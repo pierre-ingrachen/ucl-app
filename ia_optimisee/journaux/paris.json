@@ -161,8 +161,8 @@
   "coteModele": 5.84,
   "probaModele": 0.1713,
   "mise": 0.1667,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1667
  },
  {
   "idEvent": "2398987",
@@ -176,6 +176,21 @@
   "coteModele": 3.3,
   "probaModele": 0.3028,
   "mise": 0.2174,
+  "statut": "perdu",
+  "gain": -0.2174
+ },
+ {
+  "idEvent": "2514041",
+  "date": "2026-11-30",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Casa Pia",
+  "equipeExterieur": "Braga",
+  "issue": "domicile",
+  "coteBookmaker": 5.6,
+  "bookmaker": "Winamax",
+  "coteModele": 4.95,
+  "probaModele": 0.202,
+  "mise": 0.1786,
   "statut": "en_attente",
   "gain": null
  }
