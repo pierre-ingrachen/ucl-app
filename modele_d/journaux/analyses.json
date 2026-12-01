@@ -7071,7 +7071,7 @@
    6.5,
    10.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2514041": {
   "date": "2026-11-30",
@@ -7089,7 +7089,7 @@
    4.0,
    1.41
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2506303": {
   "date": "2026-11-30",
@@ -7107,7 +7107,7 @@
    3.1,
    3.6
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2482259": {
   "date": "2026-11-30",
@@ -7125,7 +7125,7 @@
    3.7,
    1.62
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482266": {
   "date": "2026-11-30",
@@ -7143,7 +7143,7 @@
    3.7,
    1.74
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2527832": {
   "date": "2026-11-30",
@@ -7161,7 +7161,7 @@
    3.6,
    2.8
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2527834": {
   "date": "2026-11-30",
@@ -7179,7 +7179,7 @@
    3.45,
    1.86
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2490329": {
   "date": "2026-11-30",
@@ -7214,6 +7214,24 @@
    3.15,
    3.65,
    1.74
+  ],
+  "resultat": "domicile"
+ },
+ "2494129": {
+  "date": "2026-12-01",
+  "ligue": "Premier League",
+  "equipeDomicile": "Coventry City",
+  "equipeExterieur": "Ipswich Town",
+  "probas": [
+   0.45,
+   0.2713,
+   0.2787
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.2,
+   3.3,
+   2.75
   ],
   "resultat": null
  }

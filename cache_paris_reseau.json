@@ -2624,8 +2624,8 @@
    0.97
   ],
   "mise": 0.1,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1
  },
  {
   "idEvent": "2514041",
@@ -2642,8 +2642,8 @@
    1.28
   ],
   "mise": 0.1786,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1786
  },
  {
   "idEvent": "2482259",
@@ -2660,7 +2660,7 @@
    1.59
   ],
   "mise": 0.2273,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2273
  }
 ]
