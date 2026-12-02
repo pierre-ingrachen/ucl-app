@@ -4947,7 +4947,7 @@
    4.2,
    5.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2490331": {
   "date": "2026-11-27",
@@ -5577,7 +5577,7 @@
    3.45,
    2.05
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2490326": {
   "date": "2026-11-28",
@@ -5613,7 +5613,7 @@
    3.3,
    3.3
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2539999": {
   "date": "2026-11-28",
@@ -5721,7 +5721,7 @@
    3.7,
    2.4
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2493414": {
   "date": "2026-11-28",
@@ -5739,7 +5739,7 @@
    3.6,
    2.05
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493415": {
   "date": "2026-11-28",
@@ -5757,7 +5757,7 @@
    3.4,
    3.1
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2499782": {
   "date": "2026-11-28",
@@ -6513,7 +6513,7 @@
    4.0,
    4.3
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2490327": {
   "date": "2026-11-29",
@@ -6531,7 +6531,7 @@
    4.0,
    4.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2490330": {
   "date": "2026-11-29",
@@ -6549,7 +6549,7 @@
    4.3,
    4.5
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2539996": {
   "date": "2026-11-29",
@@ -6801,7 +6801,7 @@
    3.75,
    2.3
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2493411": {
   "date": "2026-11-29",
@@ -6819,7 +6819,7 @@
    3.6,
    2.2
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2493413": {
   "date": "2026-11-29",
@@ -6837,7 +6837,7 @@
    3.75,
    1.94
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2499781": {
   "date": "2026-11-29",
@@ -7197,7 +7197,7 @@
    3.25,
    2.95
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2481885": {
   "date": "2026-11-30",
@@ -7232,6 +7232,294 @@
    2.2,
    3.3,
    2.75
+  ],
+  "resultat": "domicile"
+ },
+ "2494120": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Newcastle United",
+  "equipeExterieur": "Manchester United",
+  "probas": [
+   0.4624,
+   0.2599,
+   0.2777
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.15,
+   3.65,
+   2.6
+  ],
+  "resultat": null
+ },
+ "2494121": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Bournemouth",
+  "equipeExterieur": "Brighton and Hove Albion",
+  "probas": [
+   0.4215,
+   0.268,
+   0.3105
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.05,
+   3.45,
+   2.9
+  ],
+  "resultat": null
+ },
+ "2494122": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Liverpool",
+  "equipeExterieur": "Sunderland",
+  "probas": [
+   0.6675,
+   0.2063,
+   0.1263
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.22,
+   5.75,
+   8.5
+  ],
+  "resultat": null
+ },
+ "2494124": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Chelsea",
+  "equipeExterieur": "Crystal Palace",
+  "probas": [
+   0.5423,
+   0.242,
+   0.2157
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.5,
+   4.4,
+   4.6
+  ],
+  "resultat": null
+ },
+ "2494125": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Manchester City",
+  "equipeExterieur": "Leeds United",
+  "probas": [
+   0.5963,
+   0.2236,
+   0.1801
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.5,
+   4.35,
+   4.75
+  ],
+  "resultat": null
+ },
+ "2494126": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brentford",
+  "equipeExterieur": "Arsenal",
+  "probas": [
+   0.3112,
+   0.2644,
+   0.4244
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.7,
+   3.7,
+   1.75
+  ],
+  "resultat": null
+ },
+ "2494127": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Hull City",
+  "equipeExterieur": "Nottingham Forest",
+  "probas": [
+   0.3974,
+   0.2814,
+   0.3212
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.5,
+   3.45,
+   1.84
+  ],
+  "resultat": null
+ },
+ "2494128": {
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Aston Villa",
+  "equipeExterieur": "Everton",
+  "probas": [
+   0.4817,
+   0.2576,
+   0.2607
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.86,
+   3.6,
+   3.35
+  ],
+  "resultat": null
+ },
+ "2506389": {
+  "date": "2026-12-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Barcelona",
+  "equipeExterieur": "Atlético Madrid",
+  "probas": [
+   0.6835,
+   0.1834,
+   0.1331
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.33,
+   5.5,
+   5.5
+  ],
+  "resultat": null
+ },
+ "2506397": {
+  "date": "2026-12-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Sociedad",
+  "equipeExterieur": "Real Madrid",
+  "probas": [
+   0.1994,
+   0.2248,
+   0.5757
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   5.25,
+   5.0,
+   1.38
+  ],
+  "resultat": null
+ },
+ "2494500": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Kilmarnock",
+  "equipeExterieur": "Hibernian",
+  "probas": [
+   0.3932,
+   0.2695,
+   0.3374
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   3.0,
+   3.4,
+   1.84
+  ],
+  "resultat": null
+ },
+ "2494501": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Dundee",
+  "equipeExterieur": "Celtic",
+  "probas": [
+   0.1591,
+   0.198,
+   0.643
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   6.6,
+   4.95,
+   1.22
+  ],
+  "resultat": null
+ },
+ "2494502": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Heart of Midlothian",
+  "equipeExterieur": "Aberdeen",
+  "probas": [
+   0.7017,
+   0.1774,
+   0.1209
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.43,
+   4.0,
+   4.55
+  ],
+  "resultat": null
+ },
+ "2494503": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Dundee United",
+  "probas": [
+   0.7179,
+   0.1724,
+   0.1096
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.16,
+   5.7,
+   7.6
+  ],
+  "resultat": null
+ },
+ "2494504": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "St Johnstone",
+  "equipeExterieur": "St Mirren",
+  "probas": [
+   0.5327,
+   0.251,
+   0.2162
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.74,
+   3.45,
+   3.25
+  ],
+  "resultat": null
+ },
+ "2494505": {
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Falkirk",
+  "equipeExterieur": "Motherwell",
+  "probas": [
+   0.4632,
+   0.2592,
+   0.2776
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   2.0,
+   3.4,
+   2.6
   ],
   "resultat": null
  }

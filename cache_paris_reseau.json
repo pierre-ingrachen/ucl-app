@@ -2662,5 +2662,95 @@
   "mise": 0.2273,
   "statut": "perdu",
   "gain": -0.2273
+ },
+ {
+  "idEvent": "2494122",
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Liverpool",
+  "equipeExterieur": "Sunderland",
+  "issue": "exterieure",
+  "coteBookmaker": 8.5,
+  "bookmaker": "Winamax",
+  "coteModele": 6.14,
+  "butsAttendus": [
+   2.02,
+   0.92
+  ],
+  "mise": 0.1176,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494125",
+  "date": "2026-12-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Manchester City",
+  "equipeExterieur": "Leeds United",
+  "issue": "exterieure",
+  "coteBookmaker": 4.75,
+  "bookmaker": "Winamax",
+  "coteModele": 3.69,
+  "butsAttendus": [
+   1.57,
+   1.12
+  ],
+  "mise": 0.2105,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506397",
+  "date": "2026-12-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Sociedad",
+  "equipeExterieur": "Real Madrid",
+  "issue": "domicile",
+  "coteBookmaker": 5.25,
+  "bookmaker": "Winamax",
+  "coteModele": 3.73,
+  "butsAttendus": [
+   1.14,
+   1.62
+  ],
+  "mise": 0.1905,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494501",
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Dundee",
+  "equipeExterieur": "Celtic",
+  "issue": "domicile",
+  "coteBookmaker": 6.6,
+  "bookmaker": "Unibet",
+  "coteModele": 4.16,
+  "butsAttendus": [
+   1.09,
+   1.72
+  ],
+  "mise": 0.1515,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494503",
+  "date": "2026-12-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Dundee United",
+  "issue": "exterieure",
+  "coteBookmaker": 7.6,
+  "bookmaker": "Unibet",
+  "coteModele": 5.68,
+  "butsAttendus": [
+   2.16,
+   1.06
+  ],
+  "mise": 0.1316,
+  "statut": "en_attente",
+  "gain": null
  }
 ]
