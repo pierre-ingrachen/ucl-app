@@ -7251,7 +7251,7 @@
    3.65,
    2.6
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494121": {
   "date": "2026-12-02",
@@ -7269,7 +7269,7 @@
    3.45,
    2.9
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494122": {
   "date": "2026-12-02",
@@ -7287,7 +7287,7 @@
    5.75,
    8.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494124": {
   "date": "2026-12-02",
@@ -7305,7 +7305,7 @@
    4.4,
    4.6
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494125": {
   "date": "2026-12-02",
@@ -7323,7 +7323,7 @@
    4.35,
    4.75
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494126": {
   "date": "2026-12-02",
@@ -7341,7 +7341,7 @@
    3.7,
    1.75
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494127": {
   "date": "2026-12-02",
@@ -7359,7 +7359,7 @@
    3.45,
    1.84
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494128": {
   "date": "2026-12-02",
@@ -7377,7 +7377,7 @@
    3.6,
    3.35
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506389": {
   "date": "2026-12-02",
@@ -7395,7 +7395,7 @@
    5.5,
    5.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506397": {
   "date": "2026-12-02",
@@ -7413,7 +7413,7 @@
    5.0,
    1.38
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494500": {
   "date": "2026-12-02",
@@ -7431,7 +7431,7 @@
    3.4,
    1.84
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494501": {
   "date": "2026-12-02",
@@ -7449,7 +7449,7 @@
    4.95,
    1.22
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494502": {
   "date": "2026-12-02",
@@ -7467,7 +7467,7 @@
    4.0,
    4.55
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494503": {
   "date": "2026-12-02",
@@ -7485,7 +7485,7 @@
    5.7,
    7.6
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494504": {
   "date": "2026-12-02",
@@ -7503,7 +7503,7 @@
    3.45,
    3.25
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494505": {
   "date": "2026-12-02",
@@ -7520,6 +7520,24 @@
    2.0,
    3.4,
    2.6
+  ],
+  "resultat": "nul"
+ },
+ "2494123": {
+  "date": "2026-12-03",
+  "ligue": "Premier League",
+  "equipeDomicile": "Tottenham Hotspur",
+  "equipeExterieur": "Fulham",
+  "probas": [
+   0.4318,
+   0.2886,
+   0.2796
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.68,
+   3.55,
+   4.2
   ],
   "resultat": null
  }
