@@ -2752,5 +2752,59 @@
   "mise": 0.1316,
   "statut": "perdu",
   "gain": -0.1316
+ },
+ {
+  "idEvent": "2514046",
+  "date": "2026-12-04",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Sporting CP",
+  "equipeExterieur": "Marítimo",
+  "issue": "exterieure",
+  "coteBookmaker": 10.0,
+  "bookmaker": "Winamax",
+  "coteModele": 6.42,
+  "butsAttendus": [
+   2.07,
+   0.91
+  ],
+  "mise": 0.1,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489575",
+  "date": "2026-12-04",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Toulouse",
+  "equipeExterieur": "Paris Saint-Germain",
+  "issue": "domicile",
+  "coteBookmaker": 5.5,
+  "bookmaker": "Winamax",
+  "coteModele": 4.09,
+  "butsAttendus": [
+   1.06,
+   1.65
+  ],
+  "mise": 0.1818,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2508828",
+  "date": "2026-12-04",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Bayern Munich",
+  "equipeExterieur": "Paderborn",
+  "issue": "exterieure",
+  "coteBookmaker": 10.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.45,
+  "butsAttendus": [
+   2.02,
+   1.01
+  ],
+  "mise": 0.1,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

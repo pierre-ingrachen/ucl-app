@@ -509,16 +509,16 @@
    "exterieure": 3.2
   },
   "2540003": {
-   "bookmaker": null,
-   "domicile": null,
-   "nul": null,
-   "exterieure": null
+   "bookmaker": "Betclic",
+   "domicile": 1.93,
+   "nul": 3.07,
+   "exterieure": 3.4
   },
   "2540009": {
    "bookmaker": "Winamax",
-   "domicile": 2.25,
-   "nul": 3.05,
-   "exterieure": 2.6
+   "domicile": 2.2,
+   "nul": 3.1,
+   "exterieure": 2.7
   },
   "2540007": {
    "bookmaker": "Winamax",
@@ -1056,9 +1056,11 @@
   }
  },
  "quota": {
-  "restant": "466",
-  "utilise": "34"
+  "restant": "465",
+  "utilise": "35"
  },
  "dernier_releve_complet": "2026-12-03",
- "relances_faites": []
+ "relances_faites": [
+  "4336:2026-12-04"
+ ]
 }

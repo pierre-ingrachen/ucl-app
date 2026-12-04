@@ -7539,6 +7539,168 @@
    3.55,
    4.2
   ],
+  "resultat": "nul"
+ },
+ "2514046": {
+  "date": "2026-12-04",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Sporting CP",
+  "equipeExterieur": "Marítimo",
+  "probas": [
+   0.8287,
+   0.1117,
+   0.0596
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.12,
+   6.25,
+   10.0
+  ],
+  "resultat": null
+ },
+ "2489200": {
+  "date": "2026-12-04",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Telstar",
+  "equipeExterieur": "Groningen",
+  "probas": [
+   0.3702,
+   0.2552,
+   0.3746
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.7,
+   3.55,
+   2.0
+  ],
+  "resultat": null
+ },
+ "2489575": {
+  "date": "2026-12-04",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Toulouse",
+  "equipeExterieur": "Paris Saint-Germain",
+  "probas": [
+   0.1932,
+   0.2362,
+   0.5706
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   5.5,
+   5.0,
+   1.38
+  ],
+  "resultat": null
+ },
+ "2482273": {
+  "date": "2026-12-04",
+  "ligue": "Serie A",
+  "equipeDomicile": "Bologna",
+  "equipeExterieur": "Roma",
+  "probas": [
+   0.1942,
+   0.2246,
+   0.5812
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   4.3,
+   3.95,
+   1.58
+  ],
+  "resultat": null
+ },
+ "2508828": {
+  "date": "2026-12-04",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Bayern Munich",
+  "equipeExterieur": "Paderborn",
+  "probas": [
+   0.813,
+   0.1212,
+   0.0658
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.12,
+   9.0,
+   10.0
+  ],
+  "resultat": null
+ },
+ "2527844": {
+  "date": "2026-12-04",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Galatasaray",
+  "equipeExterieur": "Rizespor",
+  "probas": [
+   0.7004,
+   0.1836,
+   0.116
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.26,
+   5.2,
+   5.8
+  ],
+  "resultat": null
+ },
+ "2490334": {
+  "date": "2026-12-04",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Zagłębie Lubin",
+  "equipeExterieur": "Wisła Kraków",
+  "probas": [
+   0.4414,
+   0.2763,
+   0.2823
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.8,
+   3.2,
+   2.05
+  ],
+  "resultat": null
+ },
+ "2490341": {
+  "date": "2026-12-04",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Wieczysta Kraków",
+  "equipeExterieur": "Korona Kielce",
+  "probas": [
+   0.3845,
+   0.2805,
+   0.335
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.3,
+   3.35,
+   2.4
+  ],
+  "resultat": null
+ },
+ "2399219": {
+  "date": "2026-12-04",
+  "ligue": "Eliteserien",
+  "equipeDomicile": "Molde",
+  "equipeExterieur": "Viking",
+  "probas": [
+   0.2682,
+   0.2159,
+   0.5159
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.9,
+   4.0,
+   1.78
+  ],
   "resultat": null
  }
 }
