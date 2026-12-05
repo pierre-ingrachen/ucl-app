@@ -193,5 +193,35 @@
   "mise": 0.1786,
   "statut": "perdu",
   "gain": -0.1786
+ },
+ {
+  "idEvent": "2514042",
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Braga",
+  "equipeExterieur": "Arouca",
+  "issue": "exterieure",
+  "coteBookmaker": 5.1,
+  "bookmaker": "Winamax",
+  "coteModele": 4.99,
+  "probaModele": 0.2006,
+  "mise": 0.1961,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527849",
+  "date": "2026-12-05",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Amed",
+  "equipeExterieur": "Alanyaspor",
+  "issue": "exterieure",
+  "coteBookmaker": 5.2,
+  "bookmaker": "Winamax",
+  "coteModele": 4.6,
+  "probaModele": 0.2175,
+  "mise": 0.1923,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

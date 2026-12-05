@@ -2768,8 +2768,8 @@
    0.91
   ],
   "mise": 0.1,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1
  },
  {
   "idEvent": "2489575",
@@ -2786,8 +2786,8 @@
    1.65
   ],
   "mise": 0.1818,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1818
  },
  {
   "idEvent": "2508828",
@@ -2804,6 +2804,258 @@
    1.01
   ],
   "mise": 0.1,
+  "statut": "perdu",
+  "gain": -0.1
+ },
+ {
+  "idEvent": "2514042",
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Braga",
+  "equipeExterieur": "Arouca",
+  "issue": "exterieure",
+  "coteBookmaker": 5.1,
+  "bookmaker": "Winamax",
+  "coteModele": 3.25,
+  "butsAttendus": [
+   1.36,
+   1.11
+  ],
+  "mise": 0.1961,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2514043",
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Nacional de Madeira",
+  "equipeExterieur": "Benfica",
+  "issue": "domicile",
+  "coteBookmaker": 11.5,
+  "bookmaker": "Winamax",
+  "coteModele": 4.12,
+  "butsAttendus": [
+   1.07,
+   1.67
+  ],
+  "mise": 0.087,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2514045",
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Santa Clara",
+  "equipeExterieur": "Porto",
+  "issue": "domicile",
+  "coteBookmaker": 6.0,
+  "bookmaker": "Winamax",
+  "coteModele": 3.08,
+  "butsAttendus": [
+   1.27,
+   1.47
+  ],
+  "mise": 0.1667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489193",
+  "date": "2026-12-05",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Willem II",
+  "equipeExterieur": "Feyenoord",
+  "issue": "domicile",
+  "coteBookmaker": 8.0,
+  "bookmaker": "Winamax",
+  "coteModele": 4.19,
+  "butsAttendus": [
+   1.16,
+   1.84
+  ],
+  "mise": 0.125,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494130",
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Manchester United",
+  "equipeExterieur": "Coventry City",
+  "issue": "exterieure",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 2.43,
+  "butsAttendus": [
+   1.26,
+   1.44
+  ],
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494132",
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Bournemouth",
+  "equipeExterieur": "Hull City",
+  "issue": "exterieure",
+  "coteBookmaker": 6.75,
+  "bookmaker": "Winamax",
+  "coteModele": 4.5,
+  "butsAttendus": [
+   1.77,
+   1.04
+  ],
+  "mise": 0.1481,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489572",
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Monaco",
+  "equipeExterieur": "Angers",
+  "issue": "exterieure",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Winamax",
+  "coteModele": 5.41,
+  "butsAttendus": [
+   1.88,
+   0.95
+  ],
+  "mise": 0.1053,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489578",
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Lens",
+  "equipeExterieur": "Le Havre",
+  "issue": "exterieure",
+  "coteBookmaker": 8.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.7,
+  "butsAttendus": [
+   2.04,
+   0.99
+  ],
+  "mise": 0.125,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482270",
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Napoli",
+  "equipeExterieur": "Lecce",
+  "issue": "exterieure",
+  "coteBookmaker": 7.5,
+  "bookmaker": "Winamax",
+  "coteModele": 5.15,
+  "butsAttendus": [
+   1.83,
+   0.96
+  ],
+  "mise": 0.1333,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482275",
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Frosinone",
+  "equipeExterieur": "Inter Milan",
+  "issue": "domicile",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 2.57,
+  "butsAttendus": [
+   1.61,
+   1.58
+  ],
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482277",
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Monza",
+  "equipeExterieur": "Como",
+  "issue": "domicile",
+  "coteBookmaker": 6.75,
+  "bookmaker": "Winamax",
+  "coteModele": 4.18,
+  "butsAttendus": [
+   1.09,
+   1.73
+  ],
+  "mise": 0.1481,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2508830",
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Bayer Leverkusen",
+  "equipeExterieur": "Borussia Mönchengladbach",
+  "issue": "exterieure",
+  "coteBookmaker": 7.5,
+  "bookmaker": "Winamax",
+  "coteModele": 5.9,
+  "butsAttendus": [
+   2.05,
+   0.97
+  ],
+  "mise": 0.1333,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2399215",
+  "date": "2026-12-05",
+  "ligue": "Eliteserien",
+  "equipeDomicile": "Aalesund",
+  "equipeExterieur": "Bodø/Glimt",
+  "issue": "domicile",
+  "coteBookmaker": 7.5,
+  "bookmaker": "Winamax",
+  "coteModele": 5.93,
+  "butsAttendus": [
+   1.05,
+   2.21
+  ],
+  "mise": 0.1333,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494506",
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "Celtic",
+  "equipeExterieur": "St Johnstone",
+  "issue": "exterieure",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Unibet",
+  "coteModele": 4.94,
+  "butsAttendus": [
+   2.19,
+   1.21
+  ],
+  "mise": 0.1053,
   "statut": "en_attente",
   "gain": null
  }

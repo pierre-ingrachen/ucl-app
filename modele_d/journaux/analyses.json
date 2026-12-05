@@ -7557,7 +7557,7 @@
    6.25,
    10.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2489200": {
   "date": "2026-12-04",
@@ -7575,7 +7575,7 @@
    3.55,
    2.0
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2489575": {
   "date": "2026-12-04",
@@ -7593,7 +7593,7 @@
    5.0,
    1.38
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482273": {
   "date": "2026-12-04",
@@ -7611,7 +7611,7 @@
    3.95,
    1.58
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508828": {
   "date": "2026-12-04",
@@ -7629,7 +7629,7 @@
    9.0,
    10.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2527844": {
   "date": "2026-12-04",
@@ -7647,7 +7647,7 @@
    5.2,
    5.8
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2490334": {
   "date": "2026-12-04",
@@ -7700,6 +7700,942 @@
    2.9,
    4.0,
    1.78
+  ],
+  "resultat": "exterieure"
+ },
+ "2514042": {
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Braga",
+  "equipeExterieur": "Arouca",
+  "probas": [
+   0.4967,
+   0.273,
+   0.2303
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.45,
+   3.8,
+   5.1
+  ],
+  "resultat": null
+ },
+ "2514043": {
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Nacional de Madeira",
+  "equipeExterieur": "Benfica",
+  "probas": [
+   0.1203,
+   0.1725,
+   0.7072
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   11.5,
+   7.0,
+   1.09
+  ],
+  "resultat": null
+ },
+ "2514045": {
+  "date": "2026-12-05",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Santa Clara",
+  "equipeExterieur": "Porto",
+  "probas": [
+   0.1826,
+   0.2364,
+   0.581
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   6.0,
+   4.0,
+   1.37
+  ],
+  "resultat": null
+ },
+ "2489193": {
+  "date": "2026-12-05",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Willem II",
+  "equipeExterieur": "Feyenoord",
+  "probas": [
+   0.1415,
+   0.178,
+   0.6805
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   8.0,
+   6.0,
+   1.17
+  ],
+  "resultat": null
+ },
+ "2489195": {
+  "date": "2026-12-05",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "AZ Alkmaar",
+  "equipeExterieur": "PSV Eindhoven",
+  "probas": [
+   0.2186,
+   0.2106,
+   0.5709
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.45,
+   3.65,
+   2.15
+  ],
+  "resultat": null
+ },
+ "2489196": {
+  "date": "2026-12-05",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Fortuna Sittard",
+  "equipeExterieur": "PEC Zwolle",
+  "probas": [
+   0.4787,
+   0.2658,
+   0.2554
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.0,
+   3.35,
+   2.8
+  ],
+  "resultat": null
+ },
+ "2489199": {
+  "date": "2026-12-05",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Sparta Rotterdam",
+  "equipeExterieur": "NEC Nijmegen",
+  "probas": [
+   0.3342,
+   0.2594,
+   0.4064
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.85,
+   3.7,
+   1.9
+  ],
+  "resultat": null
+ },
+ "2494130": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Manchester United",
+  "equipeExterieur": "Coventry City",
+  "probas": [
+   0.5109,
+   0.2539,
+   0.2352
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.5,
+   4.3,
+   4.6
+  ],
+  "resultat": null
+ },
+ "2494132": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Bournemouth",
+  "equipeExterieur": "Hull City",
+  "probas": [
+   0.5742,
+   0.2396,
+   0.1862
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.31,
+   4.9,
+   6.75
+  ],
+  "resultat": null
+ },
+ "2494135": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Chelsea",
+  "equipeExterieur": "Liverpool",
+  "probas": [
+   0.3076,
+   0.2646,
+   0.4278
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.05,
+   3.7,
+   1.94
+  ],
+  "resultat": null
+ },
+ "2494136": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brentford",
+  "equipeExterieur": "Manchester City",
+  "probas": [
+   0.3481,
+   0.2606,
+   0.3913
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.05,
+   3.8,
+   1.92
+  ],
+  "resultat": null
+ },
+ "2494137": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Leeds United",
+  "equipeExterieur": "Ipswich Town",
+  "probas": [
+   0.649,
+   0.2043,
+   0.1467
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.37,
+   4.5,
+   6.0
+  ],
+  "resultat": null
+ },
+ "2494138": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Nottingham Forest",
+  "equipeExterieur": "Brighton and Hove Albion",
+  "probas": [
+   0.2944,
+   0.27,
+   0.4356
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.7,
+   3.25,
+   2.25
+  ],
+  "resultat": null
+ },
+ "2494139": {
+  "date": "2026-12-05",
+  "ligue": "Premier League",
+  "equipeDomicile": "Aston Villa",
+  "equipeExterieur": "Crystal Palace",
+  "probas": [
+   0.6127,
+   0.2165,
+   0.1709
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.6,
+   3.95,
+   4.2
+  ],
+  "resultat": null
+ },
+ "2489570": {
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Lille",
+  "equipeExterieur": "Auxerre",
+  "probas": [
+   0.6286,
+   0.2152,
+   0.1562
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.38,
+   4.5,
+   6.25
+  ],
+  "resultat": null
+ },
+ "2489572": {
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Monaco",
+  "equipeExterieur": "Angers",
+  "probas": [
+   0.6919,
+   0.1926,
+   0.1155
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.18,
+   6.2,
+   9.5
+  ],
+  "resultat": null
+ },
+ "2489574": {
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Strasbourg",
+  "equipeExterieur": "Lorient",
+  "probas": [
+   0.4433,
+   0.2701,
+   0.2866
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.94,
+   3.35,
+   3.3
+  ],
+  "resultat": null
+ },
+ "2489577": {
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Paris FC",
+  "equipeExterieur": "Le Mans",
+  "probas": [
+   0.6094,
+   0.2179,
+   0.1727
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.35,
+   4.75,
+   6.25
+  ],
+  "resultat": null
+ },
+ "2489578": {
+  "date": "2026-12-05",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Lens",
+  "equipeExterieur": "Le Havre",
+  "probas": [
+   0.7348,
+   0.1656,
+   0.0997
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.24,
+   5.6,
+   8.0
+  ],
+  "resultat": null
+ },
+ "2506309": {
+  "date": "2026-12-05",
+  "ligue": "La Liga",
+  "equipeDomicile": "Barcelona",
+  "equipeExterieur": "Celta Vigo",
+  "probas": [
+   0.8203,
+   0.1176,
+   0.0622
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.1,
+   9.25,
+   11.0
+  ],
+  "resultat": null
+ },
+ "2506312": {
+  "date": "2026-12-05",
+  "ligue": "La Liga",
+  "equipeDomicile": "Villarreal",
+  "equipeExterieur": "Real Sociedad",
+  "probas": [
+   0.5727,
+   0.2286,
+   0.1987
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.82,
+   3.95,
+   3.15
+  ],
+  "resultat": null
+ },
+ "2506317": {
+  "date": "2026-12-05",
+  "ligue": "La Liga",
+  "equipeDomicile": "Rayo Vallecano",
+  "equipeExterieur": "Levante",
+  "probas": [
+   0.492,
+   0.2729,
+   0.235
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.72,
+   3.6,
+   3.85
+  ],
+  "resultat": null
+ },
+ "2506318": {
+  "date": "2026-12-05",
+  "ligue": "La Liga",
+  "equipeDomicile": "Racing de Santander",
+  "equipeExterieur": "Deportivo de A Coruña",
+  "probas": [
+   0.4396,
+   0.2762,
+   0.2842
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.15,
+   3.55,
+   2.6
+  ],
+  "resultat": null
+ },
+ "2482270": {
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Napoli",
+  "equipeExterieur": "Lecce",
+  "probas": [
+   0.6644,
+   0.2098,
+   0.1259
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.24,
+   5.65,
+   7.5
+  ],
+  "resultat": null
+ },
+ "2482275": {
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Frosinone",
+  "equipeExterieur": "Inter Milan",
+  "probas": [
+   0.1818,
+   0.213,
+   0.6052
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   4.6,
+   5.3,
+   1.4
+  ],
+  "resultat": null
+ },
+ "2482277": {
+  "date": "2026-12-05",
+  "ligue": "Serie A",
+  "equipeDomicile": "Monza",
+  "equipeExterieur": "Como",
+  "probas": [
+   0.1533,
+   0.1978,
+   0.6489
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   6.75,
+   4.7,
+   1.33
+  ],
+  "resultat": null
+ },
+ "2508829": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Freiburg",
+  "equipeExterieur": "Hoffenheim",
+  "probas": [
+   0.5414,
+   0.2447,
+   0.2139
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.76,
+   3.85,
+   3.5
+  ],
+  "resultat": null
+ },
+ "2508830": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Bayer Leverkusen",
+  "equipeExterieur": "Borussia Mönchengladbach",
+  "probas": [
+   0.6896,
+   0.1869,
+   0.1235
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.2,
+   6.55,
+   7.5
+  ],
+  "resultat": null
+ },
+ "2508831": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Eintracht Frankfurt",
+  "equipeExterieur": "Werder Bremen",
+  "probas": [
+   0.4581,
+   0.2606,
+   0.2813
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.98,
+   3.75,
+   2.9
+  ],
+  "resultat": null
+ },
+ "2508832": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Augsburg",
+  "equipeExterieur": "Köln",
+  "probas": [
+   0.5229,
+   0.2508,
+   0.2263
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.9,
+   3.8,
+   3.05
+  ],
+  "resultat": null
+ },
+ "2508833": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "RB Leipzig",
+  "equipeExterieur": "Mainz",
+  "probas": [
+   0.6527,
+   0.1918,
+   0.1555
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.45,
+   4.8,
+   4.6
+  ],
+  "resultat": null
+ },
+ "2508835": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Union Berlin",
+  "equipeExterieur": "Hamburg",
+  "probas": [
+   0.4176,
+   0.2773,
+   0.3052
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.25,
+   3.25,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2527842": {
+  "date": "2026-12-05",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "İstanbul Başakşehir",
+  "equipeExterieur": "Fenerbahçe",
+  "probas": [
+   0.33,
+   0.2548,
+   0.4152
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.4,
+   3.9,
+   1.76
+  ],
+  "resultat": null
+ },
+ "2527843": {
+  "date": "2026-12-05",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Konyaspor",
+  "equipeExterieur": "Gaziantep",
+  "probas": [
+   0.4798,
+   0.2826,
+   0.2376
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.92,
+   3.45,
+   3.3
+  ],
+  "resultat": null
+ },
+ "2527849": {
+  "date": "2026-12-05",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Amed",
+  "equipeExterieur": "Alanyaspor",
+  "probas": [
+   0.5342,
+   0.241,
+   0.2247
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.47,
+   4.1,
+   5.2
+  ],
+  "resultat": null
+ },
+ "2490337": {
+  "date": "2026-12-05",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Cracovia",
+  "equipeExterieur": "Widzew Łódź",
+  "probas": [
+   0.3839,
+   0.2871,
+   0.329
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.15,
+   3.2,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2490338": {
+  "date": "2026-12-05",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "GKS Katowice",
+  "equipeExterieur": "Legia Warsaw",
+  "probas": [
+   0.3239,
+   0.2768,
+   0.3993
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.45,
+   3.35,
+   2.3
+  ],
+  "resultat": null
+ },
+ "2490340": {
+  "date": "2026-12-05",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Motor Lublin",
+  "equipeExterieur": "Lech Poznań",
+  "probas": [
+   0.2325,
+   0.2372,
+   0.5302
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.55,
+   3.6,
+   2.1
+  ],
+  "resultat": null
+ },
+ "2540003": {
+  "date": "2026-12-05",
+  "ligue": "Super League",
+  "equipeDomicile": "Olympiacos",
+  "equipeExterieur": "AEK Athens",
+  "probas": [
+   0.4554,
+   0.272,
+   0.2725
+  ],
+  "bookmaker": "Betclic",
+  "cotes": [
+   1.93,
+   3.07,
+   3.4
+  ],
+  "resultat": null
+ },
+ "2399215": {
+  "date": "2026-12-05",
+  "ligue": "Eliteserien",
+  "equipeDomicile": "Aalesund",
+  "equipeExterieur": "Bodø/Glimt",
+  "probas": [
+   0.1325,
+   0.1599,
+   0.7075
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   7.5,
+   6.5,
+   1.16
+  ],
+  "resultat": null
+ },
+ "2399222": {
+  "date": "2026-12-05",
+  "ligue": "Eliteserien",
+  "equipeDomicile": "Vålerenga",
+  "equipeExterieur": "Rosenborg",
+  "probas": [
+   0.2721,
+   0.2282,
+   0.4997
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.6,
+   4.1,
+   1.58
+  ],
+  "resultat": null
+ },
+ "2481891": {
+  "date": "2026-12-05",
+  "ligue": "Superliga",
+  "equipeDomicile": "AGF Aarhus",
+  "equipeExterieur": "Randers FC",
+  "probas": [
+   0.6318,
+   0.215,
+   0.1531
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.38,
+   4.3,
+   5.2
+  ],
+  "resultat": null
+ },
+ "2493417": {
+  "date": "2026-12-05",
+  "ligue": "Super League",
+  "equipeDomicile": "Vaduz",
+  "equipeExterieur": "Young Boys",
+  "probas": [
+   0.2264,
+   0.2305,
+   0.5431
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   4.2,
+   4.6,
+   1.44
+  ],
+  "resultat": null
+ },
+ "2493418": {
+  "date": "2026-12-05",
+  "ligue": "Super League",
+  "equipeDomicile": "Zürich",
+  "equipeExterieur": "Lugano",
+  "probas": [
+   0.27,
+   0.2382,
+   0.4918
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.9,
+   3.6,
+   1.9
+  ],
+  "resultat": null
+ },
+ "2493420": {
+  "date": "2026-12-05",
+  "ligue": "Super League",
+  "equipeDomicile": "Thun",
+  "equipeExterieur": "Luzern",
+  "probas": [
+   0.397,
+   0.2584,
+   0.3446
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.2,
+   3.75,
+   2.3
+  ],
+  "resultat": null
+ },
+ "2499789": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Rapid Vienna",
+  "equipeExterieur": "LASK",
+  "probas": [
+   0.4553,
+   0.2506,
+   0.2941
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.0,
+   3.55,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2499792": {
+  "date": "2026-12-05",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "TSV Hartberg",
+  "equipeExterieur": "Grazer AK",
+  "probas": [
+   0.6098,
+   0.2168,
+   0.1734
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.66,
+   3.7,
+   3.6
+  ],
+  "resultat": null
+ },
+ "2494506": {
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "Celtic",
+  "equipeExterieur": "St Johnstone",
+  "probas": [
+   0.7721,
+   0.1405,
+   0.0873
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.13,
+   6.0,
+   9.5
+  ],
+  "resultat": null
+ },
+ "2494508": {
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "St Mirren",
+  "equipeExterieur": "Heart of Midlothian",
+  "probas": [
+   0.1881,
+   0.2078,
+   0.6041
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   4.05,
+   3.85,
+   1.53
+  ],
+  "resultat": null
+ },
+ "2494509": {
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "Aberdeen",
+  "equipeExterieur": "Dundee United",
+  "probas": [
+   0.3999,
+   0.2721,
+   0.328
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.97,
+   3.5,
+   2.75
+  ],
+  "resultat": null
+ },
+ "2494510": {
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "Dundee",
+  "equipeExterieur": "Falkirk",
+  "probas": [
+   0.3056,
+   0.2722,
+   0.4221
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   2.25,
+   3.3,
+   2.45
+  ],
+  "resultat": null
+ },
+ "2494511": {
+  "date": "2026-12-05",
+  "ligue": "Premiership",
+  "equipeDomicile": "Motherwell",
+  "equipeExterieur": "Kilmarnock",
+  "probas": [
+   0.5438,
+   0.251,
+   0.2052
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.66,
+   3.65,
+   3.5
   ],
   "resultat": null
  }

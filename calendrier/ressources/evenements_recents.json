@@ -1,23 +1,23 @@
 {
 "couvert_jusqu_au": {
-"4328": "2026-12-04",
-"4330": "2026-12-04",
-"4331": "2026-12-04",
-"4332": "2026-12-04",
-"4334": "2026-12-04",
-"4335": "2026-12-04",
-"4336": "2026-12-04",
-"4337": "2026-12-04",
-"4338": "2026-12-04",
-"4339": "2026-12-04",
-"4340": "2026-12-04",
-"4344": "2026-12-04",
-"4347": "2026-12-04",
-"4358": "2026-12-04",
-"4480": "2026-12-04",
-"4481": "2026-12-04",
-"4621": "2026-12-04",
-"5071": "2026-12-04"
+"4328": "2026-12-05",
+"4330": "2026-12-05",
+"4331": "2026-12-05",
+"4332": "2026-12-05",
+"4334": "2026-12-05",
+"4335": "2026-12-05",
+"4336": "2026-12-05",
+"4337": "2026-12-05",
+"4338": "2026-12-05",
+"4339": "2026-12-05",
+"4340": "2026-12-05",
+"4344": "2026-12-05",
+"4347": "2026-12-05",
+"4358": "2026-12-05",
+"4480": "2026-12-05",
+"4481": "2026-12-05",
+"4621": "2026-12-05",
+"5071": "2026-12-05"
 },
 "evenements": {
 "2398919": {
@@ -1446,6 +1446,18 @@
 "intHomeScore": "7",
 "strAwayTeam": "Vålerenga",
 "strHomeTeam": "Viking",
+"strSeason": "2026"
+},
+"2399219": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "134570",
+"idEvent": "2399219",
+"idHomeTeam": "133958",
+"idLeague": "4358",
+"intAwayScore": "5",
+"intHomeScore": "3",
+"strAwayTeam": "Viking",
+"strHomeTeam": "Molde",
 "strSeason": "2026"
 },
 "2477943": {
@@ -3308,6 +3320,18 @@
 "strHomeTeam": "Como",
 "strSeason": "2026-2027"
 },
+"2482273": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133682",
+"idEvent": "2482273",
+"idHomeTeam": "134781",
+"idLeague": "4332",
+"intAwayScore": "0",
+"intHomeScore": "1",
+"strAwayTeam": "Roma",
+"strHomeTeam": "Bologna",
+"strSeason": "2026-2027"
+},
 "2489120": {
 "dateEvent": "2026-09-19",
 "idAwayTeam": "133759",
@@ -4172,6 +4196,18 @@
 "strHomeTeam": "Cambuur",
 "strSeason": "2026-2027"
 },
+"2489200": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133762",
+"idEvent": "2489200",
+"idHomeTeam": "138004",
+"idLeague": "4337",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Groningen",
+"strHomeTeam": "Telstar",
+"strSeason": "2026-2027"
+},
 "2489498": {
 "dateEvent": "2026-09-19",
 "idAwayTeam": "134789",
@@ -5034,6 +5070,18 @@
 "intHomeScore": "2",
 "strAwayTeam": "Lille",
 "strHomeTeam": "Le Mans",
+"strSeason": "2026-2027"
+},
+"2489575": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133714",
+"idEvent": "2489575",
+"idHomeTeam": "133703",
+"idLeague": "4334",
+"intAwayScore": "2",
+"intHomeScore": "0",
+"strAwayTeam": "Paris Saint-Germain",
+"strHomeTeam": "Toulouse",
 "strSeason": "2026-2027"
 },
 "2490189": {
@@ -10556,6 +10604,18 @@
 "strHomeTeam": "Grazer AK",
 "strSeason": "2026-2027"
 },
+"2499787": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133970",
+"idEvent": "2499787",
+"idHomeTeam": "137742",
+"idLeague": "4621",
+"intAwayScore": "6",
+"intHomeScore": "1",
+"strAwayTeam": "Red Bull Salzburg",
+"strHomeTeam": "SCR Altach",
+"strSeason": "2026-2027"
+},
 "2506222": {
 "dateEvent": "2026-10-21",
 "idAwayTeam": "133727",
@@ -11516,6 +11576,18 @@
 "strHomeTeam": "Elche",
 "strSeason": "2026-2027"
 },
+"2506314": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133734",
+"idEvent": "2506314",
+"idHomeTeam": "134221",
+"idLeague": "4335",
+"intAwayScore": "2",
+"intHomeScore": "2",
+"strAwayTeam": "Espanyol",
+"strHomeTeam": "Deportivo Alavés",
+"strSeason": "2026-2027"
+},
 "2506389": {
 "dateEvent": "2026-12-02",
 "idAwayTeam": "133729",
@@ -12404,6 +12476,18 @@
 "strHomeTeam": "Köln",
 "strSeason": "2026-2027"
 },
+"2508828": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "134551",
+"idEvent": "2508828",
+"idHomeTeam": "133664",
+"idLeague": "4331",
+"intAwayScore": "0",
+"intHomeScore": "1",
+"strAwayTeam": "Paderborn",
+"strHomeTeam": "Bayern Munich",
+"strSeason": "2026-2027"
+},
 "2513943": {
 "dateEvent": "2026-10-19",
 "idAwayTeam": "134113",
@@ -13050,6 +13134,18 @@
 "intHomeScore": "1",
 "strAwayTeam": "Braga",
 "strHomeTeam": "Casa Pia",
+"strSeason": "2026-2027"
+},
+"2514046": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "134023",
+"idEvent": "2514046",
+"idHomeTeam": "135708",
+"idLeague": "4344",
+"intAwayScore": "2",
+"intHomeScore": "3",
+"strAwayTeam": "Marítimo",
+"strHomeTeam": "Sporting CP",
 "strSeason": "2026-2027"
 },
 "2527769": {
@@ -13914,6 +14010,18 @@
 "intHomeScore": "0",
 "strAwayTeam": "Kocaelispor",
 "strHomeTeam": "Çorum",
+"strSeason": "2026-2027"
+},
+"2527844": {
+"dateEvent": "2026-12-04",
+"idAwayTeam": "133885",
+"idEvent": "2527844",
+"idHomeTeam": "133804",
+"idLeague": "4339",
+"intAwayScore": "2",
+"intHomeScore": "3",
+"strAwayTeam": "Rizespor",
+"strHomeTeam": "Galatasaray",
 "strSeason": "2026-2027"
 },
 "2539947": {
