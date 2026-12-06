@@ -2822,8 +2822,8 @@
    1.11
   ],
   "mise": 0.1961,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1961
  },
  {
   "idEvent": "2514043",
@@ -2840,8 +2840,8 @@
    1.67
   ],
   "mise": 0.087,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.087
  },
  {
   "idEvent": "2514045",
@@ -2858,8 +2858,8 @@
    1.47
   ],
   "mise": 0.1667,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1667
  },
  {
   "idEvent": "2489193",
@@ -2876,8 +2876,8 @@
    1.84
   ],
   "mise": 0.125,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.875
  },
  {
   "idEvent": "2494130",
@@ -2894,8 +2894,8 @@
    1.44
   ],
   "mise": 0.2174,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2174
  },
  {
   "idEvent": "2494132",
@@ -2912,8 +2912,8 @@
    1.04
   ],
   "mise": 0.1481,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.8516
  },
  {
   "idEvent": "2489572",
@@ -2930,8 +2930,8 @@
    0.95
   ],
   "mise": 0.1053,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1053
  },
  {
   "idEvent": "2489578",
@@ -2948,8 +2948,8 @@
    0.99
   ],
   "mise": 0.125,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.875
  },
  {
   "idEvent": "2482270",
@@ -2966,8 +2966,8 @@
    0.96
   ],
   "mise": 0.1333,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.8665
  },
  {
   "idEvent": "2482275",
@@ -2984,8 +2984,8 @@
    1.58
   ],
   "mise": 0.2174,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2174
  },
  {
   "idEvent": "2482277",
@@ -3002,8 +3002,8 @@
    1.73
   ],
   "mise": 0.1481,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.8516
  },
  {
   "idEvent": "2508830",
@@ -3020,8 +3020,8 @@
    0.97
   ],
   "mise": 0.1333,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1333
  },
  {
   "idEvent": "2399215",
@@ -3038,8 +3038,8 @@
    2.21
   ],
   "mise": 0.1333,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1333
  },
  {
   "idEvent": "2494506",
@@ -3056,6 +3056,114 @@
    1.21
   ],
   "mise": 0.1053,
+  "statut": "perdu",
+  "gain": -0.1053
+ },
+ {
+  "idEvent": "2506311",
+  "date": "2026-12-06",
+  "ligue": "La Liga",
+  "equipeDomicile": "Athletic Bilbao",
+  "equipeExterieur": "Real Madrid",
+  "issue": "domicile",
+  "coteBookmaker": 4.9,
+  "bookmaker": "Winamax",
+  "coteModele": 3.46,
+  "butsAttendus": [
+   1.26,
+   1.68
+  ],
+  "mise": 0.2041,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482269",
+  "date": "2026-12-06",
+  "ligue": "Serie A",
+  "equipeDomicile": "AC Milan",
+  "equipeExterieur": "Parma",
+  "issue": "exterieure",
+  "coteBookmaker": 12.0,
+  "bookmaker": "Winamax",
+  "coteModele": 8.99,
+  "butsAttendus": [
+   2.55,
+   0.9
+  ],
+  "mise": 0.0833,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482272",
+  "date": "2026-12-06",
+  "ligue": "Serie A",
+  "equipeDomicile": "Juventus",
+  "equipeExterieur": "Udinese",
+  "issue": "exterieure",
+  "coteBookmaker": 7.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.24,
+  "butsAttendus": [
+   1.86,
+   0.96
+  ],
+  "mise": 0.1429,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527841",
+  "date": "2026-12-06",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Beşiktaş",
+  "equipeExterieur": "Samsunspor",
+  "issue": "exterieure",
+  "coteBookmaker": 8.5,
+  "bookmaker": "Winamax",
+  "coteModele": 7.2,
+  "butsAttendus": [
+   2.26,
+   0.92
+  ],
+  "mise": 0.1176,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2540005",
+  "date": "2026-12-06",
+  "ligue": "Super League",
+  "equipeDomicile": "PAOK",
+  "equipeExterieur": "Volos",
+  "issue": "exterieure",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Winamax",
+  "coteModele": 7.12,
+  "butsAttendus": [
+   2.19,
+   0.89
+  ],
+  "mise": 0.1053,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2481890",
+  "date": "2026-12-06",
+  "ligue": "Superliga",
+  "equipeDomicile": "AC Horsens",
+  "equipeExterieur": "FC Copenhagen",
+  "issue": "domicile",
+  "coteBookmaker": 5.0,
+  "bookmaker": "Winamax",
+  "coteModele": 2.84,
+  "butsAttendus": [
+   1.29,
+   1.36
+  ],
+  "mise": 0.2,
   "statut": "en_attente",
   "gain": null
  }
