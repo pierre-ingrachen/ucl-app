@@ -3074,8 +3074,8 @@
    1.68
   ],
   "mise": 0.2041,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2041
  },
  {
   "idEvent": "2482269",
@@ -3092,8 +3092,8 @@
    0.9
   ],
   "mise": 0.0833,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0833
  },
  {
   "idEvent": "2482272",
@@ -3110,8 +3110,8 @@
    0.96
   ],
   "mise": 0.1429,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1429
  },
  {
   "idEvent": "2527841",
@@ -3128,8 +3128,8 @@
    0.92
   ],
   "mise": 0.1176,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1176
  },
  {
   "idEvent": "2540005",
@@ -3146,8 +3146,8 @@
    0.89
   ],
   "mise": 0.1053,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1053
  },
  {
   "idEvent": "2481890",
@@ -3164,6 +3164,24 @@
    1.36
   ],
   "mise": 0.2,
+  "statut": "perdu",
+  "gain": -0.2
+ },
+ {
+  "idEvent": "2482274",
+  "date": "2026-12-07",
+  "ligue": "Serie A",
+  "equipeDomicile": "Fiorentina",
+  "equipeExterieur": "Cagliari",
+  "issue": "exterieure",
+  "coteBookmaker": 4.4,
+  "bookmaker": "Winamax",
+  "coteModele": 2.57,
+  "butsAttendus": [
+   1.29,
+   1.38
+  ],
+  "mise": 0.2273,
   "statut": "en_attente",
   "gain": null
  }

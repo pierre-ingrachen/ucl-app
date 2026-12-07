@@ -28,5 +28,20 @@
   "mise": 0.2174,
   "statut": "perdu",
   "gain": -0.2174
+ },
+ {
+  "idEvent": "2482274",
+  "date": "2026-12-07",
+  "ligue": "Serie A",
+  "equipeDomicile": "Fiorentina",
+  "equipeExterieur": "Cagliari",
+  "issue": "exterieure",
+  "coteBookmaker": 4.4,
+  "bookmaker": "Winamax",
+  "coteModele": 3.4,
+  "probaModele": 0.2939,
+  "mise": 0.2273,
+  "statut": "en_attente",
+  "gain": null
  }
 ]
