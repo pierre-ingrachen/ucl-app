@@ -251,7 +251,7 @@
   "coteModele": 3.75,
   "probaModele": 0.2667,
   "mise": 0.2273,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2273
  }
 ]
