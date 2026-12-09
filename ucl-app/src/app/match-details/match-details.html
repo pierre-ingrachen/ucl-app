@@ -70,18 +70,14 @@
             <ul style="list-style: none; padding: 0; margin: 0;">
               @for (hist of match.historiqueDomicile; track hist.idEvent) {
                 <li style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 0.9em;">
-                  <span style="color: #888; font-weight: bold;">{{ getDateJourMois(hist.dateEvent) }}</span>
-                  <span [style.background-color]="couleurResultat(resultatEquipe(hist, match.idHomeTeam))"
-                        style="display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; color: white; font-size: 0.7em; font-weight: bold; margin-right: auto; flex-shrink: 0;">
-                    {{ resultatEquipe(hist, match.idHomeTeam) }}
-                  </span>
+                  <span style="color: #888; font-weight: bold; margin-right: auto;">{{ getDateJourMois(hist.dateEvent) }}</span>
                   <span style="text-align: right; flex: 1;" [style.font-weight]="estAdversaire(hist, match.idHomeTeam, 'home') ? 'normal' : 'bold'">
                     {{ hist.strHomeTeam }}
                     @if (estAdversaire(hist, match.idHomeTeam, 'home') && hist.classementAdversaire; as c) {
                       <span style="background: #e0e7ff; color: #1e3a8a; font-weight: bold; font-size: 0.75em; padding: 2px 7px; border-radius: 10px; margin-left: 6px; white-space: nowrap;">{{ c.position }}<sup>e</sup>/{{ c.total }}</span>
                     }
                   </span>
-                  <strong style="white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</strong>
+                  <span [style.background-color]="couleurResultat(resultatEquipe(hist, match.idHomeTeam))" style="display: inline-block; min-width: 54px; text-align: center; padding: 5px 10px; border-radius: 8px; color: white; font-weight: bold; white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</span>
                   <span style="text-align: left; flex: 1;" [style.font-weight]="estAdversaire(hist, match.idHomeTeam, 'away') ? 'normal' : 'bold'">
                     {{ hist.strAwayTeam }}
                     @if (estAdversaire(hist, match.idHomeTeam, 'away') && hist.classementAdversaire; as c) {
@@ -104,18 +100,14 @@
             <ul style="list-style: none; padding: 0; margin: 0;">
               @for (hist of match.historiqueExterieur; track hist.idEvent) {
                 <li style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 0.9em;">
-                  <span style="color: #888; font-weight: bold;">{{ getDateJourMois(hist.dateEvent) }}</span>
-                  <span [style.background-color]="couleurResultat(resultatEquipe(hist, match.idAwayTeam))"
-                        style="display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; color: white; font-size: 0.7em; font-weight: bold; margin-right: auto; flex-shrink: 0;">
-                    {{ resultatEquipe(hist, match.idAwayTeam) }}
-                  </span>
+                  <span style="color: #888; font-weight: bold; margin-right: auto;">{{ getDateJourMois(hist.dateEvent) }}</span>
                   <span style="text-align: right; flex: 1;" [style.font-weight]="estAdversaire(hist, match.idAwayTeam, 'home') ? 'normal' : 'bold'">
                     {{ hist.strHomeTeam }}
                     @if (estAdversaire(hist, match.idAwayTeam, 'home') && hist.classementAdversaire; as c) {
                       <span style="background: #e0e7ff; color: #1e3a8a; font-weight: bold; font-size: 0.75em; padding: 2px 7px; border-radius: 10px; margin-left: 6px; white-space: nowrap;">{{ c.position }}<sup>e</sup>/{{ c.total }}</span>
                     }
                   </span>
-                  <strong style="white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</strong>
+                  <span [style.background-color]="couleurResultat(resultatEquipe(hist, match.idAwayTeam))" style="display: inline-block; min-width: 54px; text-align: center; padding: 5px 10px; border-radius: 8px; color: white; font-weight: bold; white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</span>
                   <span style="text-align: left; flex: 1;" [style.font-weight]="estAdversaire(hist, match.idAwayTeam, 'away') ? 'normal' : 'bold'">
                     {{ hist.strAwayTeam }}
                     @if (estAdversaire(hist, match.idAwayTeam, 'away') && hist.classementAdversaire; as c) {
@@ -190,11 +182,7 @@
               <ul style="list-style: none; padding: 0; margin: 0;">
                 @for (hist of parEquipe.matchs; track hist.idEvent) {
                   <li style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 0.9em;">
-                    <span style="color: #888; font-weight: bold;">{{ getDateJourMois(hist.dateEvent) }}</span>
-                    <span [style.background-color]="couleurResultat(resultatEquipe(hist, parEquipe.idEquipe))"
-                          style="display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; color: white; font-size: 0.7em; font-weight: bold; margin-right: auto; flex-shrink: 0;">
-                      {{ resultatEquipe(hist, parEquipe.idEquipe) }}
-                    </span>
+                    <span style="color: #888; font-weight: bold; margin-right: auto;">{{ getDateJourMois(hist.dateEvent) }}</span>
                     @if (modeDomicile === 'national' && filtreNationalDomicile === 'toutes') {
                       <span style="color: #aaa; font-size: 0.8em; font-weight: bold;">{{ getAbregeCompetition(hist) }}</span>
                     }
@@ -212,7 +200,7 @@
                     </span>
 
                     <!-- Score -->
-                    <strong style="white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</strong>
+                    <span [style.background-color]="couleurResultat(resultatEquipe(hist, parEquipe.idEquipe))" style="display: inline-block; min-width: 54px; text-align: center; padding: 5px 10px; border-radius: 8px; color: white; font-weight: bold; white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</span>
 
                     <!-- Nom et logo Extérieur -->
                     <span style="text-align: left; flex: 1;"
@@ -290,11 +278,7 @@
               <ul style="list-style: none; padding: 0; margin: 0;">
                 @for (hist of parEquipe.matchs; track hist.idEvent) {
                   <li style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 0.9em;">
-                    <span style="color: #888; font-weight: bold;">{{ getDateJourMois(hist.dateEvent) }}</span>
-                    <span [style.background-color]="couleurResultat(resultatEquipe(hist, parEquipe.idEquipe))"
-                          style="display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; color: white; font-size: 0.7em; font-weight: bold; margin-right: auto; flex-shrink: 0;">
-                      {{ resultatEquipe(hist, parEquipe.idEquipe) }}
-                    </span>
+                    <span style="color: #888; font-weight: bold; margin-right: auto;">{{ getDateJourMois(hist.dateEvent) }}</span>
                     @if (modeExterieur === 'national' && filtreNationalExterieur === 'toutes') {
                       <span style="color: #aaa; font-size: 0.8em; font-weight: bold;">{{ getAbregeCompetition(hist) }}</span>
                     }
@@ -312,7 +296,7 @@
                     </span>
 
                     <!-- Score -->
-                    <strong style="white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</strong>
+                    <span [style.background-color]="couleurResultat(resultatEquipe(hist, parEquipe.idEquipe))" style="display: inline-block; min-width: 54px; text-align: center; padding: 5px 10px; border-radius: 8px; color: white; font-weight: bold; white-space: nowrap;">{{ hist.intHomeScore ?? '-' }} - {{ hist.intAwayScore ?? '-' }}</span>
 
                     <!-- Nom et logo Extérieur -->
                     <span style="text-align: left; flex: 1;"
@@ -363,10 +347,8 @@
       <label class="champ-note">Note
         <input type="text" [ngModel]="pari.note" (ngModelChange)="majPari('note', $event)" placeholder="Ex. Très bons résultats à domicile : VALUE">
       </label>
-      @if (pari.cote && pari.coteAttendue) {
-        <p class="verdict" [class.ok]="pari.cote >= pari.coteAttendue">
-          {{ pari.cote >= pari.coteAttendue ? 'Cote atteinte : tu peux parier.' : 'Cote pas encore atteinte (il manque ' + (pari.coteAttendue - pari.cote | number:'1.2-2') + ').' }}
-        </p>
+      @if (pari.cote && pari.coteAttendue && pari.cote >= pari.coteAttendue) {
+        <p class="verdict ok">Cote atteinte : tu peux parier.</p>
       }
     </div>
 
