@@ -933,12 +933,122 @@
    "domicile": 2.5,
    "nul": 3.3,
    "exterieure": 2.65
+  },
+  "2594843": {
+   "bookmaker": "Winamax",
+   "domicile": 1.35,
+   "nul": 4.9,
+   "exterieure": 5.9
+  },
+  "2594893": {
+   "bookmaker": "Winamax",
+   "domicile": 2.4,
+   "nul": 3.6,
+   "exterieure": 2.35
+  },
+  "2594824": {
+   "bookmaker": "Winamax",
+   "domicile": 2.15,
+   "nul": 3.5,
+   "exterieure": 2.9
+  },
+  "2594941": {
+   "bookmaker": "Winamax",
+   "domicile": 2.8,
+   "nul": 3.55,
+   "exterieure": 2.1
+  },
+  "2594856": {
+   "bookmaker": "Winamax",
+   "domicile": 4.1,
+   "nul": 4.0,
+   "exterieure": 1.6
+  },
+  "2594829": {
+   "bookmaker": "Winamax",
+   "domicile": 1.68,
+   "nul": 4.0,
+   "exterieure": 4.0
+  },
+  "2594945": {
+   "bookmaker": "Winamax",
+   "domicile": 5.4,
+   "nul": 5.0,
+   "exterieure": 1.37
+  },
+  "2594896": {
+   "bookmaker": "Winamax",
+   "domicile": 8.75,
+   "nul": 6.5,
+   "exterieure": 1.2
+  },
+  "2594949": {
+   "bookmaker": "Winamax",
+   "domicile": 5.1,
+   "nul": 4.2,
+   "exterieure": 1.47
+  },
+  "2594870": {
+   "bookmaker": "Winamax",
+   "domicile": 1.66,
+   "nul": 3.75,
+   "exterieure": 4.0
+  },
+  "2594837": {
+   "bookmaker": "Winamax",
+   "domicile": 1.48,
+   "nul": 4.5,
+   "exterieure": 4.6
+  },
+  "2594847": {
+   "bookmaker": "Winamax",
+   "domicile": 1.09,
+   "nul": 9.5,
+   "exterieure": 14.0
+  },
+  "2594814": {
+   "bookmaker": "Winamax",
+   "domicile": 1.17,
+   "nul": 6.5,
+   "exterieure": 9.0
+  },
+  "2594861": {
+   "bookmaker": "Winamax",
+   "domicile": 2.6,
+   "nul": 3.35,
+   "exterieure": 2.3
+  },
+  "2594920": {
+   "bookmaker": "Winamax",
+   "domicile": 1.66,
+   "nul": 3.65,
+   "exterieure": 4.2
+  },
+  "2594823": {
+   "bookmaker": "Winamax",
+   "domicile": 2.15,
+   "nul": 3.4,
+   "exterieure": 2.95
+  },
+  "2594883": {
+   "bookmaker": "Winamax",
+   "domicile": 1.13,
+   "nul": 7.0,
+   "exterieure": 14.0
+  },
+  "2594906": {
+   "bookmaker": "Winamax",
+   "domicile": 1.92,
+   "nul": 3.6,
+   "exterieure": 3.15
   }
  },
  "quota": {
-  "restant": "410",
-  "utilise": "90"
+  "restant": "409",
+  "utilise": "91"
  },
  "dernier_releve_complet": "2026-12-08",
- "relances_faites": []
+ "relances_faites": [
+  "4481:2026-12-09"
+ ]
 }
