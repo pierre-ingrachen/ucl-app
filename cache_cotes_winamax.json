@@ -945,11 +945,35 @@
    "domicile": 2.4,
    "nul": 3.27,
    "exterieure": 2.8
+  },
+  "2399230": {
+   "bookmaker": "Winamax",
+   "domicile": 1.12,
+   "nul": 6.75,
+   "exterieure": 8.5
+  },
+  "2496814": {
+   "bookmaker": "Winamax",
+   "domicile": 1.47,
+   "nul": 4.1,
+   "exterieure": 4.4
+  },
+  "2499796": {
+   "bookmaker": "Winamax",
+   "domicile": 2.3,
+   "nul": 3.25,
+   "exterieure": 2.4
+  },
+  "2506322": {
+   "bookmaker": "Winamax",
+   "domicile": 2.5,
+   "nul": 3.3,
+   "exterieure": 2.45
   }
  },
  "quota": {
-  "restant": "392",
-  "utilise": "108"
+  "restant": "385",
+  "utilise": "115"
  },
  "dernier_releve_complet": "2026-12-10",
  "relances_faites": []

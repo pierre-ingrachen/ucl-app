@@ -27,6 +27,8 @@ MOTS_IGNORES_NOM_CLUB = {"fc", "cf", "sc", "ac", "afc", "cfc", "club", "cd", "ss
 # Clubs que les deux fournisseurs nomment differemment (langue, abreviation) : nom normalise -> forme commune.
 ALIAS_NOMS_CLUB = {
     "olympiakospiraeus": "olympiacos", "redstarbelgrade": "crvenazvezda", "hearts": "heartofmidlothian",
+    "rheindorfaltach": "scraltach", "hamkam": "hamarkameratene", "leuven": "oud-heverleeleuven",
+    "alaves": "deportivoalaves", "deportivolacoruna": "deportivodeacoruna",
 }
 
 
