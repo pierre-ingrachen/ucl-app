@@ -13,7 +13,9 @@ const COUNTRY_TO_ISO: { [key: string]: string } = {
   'Romania': 'ro', 'Switzerland': 'ch', 'Bosnia and Herzegovina': 'ba',
   'Malta': 'mt', 'Monaco': 'mc', 'Latvia': 'lv', 'Estonia': 'ee',
   'Bulgaria': 'bg', 'Hungary': 'hu', 'Gibraltar': 'gi', 'Germany': 'de',
-  'Spain': 'es', 'Italy': 'it'
+  'Spain': 'es', 'Italy': 'it',
+  'Argentina': 'ar', 'Brazil': 'br', 'Uruguay': 'uy', 'Paraguay': 'py', 'Colombia': 'co', 'Chile': 'cl',
+  'Ecuador': 'ec', 'Peru': 'pe', 'Bolivia': 'bo', 'Venezuela': 've', 'Mexico': 'mx'
 };
 
 export function getFlagUrl(country: string | undefined | null): string | null {

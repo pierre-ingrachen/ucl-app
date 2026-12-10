@@ -38,7 +38,7 @@ def _lire(fichier):
 def telecharger_saisons_ext():
     """Complete matchs_reseau_bruts_ext.json avec les (championnat, saison) manquants."""
     ext = _lire(FICHIER_BRUTS_EXT)
-    a_faire = [(lid, s) for lid in main.DOMESTIC_LEAGUES for s in saisons_ext(lid)
+    a_faire = [(lid, s) for lid in main.LIGUES_ALGOS for s in saisons_ext(lid)
                if s not in ext.get(lid, {})]
     if a_faire:
         raise SystemExit(f"{len(a_faire)} saisons manquantes dans {FICHIER_BRUTS_EXT} et TheSportsDB est retire : "

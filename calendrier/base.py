@@ -23,7 +23,7 @@ RACINE_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "base")
 CHAMPS = ("idEvent", "idLeague", "strLeague", "strLeagueBadge", "strSeason", "intRound", "strEvent",
           "idHomeTeam", "idAwayTeam", "strHomeTeam", "strAwayTeam", "strHomeTeamBadge", "strAwayTeamBadge",
           "dateEvent", "strTime", "strTimestamp", "intHomeScore", "intAwayScore", "strStatus", "strPostponed",
-          "strVenue", "strCountry", "strFilename")
+          "strVenue", "strCountry", "strFilename", "strGroup")
 # Champs qui changent d'un match a l'autre en cours de saison : ceux-la sont toujours remplaces.
 CHAMPS_DYNAMIQUES = ("dateEvent", "strTime", "strTimestamp", "intHomeScore", "intAwayScore", "strStatus",
                      "strPostponed")
@@ -37,6 +37,8 @@ def reduire(evenement):
     """Evenement fournisseur -> evenement de la base (champs utiles seulement). Garantit `strFilename`
     (utilise par le front pour reperer les qualifications) meme pour un evenement ESPN."""
     e = {k: evenement.get(k) for k in CHAMPS}
+    if not e["strGroup"]:
+        del e["strGroup"]  # coupes a groupes seulement
     if not e["strFilename"] and e["strLeague"] and e["strEvent"]:
         e["strFilename"] = f"{e['strLeague']} {e['dateEvent']} {e['strEvent']}"
     return e

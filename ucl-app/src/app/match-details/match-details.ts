@@ -118,8 +118,8 @@ export class MatchDetails implements OnInit {
     '4631', '4336', '4358', '4340', '4630', '4675', '4621', '4690', '4330', '4347', // Tchéquie, Grèce, Norvège, Danemark, Chypre, Suisse, Autriche, Hongrie, Écosse, Suède
   ];
 
-  // UEFA Champions League, Europa League, Conference League.
-  private static readonly EURO_LEAGUE_IDS = ['4480', '4481', '5071'];
+  // Coupes continentales : Champions League, Europa League, Conference League, Libertadores, Sudamericana.
+  private static readonly EURO_LEAGUE_IDS = ['4480', '4481', '5071', '4501', '4724'];
 
   get estChampionnatNational(): boolean {
     return !!this.match && MatchDetails.DOMESTIC_LEAGUE_IDS.includes(this.match.idLeague);
@@ -333,7 +333,9 @@ export class MatchDetails implements OnInit {
   private static readonly ABREGE_COMPETITION: { [idLeague: string]: string } = {
     '4480': 'UCL',
     '4481': 'UEL',
-    '5071': 'UECL'
+    '5071': 'UECL',
+    '4501': 'LIB',
+    '4724': 'SUD'
   };
 
   getAbregeCompetition(hist: any): string {
@@ -433,6 +435,8 @@ export class MatchDetails implements OnInit {
       'UEFA Champions League': 0,
       'UEFA Europa League': 1,
       'UEFA Europa Conference League': 2,
+      'Copa Libertadores': 3,
+      'Copa Sudamericana': 4,
     };
     return rangs[nomCompetition] ?? 99;
   }

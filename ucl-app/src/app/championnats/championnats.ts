@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { SportsApiService } from '../services/sports-api';
-import { ChampionnatListState } from '../services/championnat-list-state';
+import { ChampionnatListState, OngletChampionnat } from '../services/championnat-list-state';
 import { Match } from '../models/match';
 
 @Component({
@@ -24,6 +24,11 @@ export class Championnats implements OnInit {
   private static readonly G610_LEAGUE_IDS = ['4338', '4337', '4344', '4339', '4422'];
   // 11-20 : Tchéquie, Grèce, Norvège, Danemark, Chypre, Suisse, Autriche, Hongrie, Écosse, Suède.
   private static readonly G1120_LEAGUE_IDS = ['4631', '4336', '4358', '4340', '4630', '4675', '4621', '4690', '4330', '4347'];
+  // D2 : Championship, Ligue 2, LaLiga 2, 2. Bundesliga, Serie B.
+  private static readonly D2_LEAGUE_IDS = ['4329', '4401', '4400', '4399', '4394'];
+  // Amérique / Asie (avec l'Australie) : Arabie saoudite, Japon, Chine, Australie, États-Unis, Mexique,
+  // Brésil, Argentine.
+  private static readonly MONDE_LEAGUE_IDS = ['4668', '4633', '4359', '4356', '4346', '4350', '4351', '4406'];
 
   constructor(
     private sportsApi: SportsApiService,
@@ -38,11 +43,11 @@ export class Championnats implements OnInit {
     return this.state.competitionsSelectionnees;
   }
 
-  get ongletActif(): 'top5' | 'g610' | 'g1120' {
+  get ongletActif(): OngletChampionnat {
     return this.state.ongletActif;
   }
 
-  changerOnglet(onglet: 'top5' | 'g610' | 'g1120'): void {
+  changerOnglet(onglet: OngletChampionnat): void {
     if (this.state.ongletActif === onglet) return;
     this.state.ongletActif = onglet;
     this.state.competitionsSelectionnees = [];
@@ -52,6 +57,8 @@ export class Championnats implements OnInit {
     switch (this.ongletActif) {
       case 'g610': return Championnats.G610_LEAGUE_IDS;
       case 'g1120': return Championnats.G1120_LEAGUE_IDS;
+      case 'd2': return Championnats.D2_LEAGUE_IDS;
+      case 'monde': return Championnats.MONDE_LEAGUE_IDS;
       default: return Championnats.TOP5_LEAGUE_IDS;
     }
   }

@@ -409,6 +409,9 @@
                 </thead>
                 <tbody>
                   @for (ligne of classementAffiche; track ligne.idTeam) {
+                    @if (ligne.groupe && ligne.groupe !== classementAffiche[$index - 1]?.groupe) {
+                      <tr><td colspan="8" style="padding: 14px 4px 4px; font-weight: bold; color: #0c1c38;">Groupe {{ ligne.groupe }}</td></tr>
+                    }
                     <tr [style.border-left]="'4px solid ' + couleurZone(ligne.strDescription)"
                         [style.font-weight]="(ligne.idTeam === match.idHomeTeam || ligne.idTeam === match.idAwayTeam) ? 'bold' : 'normal'"
                         style="text-align: center; border-bottom: 1px solid #f2f2f2;">

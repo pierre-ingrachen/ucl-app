@@ -13,6 +13,7 @@ import time
 from dotenv import load_dotenv
 
 from calendrier.base import Base
+from calendrier.ligues import LIGUES
 from calendrier.logos import nom_fichier_badge
 
 load_dotenv()
@@ -40,7 +41,7 @@ BASE = Base()
 DOSSIER_BADGES = os.path.join(BASE.racine, "badges")
 # Logos TheSportsDB, et logos ESPN (clubs absents de l'annuaire TheSportsDB, cf. calendrier/).
 RE_URL_BADGE = re.compile(r'https://[a-z0-9.]*thesportsdb\.com/images/media/(?:team|league)/badge/[^"\\\s]+'
-                          r'|https://a\.espncdn\.com/i/teamlogos/soccer/\d+/\d+\.png')
+                          r'|https://a\.espncdn\.com/i/(?:teamlogos|leaguelogos)/soccer/\d+/\d+\.png')
 
 app = FastAPI(title="Champions League API")
 
@@ -81,11 +82,14 @@ app.add_middleware(
 
 app.mount("/badges", StaticFiles(directory=DOSSIER_BADGES, check_dir=False), name="badges")
 
-LEAGUE_IDS = ["4480", "4481", "5071"]  # UEFA Champions League, UEFA Europa League, UEFA Conference League
+LEAGUE_IDS = ["4480", "4481", "5071", "4501", "4724"]  # C1, C3, C4, Libertadores, Sudamericana
+COUPES_CONMEBOL = {"4501", "4724"}
 COMPETITIONS_EUROPE = {
     "4480": "UEFA Champions League",
     "4481": "UEFA Europa League",
     "5071": "UEFA Conference League",
+    "4501": "Copa Libertadores",
+    "4724": "Copa Sudamericana",
 }
 SEASON = "2026-2027"
 PAST_SEASONS = ["2023-2024", "2024-2025", "2025-2026"]
@@ -94,6 +98,39 @@ PAST_SEASONS = ["2023-2024", "2024-2025", "2025-2026"]
 # n'a pas de classement unique à 36 comparable aux saisons suivantes ; ses matchs restent
 # malgré tout affichés, classementHome/classementAway valant simplement null.
 SAISONS_HISTORIQUE_MASQUEES = set()
+
+
+def saisons_coupe(league_id):
+    """Saisons d'une coupe continentale : [3 precedentes..., en cours]. Les coupes sud-americaines suivent
+    l'annee civile : la saison en cours est la plus recente stockee dans la base (bascule automatique)."""
+    if league_id in COUPES_CONMEBOL:
+        return BASE.saisons(league_id)[-4:]
+    return PAST_SEASONS + [SEASON]
+
+
+def saison_courante_coupe(league_id):
+    return (saisons_coupe(league_id) or [SEASON])[-1]
+
+
+def tables_de_groupes(league_id, season, matchs, vues):
+    """{groupe: classement} de la phase de groupes d'une coupe sud-americaine."""
+    groupes = {}
+    for m in matchs:
+        if m.get("strGroup") and m.get("strSeason") == season:
+            groupes.setdefault(m["strGroup"], []).append(m)
+    return {g: calculer_classements_saison(league_id, COMPETITIONS_EUROPE[league_id], season, groupes[g],
+                                           vues=vues, ecarter_invites=False)
+            for g in sorted(groupes)}
+
+
+def classement_a_groupes(league_id, season, matchs):
+    """Les groupes mis bout a bout (format des autres classements + champ `groupe` sur chaque ligne)."""
+    vues = ("general", "domicile", "exterieur")
+    resultat = {v: [] for v in vues}
+    for groupe, tables in tables_de_groupes(league_id, season, matchs, vues).items():
+        for v in vues:
+            resultat[v] += [dict(l, groupe=groupe) for l in tables[v]]
+    return resultat
 
 # Championnats nationaux (onglet "Championnats")
 DOMESTIC_LEAGUES = {
@@ -116,14 +153,30 @@ DOMESTIC_LEAGUES = {
     "4621": "Bundesliga",          # Autriche
     "4690": "NB I",                # Hongrie
     "4330": "Premiership",         # Écosse
-    "4347": "Allsvenskan"          # Suède
+    "4347": "Allsvenskan",         # Suède
+    "4668": "Saudi Pro League",  # Arabie saoudite
+    "4329": "Championship",  # Angleterre
+    "4401": "Ligue 2",  # France
+    "4400": "LaLiga 2",  # Espagne
+    "4399": "2. Bundesliga",  # Allemagne
+    "4394": "Serie B",  # Italie
+    "4356": "A-League",  # Australie
+    "4406": "Liga Profesional",  # Argentine
+    "4350": "Liga MX",  # Mexique
+    "4633": "J1 League",  # Japon
+    "4346": "MLS",  # États-Unis
+    "4351": "Série A",  # Brésil
+    "4359": "Super League",  # Chine
 }
+# Championnats utilises par les algorithmes du Bilan (les autres sont affiches par le site seulement).
+LIGUES_ALGOS = [i for i in DOMESTIC_LEAGUES if not LIGUES[i].get("site_seul")]
 DOMESTIC_SEASON = "2026-2027"
 DOMESTIC_PAST_SEASONS = ["2025-2026"]
 
 # Championnats à année civile (calendrier printemps-automne) : leur saison TheSportsDB
 # est une simple année, pas un intervalle "AAAA-AAAA".
-DOMESTIC_LEAGUES_ANNEE_CIVILE = {"4358", "4347"}  # Norvège, Suède
+DOMESTIC_LEAGUES_ANNEE_CIVILE = {"4358", "4347",  # Norvège, Suède
+                                 "4406", "4346", "4351", "4359"}  # Argentine, MLS, Brésil, Chine
 DOMESTIC_SEASON_ANNEE_CIVILE = "2026"
 DOMESTIC_PAST_SEASONS_ANNEE_CIVILE = ["2025"]
 
@@ -164,12 +217,28 @@ ZONES_CHAMPIONNAT = {
     "4690": {"cl": 1, "el": 1, "ecl": 1, "releg": 2},  # Hongrie
     "4330": {"cl": 1, "el": 1, "ecl": 1, "releg": 1},  # Écosse
     "4347": {"cl": 1, "el": 1, "ecl": 1, "releg": 2},  # Suède
+    # Championnats ajoutes : relegation seulement (pas de coupe d'Europe).
+    "4668": {"releg": 3},
+    "4329": {"releg": 3},
+    "4401": {"releg": 2},
+    "4400": {"releg": 4},
+    "4399": {"releg": 2},
+    "4394": {"releg": 3},
+    "4351": {"releg": 4},
 }
 
 def zone_championnat(league_id, rang, total):
     """Libellé de zone (« Champions League », « Relegation »…) pour une position donnée,
     d'après `ZONES_CHAMPIONNAT`. Renvoie None hors de toute zone. Le format des libellés est
     choisi pour rester compatible avec `couleurZone` côté front."""
+    if league_id in COUPES_CONMEBOL:
+        # Rang dans un groupe de 4. Libertadores : 2 premiers en 8es, 3e reverse en barrages de Sudamericana.
+        # Sudamericana : 1er en 8es, 2e en barrages.
+        if not rang:
+            return None
+        directs, barrage = (2, 3) if league_id == "4501" else (1, 2)
+        return "Qualifié pour les 8es" if rang <= directs else "Barrages" if rang == barrage else "Éliminé"
+
     if league_id in COMPETITIONS_EUROPE:
         # Phase de ligue (36 équipes) : 1-8 qualifiés directement pour les 8es, 9-24 en
         # barrages, 25-36 éliminés.
@@ -502,7 +571,8 @@ def obtenir_derniers_matchs_championnat(team_id, league_id, league_name, avant_d
 def obtenir_matchs_a_venir():
     """Tous les matchs de la saison en cours des 3 competitions europeennes (pas seulement ceux de la
     semaine), depuis la base locale (mise a jour par le workflow quotidien)."""
-    return [m for league_id in LEAGUE_IDS for m in BASE.evenements_saison(league_id, SEASON)]
+    return [m for league_id in LEAGUE_IDS
+            for m in BASE.evenements_saison(league_id, saison_courante_coupe(league_id))]
 
 # Calendrier en direct : ESPN avec The Odds API en secours (package `calendrier/`) ; en cas d'echec, la base locale.
 DUREE_CACHE_SOURCE = 1200  # secondes : evite ~160 requetes ESPN a chaque affichage du site
@@ -521,7 +591,7 @@ def matchs_semaine_via_source(ids_ligues):
     try:
         from calendrier import source
         locaux = [e for i in ids_ligues
-                  for e in BASE.evenements_saison(i, saison_actuelle_ligue(i) if i in DOMESTIC_LEAGUES else SEASON)]
+                  for e in BASE.evenements_saison(i, saison_actuelle_ligue(i) if i in DOMESTIC_LEAGUES else saison_courante_coupe(i))]
         evenements, rapport = source.a_venir(date.today(), date.today() + timedelta(days=JOURS_AFFICHES), locaux,
                                              list(ids_ligues), inclure_joues=True)
     except Exception as exc:  # noqa: BLE001
@@ -619,6 +689,12 @@ def get_classement_competition(league_id: str):
         raise HTTPException(status_code=404, detail="Compétition inconnue")
 
     nom = COMPETITIONS_EUROPE[league_id]
+    if league_id in COUPES_CONMEBOL:
+        saisons = saisons_coupe(league_id)
+        matchs = [m for s in saisons[-2:] for m in BASE.evenements_saison(league_id, s)]
+        return {"ligue": nom,
+                "saisonActuelle": {"saison": saisons[-1], **classement_a_groupes(league_id, saisons[-1], matchs)},
+                "saisonPrecedente": {"saison": saisons[-2], **classement_a_groupes(league_id, saisons[-2], matchs)}}
     saison_precedente = PAST_SEASONS[-1]
 
     matchs_actuels = [m for m in obtenir_matchs_a_venir() if m.get("idLeague") == league_id]
@@ -775,7 +851,7 @@ def obtenir_historique_qualifications():
     qualification/groupe/finale des 3 competitions europeennes, avec pays de chaque equipe injecte, depuis la
     base locale. Memoise tant que les fichiers de la base ne changent pas."""
     signature = tuple(os.path.getmtime(BASE.chemin_saison(l, s)) if os.path.exists(BASE.chemin_saison(l, s)) else 0
-                      for l in LEAGUE_IDS for s in PAST_SEASONS + [SEASON]) + (
+                      for l in LEAGUE_IDS for s in saisons_coupe(l)) + (
         os.path.getmtime(os.path.join(BASE.racine, "equipes.json")) if os.path.exists(
             os.path.join(BASE.racine, "equipes.json")) else 0,)
     if _cache_historique_europe.get("signature") == signature:
@@ -783,10 +859,10 @@ def obtenir_historique_qualifications():
 
     historique = []
     for league_id in LEAGUE_IDS:
-        for season in PAST_SEASONS + [SEASON]:
+        for season in saisons_coupe(league_id):
             for match in BASE.evenements_saison(league_id, season):
                 # Pour la saison en cours, seuls les matchs deja joues comptent comme historique
-                if season == SEASON and match.get("intHomeScore") is None:
+                if season == saison_courante_coupe(league_id) and match.get("intHomeScore") is None:
                     continue
                 match = dict(match)
                 match["strPhase"] = categoriser_phase(match)
@@ -815,6 +891,14 @@ def enrichir_historique_pour_affichage(historique):
 
     def table_phase_ligue(league_id, season):
         cle = (league_id, season)
+        if cle not in tables and league_id in COUPES_CONMEBOL:
+            # Rang dans le groupe (4 equipes) : meme usage que le rang en phase de ligue europeenne.
+            matchs_cs = [m for m in historique
+                         if m.get("idLeague") == league_id and m.get("strSeason") == season]
+            par_equipe = {}
+            for t in tables_de_groupes(league_id, season, matchs_cs, ("general",)).values():
+                par_equipe.update({l.get("idTeam"): dict(l, total=len(t["general"])) for l in t["general"]})
+            tables[cle] = (par_equipe, 4)
         if cle not in tables:
             matchs_cs = [m for m in historique
                          if m.get("idLeague") == league_id and m.get("strSeason") == season]
@@ -831,6 +915,8 @@ def enrichir_historique_pour_affichage(historique):
         par_equipe, total = table_phase_ligue(m.get("idLeague"), m.get("strSeason"))
         for cote in ("Home", "Away"):
             ligne = par_equipe.get(str(m.get(f"id{cote}Team")))
+            if m.get("idLeague") in COUPES_CONMEBOL and m.get("strPhase") == "qualifications":
+                ligne = None  # pas de rang pour un tour preliminaire
             copie[f"classement{cote}"] = {
                 "position": int(ligne["intRank"]),
                 "total": total,

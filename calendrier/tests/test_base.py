@@ -176,7 +176,7 @@ class TestSansTheSportsDB(unittest.TestCase):
             for saison in self.main.saisons_passees_ligue(id_ligue) + [self.main.saison_actuelle_ligue(id_ligue)]:
                 self.assertTrue(base.evenements_saison(id_ligue, saison), f"{id_ligue} {saison} absent")
         for id_ligue in self.main.COMPETITIONS_EUROPE:
-            for saison in self.main.PAST_SEASONS + [self.main.SEASON]:
+            for saison in self.main.saisons_coupe(id_ligue):
                 self.assertTrue(base.evenements_saison(id_ligue, saison), f"{id_ligue} {saison} absent")
         # chaque club d'un match a un pays, une ligue et un logo local
         manquants = set()

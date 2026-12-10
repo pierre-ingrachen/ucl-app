@@ -20,7 +20,7 @@ import requests
 from .base import Base
 
 journal = logging.getLogger("calendrier.logos")
-RE_LOGO = re.compile(r"^https://(?:[a-z0-9.]*thesportsdb\.com/images/media/(?:team|league)/badge/|a\.espncdn\.com/i/teamlogos/soccer/)")
+RE_LOGO = re.compile(r"^https://(?:[a-z0-9.]*thesportsdb\.com/images/media/(?:team|league)/badge/|a\.espncdn\.com/i/(?:teamlogos|leaguelogos)/soccer/)")
 TAILLE_MAX = 2_000_000  # un « logo » plus gros est suspect : ignore
 
 

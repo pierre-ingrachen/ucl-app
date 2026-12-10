@@ -2,7 +2,7 @@
 (deux appels separes dans le workflow GitHub Actions, cf. `python paris_reseau.py <etape>`) :
 
 1. `cotes` : recupere les cotes bookmaker de la semaine via The Odds API (releve complet le
-   mardi, jeudi, samedi et dimanche, relance ciblee les autres jours pour les matchs du lendemain sans
+   mardi, vendredi et dimanche, relance ciblee les autres jours pour les matchs du lendemain sans
    cote : meme rythme qu'avant, pour rester sous le quota gratuit). Cache : cache_cotes_winamax.json.
 2. `paris` : resout les paris en attente, puis pour chaque match du jour :
    buts attendus du reseau -> loi de Poisson -> cotes justes (1 / probabilite) -> pari pris si
@@ -31,7 +31,7 @@ ECART_MIN = 0.15  # cote du modele au moins 15 % sous la cote du bookmaker
 FICHIER_COTES = "cache_cotes_winamax.json"
 FICHIER_PARIS = "cache_paris_reseau.json"
 FICHIER_ANALYSES = "cache_analyses_reseau.json"  # {idEvent: date} des matchs passes au reseau
-JOURS_RELEVE_COMPLET = {1, 3, 5, 6}  # mardi, jeudi, samedi, dimanche (lundi = 0) : 20 requetes par releve
+JOURS_RELEVE_COMPLET = {1, 4, 6}  # mardi, vendredi, dimanche (lundi = 0) : 20 requetes par releve
 # Identifiants de ligue -> cles The Odds API (pas de cotes publiees pour Tchequie, Chypre, Hongrie).
 # Coupes d'Europe : cotes affichees sur le site uniquement (le modele ne parie que sur les championnats).
 ODDS_API_SPORT_KEYS = {i: l["odds"] for i, l in LIGUES.items() if l["odds"]}
@@ -91,10 +91,10 @@ def est_joue(e):
     return e["intHomeScore"] is not None and e["intAwayScore"] is not None
 
 
-def matchs_a_venir(calendrier, debut, fin):
+def matchs_a_venir(calendrier, debut, fin, ligues=None):
     """Matchs non joues de la saison en cours dont la date est dans [debut, fin] (ISO)."""
     resultat = []
-    for league_id in main.DOMESTIC_LEAGUES:
+    for league_id in ligues or main.LIGUES_ALGOS:
         evenements = calendrier.get(league_id, {}).get(main.saison_actuelle_ligue(league_id), [])
         resultat += [dict(e, idLeague=league_id) for e in evenements
                      if not est_joue(e) and e["dateEvent"] and debut <= e["dateEvent"] <= fin]
@@ -115,7 +115,7 @@ def etape_cotes(calendrier):
     a_interroger, par_ligue = {}, {}
     if releve_complet or peut_relancer:
         fin_semaine = str(aujourd_hui + timedelta(days=7))
-        semaine = matchs_a_venir(calendrier, cle_jour, fin_semaine) + matchs_europe_a_venir(cle_jour, fin_semaine)
+        semaine = matchs_a_venir(calendrier, cle_jour, fin_semaine, main.DOMESTIC_LEAGUES) + matchs_europe_a_venir(cle_jour, fin_semaine)
         for m in semaine:
             par_ligue.setdefault(m["idLeague"], []).append(m)
     if releve_complet:
@@ -152,7 +152,7 @@ def matchs_europe_a_venir(debut, fin):
     from calendrier import source
     from calendrier.base import Base
     base = Base()
-    locaux = [e for i in main.COMPETITIONS_EUROPE for e in base.evenements_saison(i, main.SEASON)]
+    locaux = [e for i in main.COMPETITIONS_EUROPE for e in base.evenements_saison(i, main.saison_courante_coupe(i))]
     try:
         evenements, _ = source.a_venir(date.fromisoformat(debut), date.fromisoformat(fin), locaux,
                                        ids_ligues=list(main.COMPETITIONS_EUROPE))
@@ -166,7 +166,7 @@ def rejouer_championnats(calendrier):
     """Rejoue chaque championnat jusqu'a aujourd'hui : etat final (classement + 5 derniers
     matchs de chaque equipe) utilise pour les features des matchs a venir."""
     etats, joues = {}, {}
-    for league_id in main.DOMESTIC_LEAGUES:
+    for league_id in main.LIGUES_ALGOS:
         etat = EtatChampionnat()
         for saison in saisons_ligue(league_id):
             etat.changer_saison(saison)

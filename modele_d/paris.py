@@ -134,7 +134,7 @@ def etats_courants(calendrier):
     """Rejoue chaque championnat (2020-21 -> aujourd'hui) : (EtatChampionnat, EtatRatings) par ligue."""
     etendu = ext.brut_etendu(ext._lire(ext.FICHIER_BRUTS_EXT))
     etats = {}
-    for lid in pr.main.DOMESTIC_LEAGUES:
+    for lid in pr.main.LIGUES_ALGOS:
         saisons = {**etendu.get(lid, {}), **calendrier.get(lid, {})}
         champ, rat = EtatChampionnat(), cr.EtatRatings()
         for saison, evenements in saisons.items():

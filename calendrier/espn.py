@@ -9,6 +9,7 @@ secours `odds_api` et la verification des champs ici (un match mal forme est ign
 jamais devine).
 """
 import logging
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -65,11 +66,29 @@ TOURS_PAR_PHASE = {"knockout-round-playoffs": "32", "round-of-16": "16", "quarte
                    "semifinals": "150", "final": "200"}
 
 
+# Barrages et phases finales des championnats `site_seul` : meme tour que les barrages TheSportsDB (>= 100), pour
+# qu'ils n'entrent pas dans le classement.
+RE_BARRAGE = re.compile(r"playoff|play-in|final|semifinal|promotion|relegation|round-of|liguilla|wild-card")
+
+
 def tour(brut, qualification):
     """`intRound` deduit de la phase ESPN, ou None si inconnue (match sans tour : classe « qualifications »)."""
     if qualification:
         return "400"
     return TOURS_PAR_PHASE.get(((brut.get("season") or {}).get("slug")) or "")
+
+
+def tour_conmebol(brut):
+    """(`intRound`, groupe) d'un match de Libertadores / Sudamericana : tours preliminaires = qualifications,
+    phase de groupes = tour 1 avec la lettre du groupe (« ..., Group B »), puis tours a elimination directe."""
+    slug = ((brut.get("season") or {}).get("slug")) or ""
+    if slug == "group-stage":
+        note = (brut.get("competitions") or [{}])[0].get("altGameNote") or ""
+        lettre = re.search(r"Group ([A-H])\b", note)
+        return "1", lettre.group(1) if lettre else None
+    if slug in ("first-stage", "second-stage", "third-stage"):
+        return "400", None
+    return TOURS_PAR_PHASE.get(slug), None
 
 
 def convertir(brut, id_ligue, annuaire, qualification=False):
@@ -83,6 +102,9 @@ def convertir(brut, id_ligue, annuaire, qualification=False):
         statut = (brut.get("status") or comp.get("status") or {}).get("type") or {}
     except (KeyError, IndexError, ValueError, TypeError):
         return None
+
+    if any("All-Stars" in n or n.startswith("TBD") for n in (c["team"].get("displayName", "") for c in (dom, ext))):
+        return None  # match d'exhibition ou affiche pas encore connue (MLS)
 
     # Club inconnu de l'historique local (promu, nouveau) : id provisoire stable, sans historique.
     id_dom = annuaire.resoudre_ou_provisoire(dom["team"]["displayName"], id_ligue, dom["team"].get("id"))
@@ -98,6 +120,7 @@ def convertir(brut, id_ligue, annuaire, qualification=False):
         except (KeyError, ValueError, TypeError):
             termine = False  # score illisible : on ne devine pas, le match reste « a jouer »
 
+    num_tour, groupe = tour_conmebol(brut) if LIGUES[id_ligue].get("conmebol") else (None, None)
     nom_dom = annuaire.nom(id_dom) or dom["team"]["displayName"]
     nom_ext = annuaire.nom(id_ext) or ext["team"]["displayName"]
     return {
@@ -106,7 +129,9 @@ def convertir(brut, id_ligue, annuaire, qualification=False):
         "idLeague": id_ligue,
         "strLeague": LIGUES[id_ligue]["nom"],
         "strLeagueBadge": annuaire.logo_ligue(id_ligue),
-        "strSeason": saison(id_ligue, horodatage.date()), "intRound": tour(brut, qualification),
+        "strSeason": saison(id_ligue, horodatage.date()), "strGroup": groupe,
+        "intRound": num_tour if LIGUES[id_ligue].get("conmebol") else "200" if LIGUES[id_ligue].get("site_seul")
+        and RE_BARRAGE.search(((brut.get("season") or {}).get("slug")) or "") else tour(brut, qualification),
         "strEvent": f"{nom_dom} vs {nom_ext}",
         "strHomeTeam": nom_dom, "strAwayTeam": nom_ext,
         "idHomeTeam": id_dom, "idAwayTeam": id_ext,

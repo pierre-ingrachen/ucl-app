@@ -118,9 +118,18 @@ class Annuaire:
         d'Europe, dont les participants viennent de partout)."""
         if id_ligue not in self._index:
             from .ligues import LIGUES
-            europe = LIGUES.get(id_ligue, {}).get("europe", False)
-            self._index[id_ligue] = {i: normaliser(e["nom"]) for i, e in self.equipes.items()
-                                     if europe or id_ligue in e.get("ligues", [])}
+            infos = LIGUES.get(id_ligue, {})
+            europe = infos.get("europe", False)
+            # Coupes continentales : chaque continent ne cherche que parmi ses clubs (« Liverpool » existe aussi
+            # en Uruguay, « Barcelona » en Equateur).
+            sud = {i for i, l in LIGUES.items() if l.get("conmebol") or l.get("pays") in ("Argentine", "Brésil")}
+
+            def candidat(e):
+                ligues = set(e.get("ligues", []))
+                if not europe:
+                    return id_ligue in ligues
+                return bool(ligues & sud) if infos.get("conmebol") else not (ligues and ligues <= sud)
+            self._index[id_ligue] = {i: normaliser(e["nom"]) for i, e in self.equipes.items() if candidat(e)}
         return self._index[id_ligue]
 
     def resoudre(self, nom, id_ligue, id_externe=None):

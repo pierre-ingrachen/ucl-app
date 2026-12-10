@@ -5,7 +5,7 @@ import { Match } from '../models/match';
   providedIn: 'root'
 })
 export class MatchListState {
-  competitionSelectionnee: 'toutes' | '4480' | '4481' | '5071' = 'toutes';
+  competitionSelectionnee: 'toutes' | '4480' | '4481' | '5071' | '4501' | '4724' = 'toutes';
 
   // Ne garder que les matchs avec une cote élevée sur une victoire (équipe 1 ou 2).
   coteElevee = false;

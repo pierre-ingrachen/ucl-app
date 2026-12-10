@@ -169,7 +169,8 @@ class TestLigues(unittest.TestCase):
         import main
         self.assertEqual({i: n for i, n in main.DOMESTIC_LEAGUES.items()}, {i: LIGUES[i]["nom"] for i in main.DOMESTIC_LEAGUES})
         self.assertEqual(set(main.COMPETITIONS_EUROPE), {i for i, l in LIGUES.items() if l.get("europe")})
-        self.assertEqual({i for i, l in LIGUES.items() if l.get("civile")}, main.DOMESTIC_LEAGUES_ANNEE_CIVILE)
+        self.assertEqual({i for i, l in LIGUES.items() if l.get("civile") and not l.get("europe")},
+                         main.DOMESTIC_LEAGUES_ANNEE_CIVILE)
         self.assertEqual(set(LIGUES), set(main.DOMESTIC_LEAGUES) | set(main.COMPETITIONS_EUROPE))
 
 
