@@ -45,6 +45,19 @@ ALIAS_NOMS = {
     # ESPN : « Grasshopper Club Zürich » finit par « Zürich » et etait pris pour le FC Zürich (2026-11-22).
     "Grasshopper Club Zürich": "Grasshoppers", "Grasshopper Zürich": "Grasshoppers",
     "Grasshoppers Zürich": "Grasshoppers", "Grasshopper Club": "Grasshoppers", "GC Zürich": "Grasshoppers",
+    # Noms de The Odds API non reconnus (releve du 2026-12-10).
+    "HamKam": "Hamarkameratene", "Sporting Lisbon": "Sporting CP",
+    "Eintracht Frankfurt": "Ein Frankfurt", "Rapid Wien": "Rapid Vienna", "Slavia Praha": "Slavia Prague",
+    "Real Racing Club de Santander": "Racing de Santander", "Gazişehir Gaziantep": "Gaziantep",
+    "Hiroshima Sanfrecce FC": "Sanfrecce Hiroshima", "JEF United Chiba": "JEF United Ichihara-Chiba",
+    "Kyoto Purple Sanga": "Kyoto Sanga", "Tokyo Verdy": "Tokyo Verdy 1969",
+    "Los Angeles FC": "LAFC", "New York Red Bulls": "Red Bull New York",
+    "Atletico Mineiro": "Atlético-MG", "Clube Atlético Mineiro": "Atlético-MG",
+    "Atletico Paranaense": "Athletico-PR", "Athletico Paranaense-PR": "Athletico-PR",
+    "Bragantino-SP": "Red Bull Bragantino", "Shanghai SIPG FC": "Shanghai Port FC",
+    "Shenzhen Peng City FC": "Shenzhen Xinpengcheng", "LDU Quito": "Liga de Quito",
+    "C.D. Cuenca": "Deportivo Cuenca", "Universidad Católica del Ecuador": "Universidad Católica (Quito)",
+    "Atlético Huracán": "Huracán", "Nacional Asunción (Par)": "Nacional Asunción",
 }
 
 

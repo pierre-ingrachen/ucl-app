@@ -30,6 +30,8 @@ ALIAS_NOMS_CLUB = {
     "rheindorfaltach": "scraltach", "hamkam": "hamarkameratene", "leuven": "oud-heverleeleuven",
     "alaves": "deportivoalaves", "deportivolacoruna": "deportivodeacoruna",
     "nancy": "asnancylorraine", "hiroshimasanfrecce": "sanfreccehiroshima",  # « Nancy » tombait sur Annecy
+    "losangeles": "lafc", "newyorkredbulls": "redbullnewyork", "c.d.cuenca": "deportivocuenca",
+    "junior": "atleticojunior", "clubeatleticomineiro": "atletico-mg",
 }
 
 

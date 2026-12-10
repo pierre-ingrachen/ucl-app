@@ -12,6 +12,8 @@ from datetime import date
 
 import requests
 
+import odds
+
 from calendrier import espn, footballdata, odds_api, source
 from calendrier.equipes import Annuaire, normaliser
 from calendrier.ligues import LIGUES, saison
@@ -155,6 +157,24 @@ class TestGrasshopperZurich(unittest.TestCase):
                      pont={})
         self.assertIsNone(a.resoudre("Sauterelle Club Ville", "4675"))
         self.assertEqual(a.resoudre("FC Ville", "4675"), "20")
+
+
+class TestNomsOddsApi(unittest.TestCase):
+    """Noms de The Odds API qui ne ressemblent pas assez a ceux de la base (releve du 2026-12-10)."""
+
+    def test_cotes_associees(self):
+        for dom, ext, base_dom, base_ext in (
+                ("Los Angeles FC", "New York Red Bulls", "LAFC", "Red Bull New York"),
+                ("C.D. Cuenca", "Junior FC", "Deportivo Cuenca", "Atlético Junior")):
+            match = {"home_team": dom, "away_team": ext, "commence_time": "2027-03-01T00:00:00Z", "bookmakers": []}
+            interne = {"idEvent": "1", "dateEvent": "2027-03-01", "strHomeTeam": base_dom, "strAwayTeam": base_ext}
+            self.assertIn("1", odds.associer_cotes([match], [interne]), dom)
+
+    def test_annuaire(self):
+        for fournisseur, base in (("HamKam", "Hamarkameratene"), ("New York Red Bulls", "Red Bull New York"),
+                                  ("Universidad Católica del Ecuador", "Universidad Católica (Quito)")):
+            self.assertEqual(normaliser(fournisseur), normaliser(base))
+        self.assertNotEqual(normaliser("Universidad Católica del Ecuador"), normaliser("Universidad Católica"))
 
 
 class TestLigues(unittest.TestCase):
