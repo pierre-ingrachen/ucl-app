@@ -66,11 +66,10 @@ done
 
 echo ""
 echo "  Site pret : http://localhost:4200"
-echo "  Fermez la fenetre Chrome (ou Ctrl+C) pour arreter les serveurs."
+echo "  Ctrl+C (ou fermer cette fenetre du Terminal) pour arreter les serveurs."
 echo ""
 
-# On ouvre le site dans Chrome (profil habituel) puis on surveille l'onglet :
-# quand plus aucun onglet Chrome ne pointe vers localhost:4200, on arrete tout.
+# On ouvre le site dans Chrome (profil habituel). Fermer l'onglet n'arrete pas les serveurs.
 if [ -d "/Applications/Google Chrome.app" ]; then
     if [ "$MODE" = "bet" ]; then
         # Deux fenetres Chrome : site a gauche (50%), Winamax a droite (50%)
@@ -96,35 +95,9 @@ BET_EOF
         open -a "Google Chrome" "$URL_SITE"
     fi
 
-    # Laisse le temps a l'onglet de s'ouvrir avant de commencer a surveiller.
-    sleep 5
-
-    onglet_ouvert() {
-        osascript <<'EOF' 2>/dev/null | grep -q "1"
-tell application "Google Chrome"
-    if not running then return "0"
-    repeat with w in windows
-        repeat with t in tabs of w
-            if URL of t contains "localhost:4200" then return "1"
-        end repeat
-    end repeat
-    return "0"
-end tell
-EOF
-    }
-
-    while onglet_ouvert; do
-        sleep 2
-    done
-
-    echo ""
-    echo "Onglet localhost:4200 ferme."
-    cleanup
-    trap - EXIT INT TERM
-
-    # Fermeture de la fenetre du Terminal.
-    osascript -e 'tell application "Terminal" to close (every window whose name contains "start.command")' 2>/dev/null || true
-    exit 0
+    # Les serveurs tournent jusqu'a ce que Pierre les arrete lui-meme
+    # (Ctrl+C ou fermeture de la fenetre du Terminal) : fermer l'onglet ne coupe rien.
+    wait
 else
     echo "Google Chrome introuvable, ouverture dans le navigateur par defaut."
     open "http://localhost:4200"

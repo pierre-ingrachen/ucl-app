@@ -1,23 +1,32 @@
-.container { max-width: 900px; margin: 0 auto; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.container { max-width: 800px; margin: 0 auto; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
 h1 { text-align: center; color: #0c1c38; }
 .text-center { text-align: center; color: #666; }
-.carte {
-  position: relative; background: white; border-radius: 10px; margin-bottom: 20px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s;
+.jours { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.jour {
+  padding: 8px 20px; border-radius: 15px; border: 1px solid #ccc; background: #eee; color: #333;
+  font-size: 0.95em; font-weight: bold; cursor: pointer;
 }
-.carte:hover { transform: translateY(-3px); }
-.lien { display: block; padding: 20px; color: inherit; text-decoration: none; text-align: center; }
-.date-time { font-size: 0.85em; color: #777; font-weight: bold; margin-bottom: 12px; }
-.equipes { display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; }
-.equipe { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 15px; font-weight: bold; color: #0c1c38; }
-.equipe img { width: 28px; height: 28px; object-fit: contain; }
+
+.jour.actif { background: #0c1c38; border-color: #0c1c38; color: white; }
+.carte {
+  position: relative; background: white; border-radius: 10px; margin-bottom: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; transition: transform 0.2s;
+}
+.carte:hover { transform: translateY(-5px); }
+.lien { display: block; padding: 10px 40px 10px 16px; color: inherit; text-decoration: none; }
+.ligne { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.date-time { font-size: 0.9em; color: #777; font-weight: bold; white-space: nowrap; }
+.equipes { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.9em; flex-wrap: wrap; }
+.equipe { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 15px; font-weight: bold; color: #0c1c38; }
+.equipe img { width: 22px; height: 22px; object-fit: contain; }
 .equipe.choisie { background: #e0e7ff; color: #1e3a8a; }
-.vs { font-weight: bold; color: #ccc; }
-.resume { margin-top: 12px; color: #0c1c38; }
-.attendue { color: #888; font-size: 0.9em; margin-left: 6px; }
-.note { margin-top: 8px; color: #555; font-size: 0.9em; font-style: italic; }
+.tiret { font-weight: bold; color: #ccc; }
+.attendue { color: #888; font-size: 1em; margin-left: 6px; }
+.note { margin-top: 3px; color: #444; font-size: 0.85em; font-style: italic; white-space: pre-wrap; overflow-wrap: anywhere; }
 .suppr {
-  position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border: none; border-radius: 50%;
-  background: transparent; color: #aaa; cursor: pointer; font-size: 0.9em;
+  position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border: none; border-radius: 50%;
+  background: transparent; color: #aaa; cursor: pointer; font-size: 0.85em;
 }
 .suppr:hover { background: #fee2e2; color: #b91c1c; }
+
+.envoi { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 0 0 16px; }

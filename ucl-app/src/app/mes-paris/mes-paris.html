@@ -4,29 +4,51 @@
   @if (paris.length === 0) {
     <p class="text-center">Aucune note pour l'instant. Ouvre un match et remplis la boîte « Mon pari ».</p>
   } @else {
-    @for (p of paris; track p.idMatch) {
+    <div class="jours" role="group" aria-label="Filtrer par jour">
+      <button type="button" class="jour" [class.actif]="jourChoisi === ''" (click)="jourChoisi = ''">
+        Tous ({{ paris.length }})
+      </button>
+      @for (j of jours(); track j.date) {
+        <button type="button" class="jour" [class.actif]="jourChoisi === j.date" (click)="jourChoisi = j.date">
+          {{ j.date ? (j.date | date:'EEE d MMM' | titlecase) : 'Sans date' }} ({{ j.nb }})
+        </button>
+      }
+    </div>
+
+    @if (competitions().length > 0) {
+      <div class="jours" role="group" aria-label="Filtrer par compétition européenne">
+        <button type="button" class="jour" [class.actif]="competitionChoisie === ''" (click)="competitionChoisie = ''">
+          Toutes compétitions
+        </button>
+        @for (c of competitions(); track c.nom) {
+          <button type="button" class="jour" [class.actif]="competitionChoisie === c.nom" (click)="competitionChoisie = c.nom">
+            {{ c.nom }} ({{ c.nb }})
+          </button>
+        }
+      </div>
+    }
+
+    <div class="envoi">
+      <button type="button" class="jour actif" (click)="envoyerParMail()">✉ Envoyer ces notes par mail (Outlook)</button>
+    </div>
+
+    @for (p of parisAffiches(); track p.idMatch) {
       <div class="carte">
         <a class="lien" [routerLink]="['/match', p.idMatch]">
-          <div class="date-time">
-            @if (p.dateEvent) { {{ p.dateEvent | date:'EEEE d MMMM' | titlecase }} }
-            @if (p.heure) { · {{ p.heure.substring(0, 5) }} }
-            @if (p.ligue) { · {{ p.ligue }} }
-          </div>
-          <div class="equipes">
-            <span class="equipe" [class.choisie]="p.equipe === 'home'">
-              @if (p.badgeDomicile) { <img [src]="p.badgeDomicile" alt=""> }
-              {{ p.domicile }}
+          <div class="ligne">
+            <span class="date-time">{{ quand(p) }}</span>
+            <span class="equipes">
+              <span class="equipe" [class.choisie]="p.equipe === 'home'">
+                @if (p.badgeDomicile) { <img [src]="p.badgeDomicile" alt=""> }
+                {{ p.domicile }}@if (p.equipe === 'home' && p.cote) { <b> @ {{ p.cote | number:'1.2-2' }}</b> }
+              </span>
+              <span class="tiret">-</span>
+              <span class="equipe" [class.choisie]="p.equipe === 'away'">
+                @if (p.badgeExterieur) { <img [src]="p.badgeExterieur" alt=""> }
+                {{ p.exterieur }}@if (p.equipe === 'away' && p.cote) { <b> @ {{ p.cote | number:'1.2-2' }}</b> }
+              </span>
+              @if (p.coteAttendue) { <span class="attendue">(attendue : {{ p.coteAttendue | number:'1.2-2' }})</span> }
             </span>
-            <span class="vs">VS</span>
-            <span class="equipe" [class.choisie]="p.equipe === 'away'">
-              @if (p.badgeExterieur) { <img [src]="p.badgeExterieur" alt=""> }
-              {{ p.exterieur }}
-            </span>
-          </div>
-          <div class="resume">
-            @if (equipeChoisie(p)) { <strong>{{ equipeChoisie(p) }}</strong> }
-            @if (p.cote) { @ <strong>{{ p.cote | number:'1.2-2' }}</strong> }
-            @if (p.coteAttendue) { <span class="attendue">(attendue : {{ p.coteAttendue | number:'1.2-2' }})</span> }
           </div>
           @if (p.note) { <div class="note">{{ p.note }}</div> }
         </a>
