@@ -66,37 +66,37 @@
   },
   "2489208": {
    "bookmaker": "Winamax",
-   "domicile": 1.6,
-   "nul": 4.0,
-   "exterieure": 3.7
+   "domicile": 1.54,
+   "nul": 4.1,
+   "exterieure": 3.95
   },
   "2489201": {
    "bookmaker": "Winamax",
-   "domicile": 2.15,
+   "domicile": 2.1,
    "nul": 3.25,
-   "exterieure": 2.6
+   "exterieure": 2.7
   },
   "2489204": {
    "bookmaker": "Winamax",
-   "domicile": 1.08,
+   "domicile": 1.07,
    "nul": 8.0,
    "exterieure": 11.0
   },
   "2489203": {
    "bookmaker": "Winamax",
-   "domicile": 2.5,
+   "domicile": 2.45,
    "nul": 3.35,
-   "exterieure": 2.2
+   "exterieure": 2.25
   },
   "2489206": {
    "bookmaker": "Winamax",
    "domicile": 2.95,
    "nul": 3.65,
-   "exterieure": 1.82
+   "exterieure": 1.88
   },
   "2489205": {
    "bookmaker": "Winamax",
-   "domicile": 1.52,
+   "domicile": 1.54,
    "nul": 4.1,
    "exterieure": 3.9
   },
@@ -763,26 +763,26 @@
   "2494517": {
    "bookmaker": "Unibet",
    "domicile": 2.1,
-   "nul": 3.25,
-   "exterieure": 2.65
+   "nul": 3.15,
+   "exterieure": 2.7
   },
   "2494513": {
    "bookmaker": "Unibet",
-   "domicile": 1.72,
+   "domicile": 1.75,
    "nul": 3.4,
    "exterieure": 3.4
   },
   "2494516": {
    "bookmaker": "Unibet",
-   "domicile": 1.48,
+   "domicile": 1.49,
    "nul": 4.0,
-   "exterieure": 4.1
+   "exterieure": 4.2
   },
   "2494514": {
    "bookmaker": "Unibet",
-   "domicile": 1.39,
-   "nul": 4.05,
-   "exterieure": 4.7
+   "domicile": 1.4,
+   "nul": 4.1,
+   "exterieure": 4.75
   },
   "x4668-espn-22022-espn-13033-2026-12-11": {
    "bookmaker": "Winamax",
@@ -1293,12 +1293,51 @@
    "domicile": 1.48,
    "nul": 4.0,
    "exterieure": 4.4
+  },
+  "2489210": {
+   "bookmaker": "Winamax",
+   "domicile": 4.1,
+   "nul": 3.9,
+   "exterieure": 1.5
+  },
+  "2489212": {
+   "bookmaker": "Winamax",
+   "domicile": 2.0,
+   "nul": 3.45,
+   "exterieure": 2.6
+  },
+  "2489213": {
+   "bookmaker": "Winamax",
+   "domicile": 2.6,
+   "nul": 3.55,
+   "exterieure": 1.98
+  },
+  "2494521": {
+   "bookmaker": "Unibet",
+   "domicile": 1.48,
+   "nul": 3.75,
+   "exterieure": 4.05
+  },
+  "2494519": {
+   "bookmaker": "Unibet",
+   "domicile": 2.45,
+   "nul": 3.4,
+   "exterieure": 2.05
+  },
+  "2494518": {
+   "bookmaker": "Unibet",
+   "domicile": 1.54,
+   "nul": 3.55,
+   "exterieure": 3.9
   }
  },
  "quota": {
-  "restant": "352",
-  "utilise": "148"
+  "restant": "350",
+  "utilise": "150"
  },
  "dernier_releve_complet": "2026-12-11",
- "relances_faites": []
+ "relances_faites": [
+  "4337:2026-12-12",
+  "4330:2026-12-12"
+ ]
 }

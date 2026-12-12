@@ -3184,5 +3184,77 @@
   "mise": 0.2273,
   "statut": "perdu",
   "gain": -0.2273
+ },
+ {
+  "idEvent": "2514058",
+  "date": "2026-12-12",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Gil Vicente",
+  "equipeExterieur": "Sporting CP",
+  "issue": "domicile",
+  "coteBookmaker": 4.1,
+  "bookmaker": "Winamax",
+  "coteModele": 2.59,
+  "butsAttendus": [
+   1.38,
+   1.31
+  ],
+  "mise": 0.2439,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506321",
+  "date": "2026-12-12",
+  "ligue": "La Liga",
+  "equipeDomicile": "Málaga",
+  "equipeExterieur": "Barcelona",
+  "issue": "domicile",
+  "coteBookmaker": 13.5,
+  "bookmaker": "Winamax",
+  "coteModele": 6.55,
+  "butsAttendus": [
+   1.0,
+   2.27
+  ],
+  "mise": 0.0741,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2508842",
+  "date": "2026-12-12",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Stuttgart",
+  "equipeExterieur": "Union Berlin",
+  "issue": "exterieure",
+  "coteBookmaker": 5.9,
+  "bookmaker": "Winamax",
+  "coteModele": 4.44,
+  "butsAttendus": [
+   1.79,
+   1.07
+  ],
+  "mise": 0.1695,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527856",
+  "date": "2026-12-12",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Eyüpspor",
+  "equipeExterieur": "Galatasaray",
+  "issue": "domicile",
+  "coteBookmaker": 10.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.54,
+  "butsAttendus": [
+   1.05,
+   2.1
+  ],
+  "mise": 0.1,
+  "statut": "en_attente",
+  "gain": null
  }
 ]
