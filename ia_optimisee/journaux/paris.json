@@ -253,5 +253,35 @@
   "mise": 0.2273,
   "statut": "perdu",
   "gain": -0.2273
+ },
+ {
+  "idEvent": "2506327",
+  "date": "2026-12-13",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Sociedad",
+  "equipeExterieur": "Getafe",
+  "issue": "exterieure",
+  "coteBookmaker": 5.3,
+  "bookmaker": "Winamax",
+  "coteModele": 4.14,
+  "probaModele": 0.2414,
+  "mise": 0.1887,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482285",
+  "date": "2026-12-13",
+  "ligue": "Serie A",
+  "equipeDomicile": "Parma",
+  "equipeExterieur": "Fiorentina",
+  "issue": "domicile",
+  "coteBookmaker": 4.8,
+  "bookmaker": "Winamax",
+  "coteModele": 4.01,
+  "probaModele": 0.2491,
+  "mise": 0.2083,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

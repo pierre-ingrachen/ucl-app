@@ -3200,8 +3200,8 @@
    1.31
   ],
   "mise": 0.2439,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2439
  },
  {
   "idEvent": "2506321",
@@ -3218,8 +3218,8 @@
    2.27
   ],
   "mise": 0.0741,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0741
  },
  {
   "idEvent": "2508842",
@@ -3236,8 +3236,8 @@
    1.07
   ],
   "mise": 0.1695,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1695
  },
  {
   "idEvent": "2527856",
@@ -3254,6 +3254,168 @@
    2.1
   ],
   "mise": 0.1,
+  "statut": "perdu",
+  "gain": -0.1
+ },
+ {
+  "idEvent": "2514052",
+  "date": "2026-12-13",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Porto",
+  "equipeExterieur": "Estrela Amadora",
+  "issue": "exterieure",
+  "coteBookmaker": 14.5,
+  "bookmaker": "Winamax",
+  "coteModele": 7.56,
+  "butsAttendus": [
+   2.27,
+   0.89
+  ],
+  "mise": 0.069,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489202",
+  "date": "2026-12-13",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Ajax",
+  "equipeExterieur": "Cambuur",
+  "issue": "exterieure",
+  "coteBookmaker": 6.0,
+  "bookmaker": "Winamax",
+  "coteModele": 4.71,
+  "butsAttendus": [
+   1.88,
+   1.07
+  ],
+  "mise": 0.1667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506319",
+  "date": "2026-12-13",
+  "ligue": "La Liga",
+  "equipeDomicile": "Atlético Madrid",
+  "equipeExterieur": "Valencia",
+  "issue": "exterieure",
+  "coteBookmaker": 7.75,
+  "bookmaker": "Winamax",
+  "coteModele": 5.07,
+  "butsAttendus": [
+   1.87,
+   1.0
+  ],
+  "mise": 0.129,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506324",
+  "date": "2026-12-13",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Madrid",
+  "equipeExterieur": "Osasuna",
+  "issue": "exterieure",
+  "coteBookmaker": 15.0,
+  "bookmaker": "Winamax",
+  "coteModele": 7.1,
+  "butsAttendus": [
+   2.24,
+   0.92
+  ],
+  "mise": 0.0667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506327",
+  "date": "2026-12-13",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Sociedad",
+  "equipeExterieur": "Getafe",
+  "issue": "exterieure",
+  "coteBookmaker": 5.3,
+  "bookmaker": "Winamax",
+  "coteModele": 4.21,
+  "butsAttendus": [
+   1.6,
+   1.01
+  ],
+  "mise": 0.1887,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482284",
+  "date": "2026-12-13",
+  "ligue": "Serie A",
+  "equipeDomicile": "Inter Milan",
+  "equipeExterieur": "Torino",
+  "issue": "exterieure",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Winamax",
+  "coteModele": 6.41,
+  "butsAttendus": [
+   2.12,
+   0.94
+  ],
+  "mise": 0.1053,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2482285",
+  "date": "2026-12-13",
+  "ligue": "Serie A",
+  "equipeDomicile": "Parma",
+  "equipeExterieur": "Fiorentina",
+  "issue": "domicile",
+  "coteBookmaker": 4.8,
+  "bookmaker": "Winamax",
+  "coteModele": 2.65,
+  "butsAttendus": [
+   1.4,
+   1.38
+  ],
+  "mise": 0.2083,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2540010",
+  "date": "2026-12-13",
+  "ligue": "Super League",
+  "equipeDomicile": "AEK Athens",
+  "equipeExterieur": "Volos",
+  "issue": "exterieure",
+  "coteBookmaker": 11.0,
+  "bookmaker": "Winamax",
+  "coteModele": 6.59,
+  "butsAttendus": [
+   2.13,
+   0.92
+  ],
+  "mise": 0.0909,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2399227",
+  "date": "2026-12-13",
+  "ligue": "Eliteserien",
+  "equipeDomicile": "Rosenborg",
+  "equipeExterieur": "KFUM-Kameratene Oslo",
+  "issue": "exterieure",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Winamax",
+  "coteModele": 7.96,
+  "butsAttendus": [
+   2.43,
+   0.93
+  ],
+  "mise": 0.1053,
   "statut": "en_attente",
   "gain": null
  }
