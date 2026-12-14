@@ -266,8 +266,8 @@
   "coteModele": 4.14,
   "probaModele": 0.2414,
   "mise": 0.1887,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1887
  },
  {
   "idEvent": "2482285",
@@ -281,7 +281,7 @@
   "coteModele": 4.01,
   "probaModele": 0.2491,
   "mise": 0.2083,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.7915
  }
 ]
