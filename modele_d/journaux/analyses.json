@@ -11787,7 +11787,7 @@
    4.6,
    5.8
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494147": {
   "date": "2026-12-14",
@@ -11805,7 +11805,7 @@
    3.55,
    1.74
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506323": {
   "date": "2026-12-14",
@@ -11823,7 +11823,7 @@
    3.2,
    2.75
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2482282": {
   "date": "2026-12-14",
@@ -11841,7 +11841,7 @@
    4.75,
    6.25
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482283": {
   "date": "2026-12-14",
@@ -11859,7 +11859,7 @@
    3.8,
    3.8
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2527855": {
   "date": "2026-12-14",
@@ -11877,7 +11877,7 @@
    4.1,
    1.39
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2490346": {
   "date": "2026-12-14",
@@ -11913,6 +11913,6 @@
    3.1,
    3.15
   ],
-  "resultat": null
+  "resultat": "nul"
  }
 }
