@@ -9843,7 +9843,7 @@
    3.35,
    3.45
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2490344": {
   "date": "2026-12-12",
@@ -10509,7 +10509,7 @@
    3.55,
    1.62
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2490349": {
   "date": "2026-12-12",
@@ -10527,7 +10527,7 @@
    3.4,
    2.9
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2490350": {
   "date": "2026-12-12",
@@ -10545,7 +10545,7 @@
    3.7,
    3.3
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2540012": {
   "date": "2026-12-12",
@@ -10617,7 +10617,7 @@
    4.9,
    5.4
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493426": {
   "date": "2026-12-12",
@@ -10635,7 +10635,7 @@
    3.8,
    3.2
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2493427": {
   "date": "2026-12-12",
@@ -10653,7 +10653,7 @@
    4.4,
    4.4
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2499794": {
   "date": "2026-12-12",
@@ -11409,7 +11409,7 @@
    3.35,
    2.75
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2490347": {
   "date": "2026-12-13",
@@ -11427,7 +11427,7 @@
    3.4,
    1.98
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2490348": {
   "date": "2026-12-13",
@@ -11661,7 +11661,7 @@
    4.4,
    4.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493424": {
   "date": "2026-12-13",
@@ -11679,7 +11679,7 @@
    4.1,
    4.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493425": {
   "date": "2026-12-13",
@@ -11697,7 +11697,7 @@
    3.55,
    2.95
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2499793": {
   "date": "2026-12-13",
@@ -11895,7 +11895,7 @@
    3.25,
    2.9
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2540014": {
   "date": "2026-12-14",
@@ -11914,5 +11914,41 @@
    3.15
   ],
   "resultat": "nul"
+ },
+ "2490216": {
+  "date": "2026-12-16",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Jagiellonia Białystok",
+  "equipeExterieur": "Pogoń Szczecin",
+  "probas": [
+   0.4014,
+   0.2769,
+   0.3217
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.84,
+   3.45,
+   3.0
+  ],
+  "resultat": null
+ },
+ "2539967": {
+  "date": "2026-12-16",
+  "ligue": "Super League",
+  "equipeDomicile": "Atromitos",
+  "equipeExterieur": "AEK Athens",
+  "probas": [
+   0.1575,
+   0.2014,
+   0.6411
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   5.0,
+   4.0,
+   1.44
+  ],
+  "resultat": null
  }
 }
