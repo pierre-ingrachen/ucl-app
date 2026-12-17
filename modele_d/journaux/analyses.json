@@ -11949,6 +11949,24 @@
    4.0,
    1.44
   ],
+  "resultat": "exterieure"
+ },
+ "2490219": {
+  "date": "2026-12-17",
+  "ligue": "Ekstraklasa",
+  "equipeDomicile": "Wisła Płock",
+  "equipeExterieur": "Lech Poznań",
+  "probas": [
+   0.203,
+   0.2363,
+   0.5606
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.25,
+   3.55,
+   1.7
+  ],
   "resultat": null
  }
 }
