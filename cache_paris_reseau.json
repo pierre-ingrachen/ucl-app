@@ -3436,5 +3436,59 @@
   "mise": 0.16,
   "statut": "gagne",
   "gain": 0.84
+ },
+ {
+  "idEvent": "2482297",
+  "date": "2026-12-18",
+  "ligue": "Serie A",
+  "equipeDomicile": "Lecce",
+  "equipeExterieur": "Inter Milan",
+  "issue": "domicile",
+  "coteBookmaker": 8.0,
+  "bookmaker": "Winamax",
+  "coteModele": 4.12,
+  "butsAttendus": [
+   1.09,
+   1.71
+  ],
+  "mise": 0.125,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2508846",
+  "date": "2026-12-18",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Bayern Munich",
+  "equipeExterieur": "Werder Bremen",
+  "issue": "exterieure",
+  "coteBookmaker": 6.0,
+  "bookmaker": "Winamax",
+  "coteModele": 4.2,
+  "butsAttendus": [
+   1.67,
+   1.05
+  ],
+  "mise": 0.1667,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2527865",
+  "date": "2026-12-18",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Kasımpaşa",
+  "equipeExterieur": "Fenerbahçe",
+  "issue": "domicile",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Winamax",
+  "coteModele": 3.24,
+  "butsAttendus": [
+   1.28,
+   1.58
+  ],
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
  }
 ]
