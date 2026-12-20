@@ -12111,7 +12111,7 @@
    3.25,
    3.65
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2514067": {
   "date": "2026-12-19",
@@ -12129,7 +12129,7 @@
    3.0,
    2.5
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2489210": {
   "date": "2026-12-19",
@@ -12147,7 +12147,7 @@
    3.65,
    1.68
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2489212": {
   "date": "2026-12-19",
@@ -12165,7 +12165,7 @@
    3.3,
    2.25
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2489213": {
   "date": "2026-12-19",
@@ -12183,7 +12183,7 @@
    3.5,
    1.96
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2496816": {
   "date": "2026-12-19",
@@ -12201,7 +12201,7 @@
    3.2,
    2.55
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2496820": {
   "date": "2026-12-19",
@@ -12219,7 +12219,7 @@
    3.3,
    2.5
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2496821": {
   "date": "2026-12-19",
@@ -12237,7 +12237,7 @@
    3.5,
    3.05
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2496823": {
   "date": "2026-12-19",
@@ -12255,7 +12255,7 @@
    3.25,
    2.6
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494150": {
   "date": "2026-12-19",
@@ -12273,7 +12273,7 @@
    4.7,
    6.5
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494151": {
   "date": "2026-12-19",
@@ -12291,7 +12291,7 @@
    3.75,
    3.55
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494154": {
   "date": "2026-12-19",
@@ -12309,7 +12309,7 @@
    6.75,
    9.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494156": {
   "date": "2026-12-19",
@@ -12327,7 +12327,7 @@
    3.75,
    3.25
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494157": {
   "date": "2026-12-19",
@@ -12345,7 +12345,7 @@
    3.55,
    4.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506329": {
   "date": "2026-12-19",
@@ -12363,7 +12363,7 @@
    9.5,
    11.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506331": {
   "date": "2026-12-19",
@@ -12381,7 +12381,7 @@
    3.2,
    3.2
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2506332": {
   "date": "2026-12-19",
@@ -12399,7 +12399,7 @@
    4.5,
    4.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506337": {
   "date": "2026-12-19",
@@ -12417,7 +12417,7 @@
    3.45,
    2.1
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482288": {
   "date": "2026-12-19",
@@ -12435,7 +12435,7 @@
    3.5,
    3.7
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2482289": {
   "date": "2026-12-19",
@@ -12453,7 +12453,7 @@
    3.45,
    2.5
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2482291": {
   "date": "2026-12-19",
@@ -12471,7 +12471,7 @@
    3.4,
    3.55
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2508848": {
   "date": "2026-12-19",
@@ -12489,7 +12489,7 @@
    3.7,
    3.1
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2508849": {
   "date": "2026-12-19",
@@ -12507,7 +12507,7 @@
    5.3,
    4.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508850": {
   "date": "2026-12-19",
@@ -12525,7 +12525,7 @@
    4.4,
    3.85
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508851": {
   "date": "2026-12-19",
@@ -12543,7 +12543,7 @@
    4.0,
    2.85
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508854": {
   "date": "2026-12-19",
@@ -12561,7 +12561,7 @@
    3.9,
    3.55
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2527860": {
   "date": "2026-12-19",
@@ -12579,7 +12579,7 @@
    3.75,
    4.0
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2527861": {
   "date": "2026-12-19",
@@ -12597,7 +12597,7 @@
    4.5,
    6.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2527862": {
   "date": "2026-12-19",
@@ -12615,7 +12615,7 @@
    6.0,
    7.25
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2540019": {
   "date": "2026-12-19",
@@ -12633,7 +12633,7 @@
    3.7,
    1.49
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2540022": {
   "date": "2026-12-19",
@@ -12651,7 +12651,7 @@
    3.0,
    2.25
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2540023": {
   "date": "2026-12-19",
@@ -12669,7 +12669,7 @@
    3.15,
    2.95
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493428": {
   "date": "2026-12-19",
@@ -12741,7 +12741,7 @@
    3.5,
    3.8
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494519": {
   "date": "2026-12-19",
@@ -12759,7 +12759,7 @@
    3.25,
    2.85
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494521": {
   "date": "2026-12-19",
@@ -12777,7 +12777,7 @@
    3.4,
    3.7
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494523": {
   "date": "2026-12-19",
@@ -12794,6 +12794,744 @@
    1.79,
    3.7,
    3.1
+  ],
+  "resultat": "domicile"
+ },
+ "2514061": {
+  "date": "2026-12-20",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Nacional de Madeira",
+  "equipeExterieur": "Moreirense",
+  "probas": [
+   0.3995,
+   0.2908,
+   0.3098
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.3,
+   2.9,
+   2.8
+  ],
+  "resultat": null
+ },
+ "2514063": {
+  "date": "2026-12-20",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Santa Clara",
+  "equipeExterieur": "Vitória de Guimarães",
+  "probas": [
+   0.4835,
+   0.2731,
+   0.2434
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.25,
+   3.05,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2514068": {
+  "date": "2026-12-20",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Estrela Amadora",
+  "equipeExterieur": "Marítimo",
+  "probas": [
+   0.4677,
+   0.2678,
+   0.2645
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.94,
+   3.2,
+   3.15
+  ],
+  "resultat": null
+ },
+ "2489211": {
+  "date": "2026-12-20",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "PSV Eindhoven",
+  "equipeExterieur": "PEC Zwolle",
+  "probas": [
+   0.8301,
+   0.1102,
+   0.0597
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.09,
+   8.0,
+   11.0
+  ],
+  "resultat": null
+ },
+ "2489214": {
+  "date": "2026-12-20",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Feyenoord",
+  "equipeExterieur": "Twente",
+  "probas": [
+   0.4305,
+   0.2404,
+   0.3291
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.86,
+   3.7,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2489215": {
+  "date": "2026-12-20",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Go Ahead Eagles",
+  "equipeExterieur": "Ajax",
+  "probas": [
+   0.1754,
+   0.1972,
+   0.6274
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.9,
+   4.3,
+   1.48
+  ],
+  "resultat": null
+ },
+ "2489216": {
+  "date": "2026-12-20",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "NEC Nijmegen",
+  "equipeExterieur": "ADO Den Haag",
+  "probas": [
+   0.6353,
+   0.2108,
+   0.1539
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.39,
+   4.5,
+   4.6
+  ],
+  "resultat": null
+ },
+ "2489217": {
+  "date": "2026-12-20",
+  "ligue": "Eredivisie",
+  "equipeDomicile": "Cambuur",
+  "equipeExterieur": "Groningen",
+  "probas": [
+   0.407,
+   0.2472,
+   0.3458
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.3,
+   3.55,
+   2.15
+  ],
+  "resultat": null
+ },
+ "2496817": {
+  "date": "2026-12-20",
+  "ligue": "Pro League",
+  "equipeDomicile": "Westerlo",
+  "equipeExterieur": "Gent",
+  "probas": [
+   0.3064,
+   0.2521,
+   0.4414
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.6,
+   3.35,
+   2.1
+  ],
+  "resultat": null
+ },
+ "2496818": {
+  "date": "2026-12-20",
+  "ligue": "Pro League",
+  "equipeDomicile": "Standard Liège",
+  "equipeExterieur": "Anderlecht",
+  "probas": [
+   0.3669,
+   0.2683,
+   0.3648
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.85,
+   3.35,
+   1.98
+  ],
+  "resultat": null
+ },
+ "2496819": {
+  "date": "2026-12-20",
+  "ligue": "Pro League",
+  "equipeDomicile": "Sint-Truiden",
+  "equipeExterieur": "Kortrijk",
+  "probas": [
+   0.6128,
+   0.2169,
+   0.1703
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.35,
+   4.7,
+   5.1
+  ],
+  "resultat": null
+ },
+ "2496824": {
+  "date": "2026-12-20",
+  "ligue": "Pro League",
+  "equipeDomicile": "Union Saint-Gilloise",
+  "equipeExterieur": "Club Brugge",
+  "probas": [
+   0.4798,
+   0.2394,
+   0.2808
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.0,
+   3.55,
+   2.55
+  ],
+  "resultat": null
+ },
+ "2494152": {
+  "date": "2026-12-20",
+  "ligue": "Premier League",
+  "equipeDomicile": "Arsenal",
+  "equipeExterieur": "Manchester United",
+  "probas": [
+   0.7159,
+   0.1734,
+   0.1107
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.36,
+   5.2,
+   6.0
+  ],
+  "resultat": null
+ },
+ "2494155": {
+  "date": "2026-12-20",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brighton and Hove Albion",
+  "equipeExterieur": "Ipswich Town",
+  "probas": [
+   0.739,
+   0.1666,
+   0.0944
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.29,
+   5.5,
+   7.75
+  ],
+  "resultat": null
+ },
+ "2494158": {
+  "date": "2026-12-20",
+  "ligue": "Premier League",
+  "equipeDomicile": "Nottingham Forest",
+  "equipeExterieur": "Everton",
+  "probas": [
+   0.4227,
+   0.2714,
+   0.3059
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.1,
+   3.25,
+   3.2
+  ],
+  "resultat": null
+ },
+ "2494159": {
+  "date": "2026-12-20",
+  "ligue": "Premier League",
+  "equipeDomicile": "Sunderland",
+  "equipeExterieur": "Crystal Palace",
+  "probas": [
+   0.4383,
+   0.2723,
+   0.2894
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.3,
+   3.2,
+   2.85
+  ],
+  "resultat": null
+ },
+ "2506333": {
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Celta Vigo",
+  "equipeExterieur": "Atlético Madrid",
+  "probas": [
+   0.2742,
+   0.2597,
+   0.4661
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.6,
+   3.2,
+   2.0
+  ],
+  "resultat": null
+ },
+ "2506334": {
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Deportivo Alavés",
+  "equipeExterieur": "Elche",
+  "probas": [
+   0.5055,
+   0.2668,
+   0.2276
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.74,
+   3.5,
+   4.2
+  ],
+  "resultat": null
+ },
+ "2506335": {
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Deportivo de A Coruña",
+  "equipeExterieur": "Real Madrid",
+  "probas": [
+   0.1354,
+   0.1874,
+   0.6771
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   9.5,
+   7.0,
+   1.19
+  ],
+  "resultat": null
+ },
+ "2506336": {
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Getafe",
+  "equipeExterieur": "Levante",
+  "probas": [
+   0.4163,
+   0.2966,
+   0.2871
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.35,
+   3.05,
+   2.95
+  ],
+  "resultat": null
+ },
+ "2506338": {
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Rayo Vallecano",
+  "equipeExterieur": "Málaga",
+  "probas": [
+   0.6015,
+   0.2298,
+   0.1686
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.5,
+   4.3,
+   5.1
+  ],
+  "resultat": null
+ },
+ "2482290": {
+  "date": "2026-12-20",
+  "ligue": "Serie A",
+  "equipeDomicile": "Genoa",
+  "equipeExterieur": "Udinese",
+  "probas": [
+   0.464,
+   0.2802,
+   0.2558
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.2,
+   3.0,
+   3.3
+  ],
+  "resultat": null
+ },
+ "2482292": {
+  "date": "2026-12-20",
+  "ligue": "Serie A",
+  "equipeDomicile": "Atalanta",
+  "equipeExterieur": "Napoli",
+  "probas": [
+   0.3751,
+   0.2842,
+   0.3406
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.3,
+   3.7,
+   2.4
+  ],
+  "resultat": null
+ },
+ "2482293": {
+  "date": "2026-12-20",
+  "ligue": "Serie A",
+  "equipeDomicile": "Fiorentina",
+  "equipeExterieur": "Bologna",
+  "probas": [
+   0.317,
+   0.2852,
+   0.3978
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.05,
+   3.35,
+   3.2
+  ],
+  "resultat": null
+ },
+ "2482294": {
+  "date": "2026-12-20",
+  "ligue": "Serie A",
+  "equipeDomicile": "Torino",
+  "equipeExterieur": "Cagliari",
+  "probas": [
+   0.4658,
+   0.2842,
+   0.25
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.98,
+   3.1,
+   3.85
+  ],
+  "resultat": null
+ },
+ "2482296": {
+  "date": "2026-12-20",
+  "ligue": "Serie A",
+  "equipeDomicile": "Venezia",
+  "equipeExterieur": "Monza",
+  "probas": [
+   0.3643,
+   0.2973,
+   0.3383
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.15,
+   3.35,
+   2.85
+  ],
+  "resultat": null
+ },
+ "2508847": {
+  "date": "2026-12-20",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Freiburg",
+  "equipeExterieur": "Stuttgart",
+  "probas": [
+   0.4878,
+   0.2504,
+   0.2618
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.88,
+   3.65,
+   3.2
+  ],
+  "resultat": null
+ },
+ "2508852": {
+  "date": "2026-12-20",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Schalke 04",
+  "equipeExterieur": "Borussia Mönchengladbach",
+  "probas": [
+   0.4184,
+   0.2736,
+   0.3081
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.1,
+   3.65,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2508853": {
+  "date": "2026-12-20",
+  "ligue": "Bundesliga",
+  "equipeDomicile": "Union Berlin",
+  "equipeExterieur": "Hoffenheim",
+  "probas": [
+   0.3186,
+   0.2656,
+   0.4157
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.3,
+   4.3,
+   1.7
+  ],
+  "resultat": null
+ },
+ "2527859": {
+  "date": "2026-12-20",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Beşiktaş",
+  "equipeExterieur": "Rizespor",
+  "probas": [
+   0.6049,
+   0.2177,
+   0.1774
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.3,
+   5.1,
+   5.2
+  ],
+  "resultat": null
+ },
+ "2527863": {
+  "date": "2026-12-20",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Gençlerbirliği",
+  "equipeExterieur": "Çorum",
+  "probas": [
+   0.439,
+   0.274,
+   0.287
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.35,
+   3.25,
+   2.3
+  ],
+  "resultat": null
+ },
+ "2527867": {
+  "date": "2026-12-20",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Samsunspor",
+  "equipeExterieur": "Gaziantep",
+  "probas": [
+   0.498,
+   0.266,
+   0.236
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.86,
+   3.5,
+   2.95
+  ],
+  "resultat": null
+ },
+ "2540017": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Olympiacos",
+  "equipeExterieur": "Panetolikos",
+  "probas": [
+   0.8109,
+   0.1235,
+   0.0657
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.06,
+   8.0,
+   19.0
+  ],
+  "resultat": null
+ },
+ "2540018": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Panathinaikos",
+  "equipeExterieur": "Iraklis 1908",
+  "probas": [
+   0.8054,
+   0.1263,
+   0.0683
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.12,
+   5.9,
+   9.5
+  ],
+  "resultat": null
+ },
+ "2540020": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Aris",
+  "equipeExterieur": "AEK Athens",
+  "probas": [
+   0.2177,
+   0.2395,
+   0.5429
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.7,
+   3.3,
+   1.78
+  ],
+  "resultat": null
+ },
+ "2540021": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "OFI",
+  "equipeExterieur": "Kalamata",
+  "probas": [
+   0.4978,
+   0.2638,
+   0.2384
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.72,
+   3.3,
+   3.85
+  ],
+  "resultat": null
+ },
+ "2493429": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Vaduz",
+  "equipeExterieur": "Lugano",
+  "probas": [
+   0.2055,
+   0.2277,
+   0.5667
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.75,
+   3.75,
+   1.8
+  ],
+  "resultat": null
+ },
+ "2493430": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Thun",
+  "equipeExterieur": "Sion",
+  "probas": [
+   0.298,
+   0.2484,
+   0.4536
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.7,
+   3.75,
+   1.82
+  ],
+  "resultat": null
+ },
+ "2493433": {
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Servette",
+  "equipeExterieur": "Young Boys",
+  "probas": [
+   0.296,
+   0.2459,
+   0.4581
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.4,
+   3.8,
+   1.68
+  ],
+  "resultat": null
+ },
+ "2494520": {
+  "date": "2026-12-20",
+  "ligue": "Premiership",
+  "equipeDomicile": "Aberdeen",
+  "equipeExterieur": "Celtic",
+  "probas": [
+   0.1644,
+   0.1994,
+   0.6362
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   5.2,
+   4.35,
+   1.39
+  ],
+  "resultat": null
+ },
+ "2494522": {
+  "date": "2026-12-20",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Heart of Midlothian",
+  "probas": [
+   0.4781,
+   0.2438,
+   0.2781
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.5,
+   3.95,
+   4.5
   ],
   "resultat": null
  }

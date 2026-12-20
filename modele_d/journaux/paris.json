@@ -58,5 +58,20 @@
   "mise": 0.1887,
   "statut": "perdu",
   "gain": -0.1887
+ },
+ {
+  "idEvent": "2494522",
+  "date": "2026-12-20",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Heart of Midlothian",
+  "issue": "exterieure",
+  "coteBookmaker": 4.5,
+  "bookmaker": "Unibet",
+  "coteModele": 3.6,
+  "probaModele": 0.2781,
+  "mise": 0.2222,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

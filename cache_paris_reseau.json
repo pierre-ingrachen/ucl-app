@@ -3506,8 +3506,8 @@
    0.97
   ],
   "mise": 0.1538,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1538
  },
  {
   "idEvent": "2494154",
@@ -3524,8 +3524,8 @@
    1.09
   ],
   "mise": 0.1111,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1111
  },
  {
   "idEvent": "2527861",
@@ -3542,6 +3542,78 @@
    1.01
   ],
   "mise": 0.1538,
+  "statut": "perdu",
+  "gain": -0.1538
+ },
+ {
+  "idEvent": "2494155",
+  "date": "2026-12-20",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brighton and Hove Albion",
+  "equipeExterieur": "Ipswich Town",
+  "issue": "exterieure",
+  "coteBookmaker": 7.75,
+  "bookmaker": "Winamax",
+  "coteModele": 4.79,
+  "butsAttendus": [
+   1.74,
+   0.97
+  ],
+  "mise": 0.129,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506335",
+  "date": "2026-12-20",
+  "ligue": "La Liga",
+  "equipeDomicile": "Deportivo de A Coruña",
+  "equipeExterieur": "Real Madrid",
+  "issue": "domicile",
+  "coteBookmaker": 9.5,
+  "bookmaker": "Winamax",
+  "coteModele": 4.6,
+  "butsAttendus": [
+   1.06,
+   1.83
+  ],
+  "mise": 0.1053,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2540017",
+  "date": "2026-12-20",
+  "ligue": "Super League",
+  "equipeDomicile": "Olympiacos",
+  "equipeExterieur": "Panetolikos",
+  "issue": "exterieure",
+  "coteBookmaker": 19.0,
+  "bookmaker": "Winamax",
+  "coteModele": 7.15,
+  "butsAttendus": [
+   2.29,
+   0.94
+  ],
+  "mise": 0.0526,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494522",
+  "date": "2026-12-20",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Heart of Midlothian",
+  "issue": "exterieure",
+  "coteBookmaker": 4.5,
+  "bookmaker": "Unibet",
+  "coteModele": 2.18,
+  "butsAttendus": [
+   1.62,
+   1.96
+  ],
+  "mise": 0.2222,
   "statut": "en_attente",
   "gain": null
  }
