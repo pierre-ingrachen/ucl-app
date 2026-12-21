@@ -3560,8 +3560,8 @@
    0.97
   ],
   "mise": 0.129,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.129
  },
  {
   "idEvent": "2506335",
@@ -3578,8 +3578,8 @@
    1.83
   ],
   "mise": 0.1053,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1053
  },
  {
   "idEvent": "2540017",
@@ -3596,8 +3596,8 @@
    0.94
   ],
   "mise": 0.0526,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0526
  },
  {
   "idEvent": "2494522",
@@ -3614,6 +3614,42 @@
    1.96
   ],
   "mise": 0.2222,
+  "statut": "perdu",
+  "gain": -0.2222
+ },
+ {
+  "idEvent": "2514062",
+  "date": "2026-12-21",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Rio Ave",
+  "equipeExterieur": "Benfica",
+  "issue": "domicile",
+  "coteBookmaker": 11.0,
+  "bookmaker": "Winamax",
+  "coteModele": 5.22,
+  "butsAttendus": [
+   1.02,
+   1.97
+  ],
+  "mise": 0.0909,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2514066",
+  "date": "2026-12-21",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Famalicao",
+  "equipeExterieur": "Porto",
+  "issue": "domicile",
+  "coteBookmaker": 6.25,
+  "bookmaker": "Winamax",
+  "coteModele": 4.3,
+  "butsAttendus": [
+   1.11,
+   1.8
+  ],
+  "mise": 0.16,
   "statut": "en_attente",
   "gain": null
  }

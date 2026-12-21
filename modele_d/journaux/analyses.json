@@ -12813,7 +12813,7 @@
    2.9,
    2.8
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2514063": {
   "date": "2026-12-20",
@@ -12831,7 +12831,7 @@
    3.05,
    2.7
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2514068": {
   "date": "2026-12-20",
@@ -12849,7 +12849,7 @@
    3.2,
    3.15
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2489211": {
   "date": "2026-12-20",
@@ -12867,7 +12867,7 @@
    8.0,
    11.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2489214": {
   "date": "2026-12-20",
@@ -12885,7 +12885,7 @@
    3.7,
    2.7
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2489215": {
   "date": "2026-12-20",
@@ -12903,7 +12903,7 @@
    4.3,
    1.48
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2489216": {
   "date": "2026-12-20",
@@ -12921,7 +12921,7 @@
    4.5,
    4.6
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2489217": {
   "date": "2026-12-20",
@@ -12939,7 +12939,7 @@
    3.55,
    2.15
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2496817": {
   "date": "2026-12-20",
@@ -12957,7 +12957,7 @@
    3.35,
    2.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2496818": {
   "date": "2026-12-20",
@@ -12975,7 +12975,7 @@
    3.35,
    1.98
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2496819": {
   "date": "2026-12-20",
@@ -12993,7 +12993,7 @@
    4.7,
    5.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2496824": {
   "date": "2026-12-20",
@@ -13011,7 +13011,7 @@
    3.55,
    2.55
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494152": {
   "date": "2026-12-20",
@@ -13029,7 +13029,7 @@
    5.2,
    6.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494155": {
   "date": "2026-12-20",
@@ -13047,7 +13047,7 @@
    5.5,
    7.75
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494158": {
   "date": "2026-12-20",
@@ -13065,7 +13065,7 @@
    3.25,
    3.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494159": {
   "date": "2026-12-20",
@@ -13083,7 +13083,7 @@
    3.2,
    2.85
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2506333": {
   "date": "2026-12-20",
@@ -13101,7 +13101,7 @@
    3.2,
    2.0
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2506334": {
   "date": "2026-12-20",
@@ -13119,7 +13119,7 @@
    3.5,
    4.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506335": {
   "date": "2026-12-20",
@@ -13137,7 +13137,7 @@
    7.0,
    1.19
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2506336": {
   "date": "2026-12-20",
@@ -13155,7 +13155,7 @@
    3.05,
    2.95
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2506338": {
   "date": "2026-12-20",
@@ -13173,7 +13173,7 @@
    4.3,
    5.1
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2482290": {
   "date": "2026-12-20",
@@ -13191,7 +13191,7 @@
    3.0,
    3.3
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482292": {
   "date": "2026-12-20",
@@ -13209,7 +13209,7 @@
    3.7,
    2.4
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2482293": {
   "date": "2026-12-20",
@@ -13227,7 +13227,7 @@
    3.35,
    3.2
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2482294": {
   "date": "2026-12-20",
@@ -13245,7 +13245,7 @@
    3.1,
    3.85
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2482296": {
   "date": "2026-12-20",
@@ -13263,7 +13263,7 @@
    3.35,
    2.85
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2508847": {
   "date": "2026-12-20",
@@ -13281,7 +13281,7 @@
    3.65,
    3.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508852": {
   "date": "2026-12-20",
@@ -13299,7 +13299,7 @@
    3.65,
    2.7
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2508853": {
   "date": "2026-12-20",
@@ -13317,7 +13317,7 @@
    4.3,
    1.7
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2527859": {
   "date": "2026-12-20",
@@ -13335,7 +13335,7 @@
    5.1,
    5.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2527863": {
   "date": "2026-12-20",
@@ -13353,7 +13353,7 @@
    3.25,
    2.3
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2527867": {
   "date": "2026-12-20",
@@ -13371,7 +13371,7 @@
    3.5,
    2.95
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2540017": {
   "date": "2026-12-20",
@@ -13389,7 +13389,7 @@
    8.0,
    19.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2540018": {
   "date": "2026-12-20",
@@ -13407,7 +13407,7 @@
    5.9,
    9.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2540020": {
   "date": "2026-12-20",
@@ -13425,7 +13425,7 @@
    3.3,
    1.78
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2540021": {
   "date": "2026-12-20",
@@ -13443,7 +13443,7 @@
    3.3,
    3.85
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2493429": {
   "date": "2026-12-20",
@@ -13515,7 +13515,7 @@
    4.35,
    1.39
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494522": {
   "date": "2026-12-20",
@@ -13532,6 +13532,96 @@
    1.5,
    3.95,
    4.5
+  ],
+  "resultat": "domicile"
+ },
+ "2514062": {
+  "date": "2026-12-21",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Rio Ave",
+  "equipeExterieur": "Benfica",
+  "probas": [
+   0.1146,
+   0.1591,
+   0.7263
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   11.0,
+   7.25,
+   1.09
+  ],
+  "resultat": null
+ },
+ "2514066": {
+  "date": "2026-12-21",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Famalicao",
+  "equipeExterieur": "Porto",
+  "probas": [
+   0.1881,
+   0.2197,
+   0.5923
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   6.25,
+   4.4,
+   1.4
+  ],
+  "resultat": null
+ },
+ "2494153": {
+  "date": "2026-12-21",
+  "ligue": "Premier League",
+  "equipeDomicile": "Chelsea",
+  "equipeExterieur": "Aston Villa",
+  "probas": [
+   0.3972,
+   0.2705,
+   0.3323
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.94,
+   3.7,
+   2.95
+  ],
+  "resultat": null
+ },
+ "2506330": {
+  "date": "2026-12-21",
+  "ligue": "La Liga",
+  "equipeDomicile": "Athletic Bilbao",
+  "equipeExterieur": "Real Betis",
+  "probas": [
+   0.3969,
+   0.2664,
+   0.3367
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.84,
+   3.65,
+   3.4
+  ],
+  "resultat": null
+ },
+ "2527864": {
+  "date": "2026-12-21",
+  "ligue": "Süper Lig",
+  "equipeDomicile": "Trabzonspor",
+  "equipeExterieur": "Kocaelispor",
+  "probas": [
+   0.6525,
+   0.2058,
+   0.1417
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.36,
+   4.1,
+   4.6
   ],
   "resultat": null
  }
