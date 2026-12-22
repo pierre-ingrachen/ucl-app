@@ -3632,8 +3632,8 @@
    1.97
   ],
   "mise": 0.0909,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0909
  },
  {
   "idEvent": "2514066",
@@ -3650,6 +3650,42 @@
    1.8
   ],
   "mise": 0.16,
+  "statut": "perdu",
+  "gain": -0.16
+ },
+ {
+  "idEvent": "2514060",
+  "date": "2026-12-22",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Braga",
+  "equipeExterieur": "Académico de Viseu",
+  "issue": "exterieure",
+  "coteBookmaker": 6.5,
+  "bookmaker": "Winamax",
+  "coteModele": 4.56,
+  "butsAttendus": [
+   1.76,
+   1.03
+  ],
+  "mise": 0.1538,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2514064",
+  "date": "2026-12-22",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Sporting CP",
+  "equipeExterieur": "Estoril Praia",
+  "issue": "exterieure",
+  "coteBookmaker": 10.0,
+  "bookmaker": "Winamax",
+  "coteModele": 7.28,
+  "butsAttendus": [
+   2.22,
+   0.89
+  ],
+  "mise": 0.1,
   "statut": "en_attente",
   "gain": null
  }

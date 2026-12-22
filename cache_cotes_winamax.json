@@ -4,443 +4,233 @@
   36
  ],
  "data": {
-  "2514061": {
-   "bookmaker": "Winamax",
-   "domicile": 2.3,
-   "nul": 2.9,
-   "exterieure": 2.8
-  },
-  "2514068": {
-   "bookmaker": "Winamax",
-   "domicile": 1.94,
-   "nul": 3.2,
-   "exterieure": 3.15
-  },
-  "2514063": {
-   "bookmaker": "Winamax",
-   "domicile": 2.25,
-   "nul": 3.05,
-   "exterieure": 2.7
-  },
-  "2514062": {
-   "bookmaker": "Winamax",
-   "domicile": 11.0,
-   "nul": 7.25,
-   "exterieure": 1.09
-  },
-  "2514066": {
-   "bookmaker": "Winamax",
-   "domicile": 6.25,
-   "nul": 4.4,
-   "exterieure": 1.4
-  },
   "2514060": {
    "bookmaker": "Winamax",
    "domicile": 1.36,
-   "nul": 4.2,
-   "exterieure": 5.9
+   "nul": 4.5,
+   "exterieure": 6.5
   },
   "2514064": {
    "bookmaker": "Winamax",
-   "domicile": 1.15,
+   "domicile": 1.13,
    "nul": 7.25,
-   "exterieure": 10.5
+   "exterieure": 10.0
   },
-  "2489216": {
-   "bookmaker": "Winamax",
-   "domicile": 1.39,
-   "nul": 4.5,
-   "exterieure": 4.6
-  },
-  "2489214": {
+  "2514074": {
    "bookmaker": "Winamax",
    "domicile": 1.86,
-   "nul": 3.7,
-   "exterieure": 2.7
+   "nul": 3.15,
+   "exterieure": 3.25
   },
-  "2489217": {
+  "2514071": {
    "bookmaker": "Winamax",
-   "domicile": 2.3,
-   "nul": 3.55,
-   "exterieure": 2.15
+   "domicile": 4.9,
+   "nul": 3.6,
+   "exterieure": 1.44
   },
-  "2489215": {
+  "2514076": {
    "bookmaker": "Winamax",
-   "domicile": 3.9,
-   "nul": 4.3,
-   "exterieure": 1.48
+   "domicile": 1.9,
+   "nul": 3.05,
+   "exterieure": 3.0
   },
-  "2489211": {
+  "2514070": {
    "bookmaker": "Winamax",
-   "domicile": 1.09,
-   "nul": 8.0,
-   "exterieure": 11.0
+   "domicile": 1.07,
+   "nul": 6.75,
+   "exterieure": 13.0
   },
-  "2496818": {
+  "2514077": {
    "bookmaker": "Winamax",
-   "domicile": 2.85,
-   "nul": 3.35,
-   "exterieure": 1.98
-  },
-  "2496819": {
-   "bookmaker": "Winamax",
-   "domicile": 1.35,
-   "nul": 4.7,
-   "exterieure": 5.1
-  },
-  "2496824": {
-   "bookmaker": "Winamax",
-   "domicile": 2.0,
-   "nul": 3.55,
-   "exterieure": 2.55
-  },
-  "2496817": {
-   "bookmaker": "Winamax",
-   "domicile": 2.6,
-   "nul": 3.35,
-   "exterieure": 2.1
+   "domicile": 2.5,
+   "nul": 3.0,
+   "exterieure": 2.25
   },
   "2496828": {
-   "bookmaker": null,
-   "domicile": null,
-   "nul": null,
-   "exterieure": null
+   "bookmaker": "Winamax",
+   "domicile": 1.33,
+   "nul": 4.6,
+   "exterieure": 4.9
   },
   "2496831": {
-   "bookmaker": null,
-   "domicile": null,
-   "nul": null,
-   "exterieure": null
+   "bookmaker": "Winamax",
+   "domicile": 2.2,
+   "nul": 3.3,
+   "exterieure": 2.35
   },
   "2496825": {
-   "bookmaker": null,
-   "domicile": null,
-   "nul": null,
-   "exterieure": null
+   "bookmaker": "Winamax",
+   "domicile": 1.82,
+   "nul": 3.5,
+   "exterieure": 2.85
   },
   "2496833": {
    "bookmaker": "Winamax",
-   "domicile": 2.4,
-   "nul": 3.1,
-   "exterieure": 2.15
+   "domicile": 2.45,
+   "nul": 3.2,
+   "exterieure": 2.2
   },
   "2496830": {
-   "bookmaker": null,
-   "domicile": null,
-   "nul": null,
-   "exterieure": null
+   "bookmaker": "Winamax",
+   "domicile": 4.5,
+   "nul": 3.95,
+   "exterieure": 1.45
   },
-  "2494155": {
+  "2496827": {
+   "bookmaker": "Winamax",
+   "domicile": 1.72,
+   "nul": 3.6,
+   "exterieure": 3.1
+  },
+  "2496832": {
    "bookmaker": "Winamax",
    "domicile": 1.29,
-   "nul": 5.5,
-   "exterieure": 7.75
+   "nul": 4.7,
+   "exterieure": 5.5
   },
-  "2494159": {
+  "2496829": {
    "bookmaker": "Winamax",
-   "domicile": 2.3,
+   "domicile": 1.6,
+   "nul": 3.55,
+   "exterieure": 3.95
+  },
+  "2496826": {
+   "bookmaker": "Winamax",
+   "domicile": 2.5,
    "nul": 3.2,
-   "exterieure": 2.85
-  },
-  "2494158": {
-   "bookmaker": "Winamax",
-   "domicile": 2.1,
-   "nul": 3.25,
-   "exterieure": 3.2
-  },
-  "2494152": {
-   "bookmaker": "Winamax",
-   "domicile": 1.36,
-   "nul": 5.2,
-   "exterieure": 6.0
-  },
-  "2494153": {
-   "bookmaker": "Winamax",
-   "domicile": 1.94,
-   "nul": 3.7,
-   "exterieure": 2.95
+   "exterieure": 2.15
   },
   "2494168": {
    "bookmaker": "Winamax",
    "domicile": 2.2,
    "nul": 3.4,
-   "exterieure": 2.85
+   "exterieure": 2.9
   },
   "2494164": {
    "bookmaker": "Winamax",
-   "domicile": 2.0,
-   "nul": 3.45,
-   "exterieure": 3.1
+   "domicile": 2.1,
+   "nul": 3.5,
+   "exterieure": 2.95
   },
   "2494166": {
    "bookmaker": "Winamax",
-   "domicile": 3.75,
-   "nul": 3.85,
-   "exterieure": 1.72
+   "domicile": 4.0,
+   "nul": 4.0,
+   "exterieure": 1.66
   },
   "2494162": {
    "bookmaker": "Winamax",
-   "domicile": 3.25,
-   "nul": 3.45,
-   "exterieure": 1.96
+   "domicile": 3.6,
+   "nul": 3.65,
+   "exterieure": 1.84
   },
   "2494163": {
    "bookmaker": "Winamax",
-   "domicile": 1.78,
-   "nul": 3.45,
+   "domicile": 1.82,
+   "nul": 3.4,
    "exterieure": 4.1
   },
   "2494167": {
    "bookmaker": "Winamax",
-   "domicile": 4.6,
-   "nul": 4.2,
-   "exterieure": 1.54
+   "domicile": 5.1,
+   "nul": 4.4,
+   "exterieure": 1.49
   },
   "2494161": {
    "bookmaker": "Winamax",
-   "domicile": 3.4,
-   "nul": 3.9,
+   "domicile": 3.45,
+   "nul": 3.95,
    "exterieure": 1.76
   },
   "2494169": {
    "bookmaker": "Winamax",
-   "domicile": 4.0,
-   "nul": 4.0,
-   "exterieure": 1.62
+   "domicile": 4.3,
+   "nul": 4.3,
+   "exterieure": 1.58
   },
   "2494160": {
    "bookmaker": "Winamax",
-   "domicile": 1.98,
-   "nul": 3.55,
-   "exterieure": 3.1
+   "domicile": 2.0,
+   "nul": 3.6,
+   "exterieure": 3.0
   },
   "2494165": {
    "bookmaker": "Winamax",
-   "domicile": 5.7,
-   "nul": 4.6,
-   "exterieure": 1.41
+   "domicile": 5.9,
+   "nul": 4.7,
+   "exterieure": 1.42
   },
-  "2506338": {
-   "bookmaker": "Winamax",
-   "domicile": 1.5,
-   "nul": 4.3,
-   "exterieure": 5.1
-  },
-  "2506333": {
-   "bookmaker": "Winamax",
-   "domicile": 3.6,
-   "nul": 3.2,
-   "exterieure": 2.0
-  },
-  "2506334": {
-   "bookmaker": "Winamax",
-   "domicile": 1.74,
-   "nul": 3.5,
-   "exterieure": 4.2
-  },
-  "2506336": {
+  "2494174": {
    "bookmaker": "Winamax",
    "domicile": 2.35,
-   "nul": 3.05,
-   "exterieure": 2.95
-  },
-  "2506335": {
-   "bookmaker": "Winamax",
-   "domicile": 9.5,
-   "nul": 7.0,
-   "exterieure": 1.19
-  },
-  "2506330": {
-   "bookmaker": "Winamax",
-   "domicile": 1.84,
-   "nul": 3.65,
-   "exterieure": 3.4
-  },
-  "2482293": {
-   "bookmaker": "Winamax",
-   "domicile": 2.05,
    "nul": 3.35,
-   "exterieure": 3.2
-  },
-  "2482294": {
-   "bookmaker": "Winamax",
-   "domicile": 1.98,
-   "nul": 3.1,
-   "exterieure": 3.85
-  },
-  "2482296": {
-   "bookmaker": "Winamax",
-   "domicile": 2.15,
-   "nul": 3.35,
-   "exterieure": 2.85
-  },
-  "2482290": {
-   "bookmaker": "Winamax",
-   "domicile": 2.2,
-   "nul": 3.0,
-   "exterieure": 3.3
-  },
-  "2482292": {
-   "bookmaker": "Winamax",
-   "domicile": 2.3,
-   "nul": 3.7,
    "exterieure": 2.4
   },
-  "2508847": {
+  "2494177": {
    "bookmaker": "Winamax",
-   "domicile": 1.88,
-   "nul": 3.65,
-   "exterieure": 3.2
+   "domicile": 4.4,
+   "nul": 3.45,
+   "exterieure": 1.68
   },
-  "2508853": {
+  "2494173": {
    "bookmaker": "Winamax",
-   "domicile": 3.3,
-   "nul": 4.3,
-   "exterieure": 1.7
-  },
-  "2508852": {
-   "bookmaker": "Winamax",
-   "domicile": 2.1,
-   "nul": 3.65,
-   "exterieure": 2.7
-  },
-  "2527863": {
-   "bookmaker": "Winamax",
-   "domicile": 2.35,
-   "nul": 3.25,
-   "exterieure": 2.3
-  },
-  "2527867": {
-   "bookmaker": "Winamax",
-   "domicile": 1.86,
-   "nul": 3.5,
-   "exterieure": 2.95
-  },
-  "2527859": {
-   "bookmaker": "Winamax",
-   "domicile": 1.3,
-   "nul": 5.1,
-   "exterieure": 5.2
-  },
-  "2527864": {
-   "bookmaker": "Winamax",
-   "domicile": 1.36,
-   "nul": 4.1,
-   "exterieure": 4.6
-  },
-  "2540017": {
-   "bookmaker": "Winamax",
-   "domicile": 1.06,
-   "nul": 8.0,
-   "exterieure": 19.0
-  },
-  "2540018": {
-   "bookmaker": "Winamax",
-   "domicile": 1.12,
-   "nul": 5.9,
-   "exterieure": 9.5
-  },
-  "2540021": {
-   "bookmaker": "Winamax",
-   "domicile": 1.72,
-   "nul": 3.3,
-   "exterieure": 3.85
-  },
-  "2540020": {
-   "bookmaker": "Winamax",
-   "domicile": 3.7,
-   "nul": 3.3,
-   "exterieure": 1.78
+   "domicile": 4.0,
+   "nul": 3.9,
+   "exterieure": 1.6
   },
   "2540003": {
    "bookmaker": "Winamax",
-   "domicile": 2.0,
-   "nul": 3.05,
-   "exterieure": 2.8
-  },
-  "2493429": {
-   "bookmaker": "Winamax",
-   "domicile": 2.75,
-   "nul": 3.75,
-   "exterieure": 1.8
-  },
-  "2493433": {
-   "bookmaker": "Winamax",
-   "domicile": 3.4,
-   "nul": 3.8,
-   "exterieure": 1.68
-  },
-  "2493430": {
-   "bookmaker": "Winamax",
-   "domicile": 2.7,
-   "nul": 3.75,
-   "exterieure": 1.82
-  },
-  "2494520": {
-   "bookmaker": "Unibet",
-   "domicile": 5.2,
-   "nul": 4.35,
-   "exterieure": 1.39
-  },
-  "2494522": {
-   "bookmaker": "Unibet",
-   "domicile": 1.5,
-   "nul": 3.95,
-   "exterieure": 4.5
+   "domicile": 1.74,
+   "nul": 3.25,
+   "exterieure": 3.6
   },
   "2494528": {
    "bookmaker": "Unibet",
-   "domicile": 2.1,
-   "nul": 3.35,
+   "domicile": 2.2,
+   "nul": 3.25,
    "exterieure": 2.5
   },
   "2494524": {
    "bookmaker": "Unibet",
-   "domicile": 1.18,
-   "nul": 5.1,
-   "exterieure": 7.3
+   "domicile": 1.16,
+   "nul": 5.4,
+   "exterieure": 7.9
   },
   "2494526": {
    "bookmaker": "Unibet",
-   "domicile": 2.05,
-   "nul": 3.15,
+   "domicile": 2.1,
+   "nul": 3.2,
    "exterieure": 2.65
   },
   "2494529": {
    "bookmaker": "Unibet",
-   "domicile": 2.45,
+   "domicile": 2.4,
    "nul": 3.3,
-   "exterieure": 2.15
+   "exterieure": 2.2
   },
   "2494525": {
    "bookmaker": "Unibet",
-   "domicile": 6.8,
-   "nul": 5.1,
-   "exterieure": 1.2
+   "domicile": 5.7,
+   "nul": 4.65,
+   "exterieure": 1.28
   },
-  "x4668-espn-21965-espn-929-2026-12-21": {
-   "bookmaker": "Winamax",
-   "domicile": 9.0,
-   "nul": 7.5,
-   "exterieure": 1.08
-  },
-  "x4668-espn-2276-espn-793-2026-12-21": {
-   "bookmaker": "Winamax",
-   "domicile": 1.88,
-   "nul": 3.5,
-   "exterieure": 2.55
+  "2494527": {
+   "bookmaker": "Unibet",
+   "domicile": 1.46,
+   "nul": 3.85,
+   "exterieure": 4.45
   },
   "x4329-espn-358-133623-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.94,
-   "nul": 3.35,
+   "domicile": 1.96,
+   "nul": 3.45,
    "exterieure": 2.6
   },
   "x4329-espn-398-espn-369-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 2.75,
-   "nul": 3.2,
-   "exterieure": 1.94
+   "domicile": 2.85,
+   "nul": 3.25,
+   "exterieure": 1.98
   },
   "x4329-espn-365-espn-392-2026-12-26": {
    "bookmaker": "Winamax",
@@ -450,159 +240,153 @@
   },
   "x4329-espn-334-espn-333-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.52,
-   "nul": 3.55,
-   "exterieure": 4.0
+   "domicile": 1.54,
+   "nul": 3.65,
+   "exterieure": 4.1
   },
   "x4329-espn-347-espn-391-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.74,
+   "domicile": 1.9,
    "nul": 3.5,
-   "exterieure": 2.8
+   "exterieure": 2.6
   },
   "x4329-espn-372-espn-376-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 3.1,
-   "nul": 3.3,
-   "exterieure": 1.76
+   "domicile": 3.15,
+   "nul": 3.4,
+   "exterieure": 1.78
   },
   "x4329-espn-394-espn-374-2026-12-26": {
    "bookmaker": "Betclic",
-   "domicile": 2.3,
-   "nul": 3.13,
-   "exterieure": 2.6
+   "domicile": 2.23,
+   "nul": 3.2,
+   "exterieure": 2.63
   },
   "x4329-espn-314-espn-383-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 3.25,
+   "domicile": 3.3,
    "nul": 3.15,
-   "exterieure": 1.82
+   "exterieure": 1.84
   },
   "x4329-133636-espn-381-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.56,
-   "nul": 3.65,
-   "exterieure": 3.55
+   "domicile": 1.58,
+   "nul": 3.6,
+   "exterieure": 3.7
   },
   "x4329-espn-385-espn-395-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.7,
-   "nul": 3.2,
-   "exterieure": 3.55
+   "domicile": 1.84,
+   "nul": 3.15,
+   "exterieure": 3.35
   },
   "x4329-espn-336-espn-352-2026-12-26": {
    "bookmaker": "Winamax",
    "domicile": 2.0,
-   "nul": 2.85,
-   "exterieure": 3.1
+   "nul": 2.9,
+   "exterieure": 3.15
   },
   "x4329-133599-espn-318-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.43,
-   "nul": 3.8,
-   "exterieure": 4.6
-  },
-  "x4400-espn-2737-133733-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 2.35,
-   "nul": 3.05,
-   "exterieure": 2.55
-  },
-  "x4400-espn-245-135455-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 2.25,
-   "nul": 2.9,
-   "exterieure": 2.8
-  },
-  "x4400-espn-20179-espn-3842-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.54,
-   "nul": 3.75,
-   "exterieure": 4.5
-  },
-  "x4400-espn-3788-espn-17534-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.88,
-   "nul": 3.15,
-   "exterieure": 3.5
-  },
-  "x4400-espn-4438-espn-3747-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.34,
-   "nul": 4.5,
-   "exterieure": 6.0
-  },
-  "x4400-espn-131858-espn-7320-2026-12-21": {
-   "bookmaker": "Winamax",
-   "domicile": 2.35,
-   "nul": 3.1,
-   "exterieure": 2.35
-  },
-  "x4399-134696-espn-3067-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.72,
-   "nul": 3.75,
-   "exterieure": 3.15
-  },
-  "x4399-espn-2428-espn-130-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 2.0,
-   "nul": 3.4,
-   "exterieure": 2.6
-  },
-  "x4399-espn-3812-espn-3070-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 2.1,
-   "nul": 3.3,
-   "exterieure": 2.7
-  },
-  "x4394-espn-3257-espn-3345-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.68,
-   "nul": 3.35,
-   "exterieure": 4.1
-  },
-  "x4394-espn-2923-espn-11137-2026-12-20": {
-   "bookmaker": "Winamax",
-   "domicile": 1.38,
-   "nul": 4.2,
-   "exterieure": 5.9
+   "domicile": 1.44,
+   "nul": 3.9,
+   "exterieure": 4.7
   },
   "x4394-espn-4055-espn-3975-2026-12-26": {
    "bookmaker": "Winamax",
-   "domicile": 1.74,
-   "nul": 3.2,
-   "exterieure": 3.35
+   "domicile": 1.76,
+   "nul": 3.25,
+   "exterieure": 3.45
   },
-  "x4356-espn-5321-espn-5323-2026-12-20": {
+  "x4394-espn-2573-espn-2923-2026-12-27": {
    "bookmaker": "Winamax",
    "domicile": 2.0,
-   "nul": 3.7,
-   "exterieure": 2.4
+   "nul": 3.0,
+   "exterieure": 2.9
   },
-  "x4356-espn-19340-espn-5325-2026-12-21": {
+  "x4394-espn-3345-espn-120-2026-12-27": {
    "bookmaker": "Winamax",
-   "domicile": 1.66,
-   "nul": 3.5,
-   "exterieure": 3.6
+   "domicile": 2.05,
+   "nul": 2.95,
+   "exterieure": 3.0
   },
-  "x4356-espn-13696-espn-5323-2026-12-26": {
-   "bookmaker": "Winamax",
-   "domicile": 1.62,
-   "nul": 3.75,
-   "exterieure": 2.95
-  },
-  "x4356-espn-11143-espn-22344-2026-12-27": {
+  "x4394-134224-espn-3346-2026-12-27": {
    "bookmaker": "Winamax",
    "domicile": 1.86,
    "nul": 3.25,
-   "exterieure": 2.9
+   "exterieure": 3.05
+  },
+  "x4394-espn-11137-espn-4059-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 3.05,
+   "nul": 3.0,
+   "exterieure": 2.0
+  },
+  "x4394-espn-11139-espn-3988-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 2.55,
+   "nul": 2.75,
+   "exterieure": 2.45
+  },
+  "x4394-espn-3257-espn-2574-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 1.7,
+   "nul": 3.35,
+   "exterieure": 3.55
+  },
+  "x4394-espn-3991-espn-3952-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 1.41,
+   "nul": 4.0,
+   "exterieure": 4.9
+  },
+  "x4394-espn-3337-133859-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 2.7,
+   "nul": 3.1,
+   "exterieure": 1.98
+  },
+  "x4394-espn-2734-134784-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 2.55,
+   "nul": 2.95,
+   "exterieure": 2.3
+  },
+  "x4356-espn-13696-espn-5323-2026-12-26": {
+   "bookmaker": "Winamax",
+   "domicile": 1.54,
+   "nul": 4.0,
+   "exterieure": 3.35
+  },
+  "x4356-espn-11143-espn-22344-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 1.88,
+   "nul": 3.3,
+   "exterieure": 2.95
+  },
+  "x4356-espn-5321-espn-5325-2026-12-27": {
+   "bookmaker": "Winamax",
+   "domicile": 1.6,
+   "nul": 3.85,
+   "exterieure": 3.35
+  },
+  "x4356-espn-5327-espn-19340-2026-12-28": {
+   "bookmaker": "Winamax",
+   "domicile": 1.78,
+   "nul": 3.3,
+   "exterieure": 3.05
+  },
+  "x4356-espn-5328-espn-8352-2026-12-29": {
+   "bookmaker": "Winamax",
+   "domicile": 2.0,
+   "nul": 3.35,
+   "exterieure": 2.5
   }
  },
  "quota": {
-  "restant": "267",
-  "utilise": "233"
+  "restant": "259",
+  "utilise": "241"
  },
- "dernier_releve_complet": "2026-12-20",
+ "dernier_releve_complet": "2026-12-22",
  "relances_faites": []
 }
