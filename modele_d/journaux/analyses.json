@@ -8388,20 +8388,20 @@
   "resultat": "nul"
  },
  "2540003": {
-  "date": "2026-12-05",
+  "date": "2026-12-23",
   "ligue": "Super League",
   "equipeDomicile": "Olympiacos",
   "equipeExterieur": "AEK Athens",
   "probas": [
-   0.4554,
-   0.272,
-   0.2725
+   0.4471,
+   0.2728,
+   0.2801
   ],
-  "bookmaker": "Betclic",
+  "bookmaker": "Winamax",
   "cotes": [
-   1.93,
-   3.07,
-   3.4
+   1.74,
+   3.25,
+   3.6
   ],
   "resultat": null
  },
@@ -13641,7 +13641,7 @@
    4.5,
    6.5
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2514064": {
   "date": "2026-12-22",
@@ -13659,6 +13659,6 @@
    7.25,
    10.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  }
 }
