@@ -283,5 +283,20 @@
   "mise": 0.2083,
   "statut": "gagne",
   "gain": 0.7915
+ },
+ {
+  "idEvent": "2494167",
+  "date": "2026-12-26",
+  "ligue": "Premier League",
+  "equipeDomicile": "Hull City",
+  "equipeExterieur": "Liverpool",
+  "issue": "domicile",
+  "coteBookmaker": 5.2,
+  "bookmaker": "Winamax",
+  "coteModele": 4.82,
+  "probaModele": 0.2074,
+  "mise": 0.1923,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

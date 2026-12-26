@@ -3688,5 +3688,59 @@
   "mise": 0.1,
   "statut": "perdu",
   "gain": -0.1
+ },
+ {
+  "idEvent": "2496830",
+  "date": "2026-12-26",
+  "ligue": "Pro League",
+  "equipeDomicile": "Standard Liège",
+  "equipeExterieur": "Union Saint-Gilloise",
+  "issue": "domicile",
+  "coteBookmaker": 4.7,
+  "bookmaker": "Winamax",
+  "coteModele": 2.95,
+  "butsAttendus": [
+   1.36,
+   1.53
+  ],
+  "mise": 0.2128,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494167",
+  "date": "2026-12-26",
+  "ligue": "Premier League",
+  "equipeDomicile": "Hull City",
+  "equipeExterieur": "Liverpool",
+  "issue": "domicile",
+  "coteBookmaker": 5.2,
+  "bookmaker": "Winamax",
+  "coteModele": 2.29,
+  "butsAttendus": [
+   1.44,
+   1.15
+  ],
+  "mise": 0.1923,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494525",
+  "date": "2026-12-26",
+  "ligue": "Premiership",
+  "equipeDomicile": "Kilmarnock",
+  "equipeExterieur": "Rangers",
+  "issue": "domicile",
+  "coteBookmaker": 7.2,
+  "bookmaker": "Unibet",
+  "coteModele": 5.23,
+  "butsAttendus": [
+   1.06,
+   2.03
+  ],
+  "mise": 0.1389,
+  "statut": "en_attente",
+  "gain": null
  }
 ]
