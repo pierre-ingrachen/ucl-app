@@ -1,38 +1,38 @@
 {
 "couvert_jusqu_au": {
-"4328": "2026-12-26",
-"4329": "2026-12-26",
-"4330": "2026-12-26",
-"4331": "2026-12-26",
-"4332": "2026-12-26",
-"4334": "2026-12-26",
-"4335": "2026-12-26",
-"4336": "2026-12-26",
-"4337": "2026-12-26",
-"4338": "2026-12-26",
-"4339": "2026-12-26",
-"4340": "2026-12-26",
-"4344": "2026-12-26",
-"4346": "2026-12-26",
-"4347": "2026-12-26",
-"4350": "2026-12-26",
-"4351": "2026-12-26",
-"4356": "2026-12-26",
-"4358": "2026-12-26",
-"4359": "2026-12-26",
-"4394": "2026-12-26",
-"4399": "2026-12-26",
-"4400": "2026-12-26",
-"4401": "2026-12-26",
-"4406": "2026-12-26",
-"4480": "2026-12-26",
-"4481": "2026-12-26",
-"4501": "2026-12-26",
-"4621": "2026-12-26",
-"4633": "2026-12-26",
-"4668": "2026-12-26",
-"4724": "2026-12-26",
-"5071": "2026-12-26"
+"4328": "2026-12-27",
+"4329": "2026-12-27",
+"4330": "2026-12-27",
+"4331": "2026-12-27",
+"4332": "2026-12-27",
+"4334": "2026-12-27",
+"4335": "2026-12-27",
+"4336": "2026-12-27",
+"4337": "2026-12-27",
+"4338": "2026-12-27",
+"4339": "2026-12-27",
+"4340": "2026-12-27",
+"4344": "2026-12-27",
+"4346": "2026-12-27",
+"4347": "2026-12-27",
+"4350": "2026-12-27",
+"4351": "2026-12-27",
+"4356": "2026-12-27",
+"4358": "2026-12-27",
+"4359": "2026-12-27",
+"4394": "2026-12-27",
+"4399": "2026-12-27",
+"4400": "2026-12-27",
+"4401": "2026-12-27",
+"4406": "2026-12-27",
+"4480": "2026-12-27",
+"4481": "2026-12-27",
+"4501": "2026-12-27",
+"4621": "2026-12-27",
+"4633": "2026-12-27",
+"4668": "2026-12-27",
+"4724": "2026-12-27",
+"5071": "2026-12-27"
 },
 "evenements": {
 "2398919": {
@@ -10439,6 +10439,90 @@
 "strHomeTeam": "Sunderland",
 "strSeason": "2026-2027"
 },
+"2494161": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133613",
+"idEvent": "2494161",
+"idHomeTeam": "134777",
+"idLeague": "4328",
+"intAwayScore": "2",
+"intHomeScore": "1",
+"strAwayTeam": "Manchester City",
+"strHomeTeam": "Newcastle United",
+"strSeason": "2026-2027"
+},
+"2494162": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133619",
+"idEvent": "2494162",
+"idHomeTeam": "133600",
+"idLeague": "4328",
+"intAwayScore": "4",
+"intHomeScore": "0",
+"strAwayTeam": "Brighton and Hove Albion",
+"strHomeTeam": "Fulham",
+"strSeason": "2026-2027"
+},
+"2494163": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133603",
+"idEvent": "2494163",
+"idHomeTeam": "133615",
+"idLeague": "4328",
+"intAwayScore": "2",
+"intHomeScore": "0",
+"strAwayTeam": "Sunderland",
+"strHomeTeam": "Everton",
+"strSeason": "2026-2027"
+},
+"2494164": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "134301",
+"idEvent": "2494164",
+"idHomeTeam": "133616",
+"idLeague": "4328",
+"intAwayScore": "0",
+"intHomeScore": "1",
+"strAwayTeam": "Bournemouth",
+"strHomeTeam": "Tottenham Hotspur",
+"strSeason": "2026-2027"
+},
+"2494166": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "134355",
+"idEvent": "2494166",
+"idHomeTeam": "133622",
+"idLeague": "4328",
+"intAwayScore": "0",
+"intHomeScore": "0",
+"strAwayTeam": "Brentford",
+"strHomeTeam": "Ipswich Town",
+"strSeason": "2026-2027"
+},
+"2494167": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133602",
+"idEvent": "2494167",
+"idHomeTeam": "133617",
+"idLeague": "4328",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Liverpool",
+"strHomeTeam": "Hull City",
+"strSeason": "2026-2027"
+},
+"2494168": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133635",
+"idEvent": "2494168",
+"idHomeTeam": "133601",
+"idLeague": "4328",
+"intAwayScore": "0",
+"intHomeScore": "2",
+"strAwayTeam": "Leeds United",
+"strHomeTeam": "Aston Villa",
+"strSeason": "2026-2027"
+},
 "2494446": {
 "dateEvent": "2026-09-19",
 "idAwayTeam": "133638",
@@ -11325,6 +11409,66 @@
 "intHomeScore": "1",
 "strAwayTeam": "Kilmarnock",
 "strHomeTeam": "Dundee United",
+"strSeason": "2026-2027"
+},
+"2494524": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133640",
+"idEvent": "2494524",
+"idHomeTeam": "133647",
+"idLeague": "4330",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Motherwell",
+"strHomeTeam": "Celtic",
+"strSeason": "2026-2027"
+},
+"2494525": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133642",
+"idEvent": "2494525",
+"idHomeTeam": "133645",
+"idLeague": "4330",
+"intAwayScore": "4",
+"intHomeScore": "1",
+"strAwayTeam": "Rangers",
+"strHomeTeam": "Kilmarnock",
+"strSeason": "2026-2027"
+},
+"2494526": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133649",
+"idEvent": "2494526",
+"idHomeTeam": "133942",
+"idLeague": "4330",
+"intAwayScore": "2",
+"intHomeScore": "3",
+"strAwayTeam": "St Mirren",
+"strHomeTeam": "Dundee",
+"strSeason": "2026-2027"
+},
+"2494528": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133638",
+"idEvent": "2494528",
+"idHomeTeam": "133639",
+"idLeague": "4330",
+"intAwayScore": "3",
+"intHomeScore": "2",
+"strAwayTeam": "Aberdeen",
+"strHomeTeam": "St Johnstone",
+"strSeason": "2026-2027"
+},
+"2494529": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133644",
+"idEvent": "2494529",
+"idHomeTeam": "133838",
+"idLeague": "4330",
+"intAwayScore": "1",
+"intHomeScore": "0",
+"strAwayTeam": "Dundee United",
+"strHomeTeam": "Falkirk",
 "strSeason": "2026-2027"
 },
 "2496744": {
@@ -12297,6 +12441,66 @@
 "intHomeScore": "2",
 "strAwayTeam": "Club Brugge",
 "strHomeTeam": "Union Saint-Gilloise",
+"strSeason": "2026-2027"
+},
+"2496825": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133790",
+"idEvent": "2496825",
+"idHomeTeam": "133775",
+"idLeague": "4338",
+"intAwayScore": "0",
+"intHomeScore": "0",
+"strAwayTeam": "Westerlo",
+"strHomeTeam": "Oud-Heverlee Leuven",
+"strSeason": "2026-2027"
+},
+"2496828": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133826",
+"idEvent": "2496828",
+"idHomeTeam": "133789",
+"idLeague": "4338",
+"intAwayScore": "2",
+"intHomeScore": "2",
+"strAwayTeam": "Charleroi",
+"strHomeTeam": "Club Brugge",
+"strSeason": "2026-2027"
+},
+"2496830": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "138141",
+"idEvent": "2496830",
+"idHomeTeam": "133778",
+"idLeague": "4338",
+"intAwayScore": "3",
+"intHomeScore": "0",
+"strAwayTeam": "Union Saint-Gilloise",
+"strHomeTeam": "Standard Liège",
+"strSeason": "2026-2027"
+},
+"2496831": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133782",
+"idEvent": "2496831",
+"idHomeTeam": "133783",
+"idLeague": "4338",
+"intAwayScore": "1",
+"intHomeScore": "0",
+"strAwayTeam": "Cercle Brugge",
+"strHomeTeam": "Kortrijk",
+"strSeason": "2026-2027"
+},
+"2496833": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133941",
+"idEvent": "2496833",
+"idHomeTeam": "148488",
+"idLeague": "4338",
+"intAwayScore": "1",
+"intHomeScore": "0",
+"strAwayTeam": "Beveren",
+"strHomeTeam": "RAAL La Louvière",
 "strSeason": "2026-2027"
 },
 "2499739": {
@@ -18647,6 +18851,18 @@
 "strHomeTeam": "Rangers",
 "strSeason": "2026-2027"
 },
+"x4329-133599-espn-318-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-318",
+"idEvent": "x4329-133599-espn-318-2026-12-26",
+"idHomeTeam": "133599",
+"idLeague": "4329",
+"intAwayScore": "2",
+"intHomeScore": "2",
+"strAwayTeam": "Swansea City",
+"strHomeTeam": "Wolverhampton Wanderers",
+"strSeason": "2026-2027"
+},
 "x4329-133599-espn-391-2026-12-12": {
 "dateEvent": "2026-12-12",
 "idAwayTeam": "espn-391",
@@ -18695,6 +18911,18 @@
 "strHomeTeam": "West Ham",
 "strSeason": "2026-2027"
 },
+"x4329-133636-espn-381-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-381",
+"idEvent": "x4329-133636-espn-381-2026-12-26",
+"idHomeTeam": "133636",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Norwich City",
+"strHomeTeam": "West Ham",
+"strSeason": "2026-2027"
+},
 "x4329-espn-314-espn-336-2026-12-09": {
 "dateEvent": "2026-12-09",
 "idAwayTeam": "espn-336",
@@ -18716,6 +18944,18 @@
 "intAwayScore": "2",
 "intHomeScore": "2",
 "strAwayTeam": "Norwich City",
+"strHomeTeam": "Lincoln City",
+"strSeason": "2026-2027"
+},
+"x4329-espn-314-espn-383-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-383",
+"idEvent": "x4329-espn-314-espn-383-2026-12-26",
+"idHomeTeam": "espn-314",
+"idLeague": "4329",
+"intAwayScore": "0",
+"intHomeScore": "0",
+"strAwayTeam": "West Bromwich Albion",
 "strHomeTeam": "Lincoln City",
 "strSeason": "2026-2027"
 },
@@ -18767,6 +19007,18 @@
 "strHomeTeam": "Queens Park Rangers",
 "strSeason": "2026-2027"
 },
+"x4329-espn-334-espn-333-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-333",
+"idEvent": "x4329-espn-334-espn-333-2026-12-26",
+"idHomeTeam": "espn-334",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Bristol City",
+"strHomeTeam": "Queens Park Rangers",
+"strSeason": "2026-2027"
+},
 "x4329-espn-334-espn-395-2026-12-12": {
 "dateEvent": "2026-12-12",
 "idAwayTeam": "espn-395",
@@ -18777,6 +19029,18 @@
 "intHomeScore": "3",
 "strAwayTeam": "Watford",
 "strHomeTeam": "Queens Park Rangers",
+"strSeason": "2026-2027"
+},
+"x4329-espn-336-espn-352-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-352",
+"idEvent": "x4329-espn-336-espn-352-2026-12-26",
+"idHomeTeam": "espn-336",
+"idLeague": "4329",
+"intAwayScore": "2",
+"intHomeScore": "1",
+"strAwayTeam": "Wrexham",
+"strHomeTeam": "Stoke City",
 "strSeason": "2026-2027"
 },
 "x4329-espn-336-espn-383-2026-12-12": {
@@ -18803,6 +19067,18 @@
 "strHomeTeam": "Cardiff City",
 "strSeason": "2026-2027"
 },
+"x4329-espn-347-espn-391-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-391",
+"idEvent": "x4329-espn-347-espn-391-2026-12-26",
+"idHomeTeam": "espn-347",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "0",
+"strAwayTeam": "Millwall",
+"strHomeTeam": "Cardiff City",
+"strSeason": "2026-2027"
+},
 "x4329-espn-352-espn-334-2026-12-19": {
 "dateEvent": "2026-12-19",
 "idAwayTeam": "espn-334",
@@ -18825,6 +19101,18 @@
 "intHomeScore": "2",
 "strAwayTeam": "Charlton Athletic",
 "strHomeTeam": "Wrexham",
+"strSeason": "2026-2027"
+},
+"x4329-espn-358-133623-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "133623",
+"idEvent": "x4329-espn-358-133623-2026-12-26",
+"idHomeTeam": "espn-358",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "2",
+"strAwayTeam": "Burnley",
+"strHomeTeam": "Bolton Wanderers",
 "strSeason": "2026-2027"
 },
 "x4329-espn-358-espn-352-2026-12-11": {
@@ -18863,6 +19151,18 @@
 "strHomeTeam": "Blackburn Rovers",
 "strSeason": "2026-2027"
 },
+"x4329-espn-365-espn-392-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-392",
+"idEvent": "x4329-espn-365-espn-392-2026-12-26",
+"idHomeTeam": "espn-365",
+"idLeague": "4329",
+"intAwayScore": "2",
+"intHomeScore": "0",
+"strAwayTeam": "Birmingham City",
+"strHomeTeam": "Blackburn Rovers",
+"strSeason": "2026-2027"
+},
 "x4329-espn-369-espn-385-2026-12-19": {
 "dateEvent": "2026-12-19",
 "idAwayTeam": "espn-385",
@@ -18884,6 +19184,18 @@
 "intAwayScore": "1",
 "intHomeScore": "1",
 "strAwayTeam": "Swansea City",
+"strHomeTeam": "Charlton Athletic",
+"strSeason": "2026-2027"
+},
+"x4329-espn-372-espn-376-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-376",
+"idEvent": "x4329-espn-372-espn-376-2026-12-26",
+"idHomeTeam": "espn-372",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "2",
+"strAwayTeam": "Southampton",
 "strHomeTeam": "Charlton Athletic",
 "strSeason": "2026-2027"
 },
@@ -18983,6 +19295,18 @@
 "strHomeTeam": "Portsmouth",
 "strSeason": "2026-2027"
 },
+"x4329-espn-385-espn-395-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-395",
+"idEvent": "x4329-espn-385-espn-395-2026-12-26",
+"idHomeTeam": "espn-385",
+"idLeague": "4329",
+"intAwayScore": "4",
+"intHomeScore": "4",
+"strAwayTeam": "Watford",
+"strHomeTeam": "Portsmouth",
+"strSeason": "2026-2027"
+},
 "x4329-espn-391-espn-372-2026-12-19": {
 "dateEvent": "2026-12-19",
 "idAwayTeam": "espn-372",
@@ -19043,6 +19367,18 @@
 "strHomeTeam": "Preston North End",
 "strSeason": "2026-2027"
 },
+"x4329-espn-394-espn-374-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-374",
+"idEvent": "x4329-espn-394-espn-374-2026-12-26",
+"idHomeTeam": "espn-394",
+"idLeague": "4329",
+"intAwayScore": "1",
+"intHomeScore": "1",
+"strAwayTeam": "Derby County",
+"strHomeTeam": "Preston North End",
+"strSeason": "2026-2027"
+},
 "x4329-espn-394-espn-385-2026-12-09": {
 "dateEvent": "2026-12-09",
 "idAwayTeam": "espn-385",
@@ -19076,6 +19412,18 @@
 "intAwayScore": "0",
 "intHomeScore": "3",
 "strAwayTeam": "Burnley",
+"strHomeTeam": "Sheffield United",
+"strSeason": "2026-2027"
+},
+"x4329-espn-398-espn-369-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-369",
+"idEvent": "x4329-espn-398-espn-369-2026-12-26",
+"idHomeTeam": "espn-398",
+"idLeague": "4329",
+"intAwayScore": "0",
+"intHomeScore": "1",
+"strAwayTeam": "Middlesbrough",
 "strHomeTeam": "Sheffield United",
 "strSeason": "2026-2027"
 },
@@ -19161,6 +19509,18 @@
 "intHomeScore": "0",
 "strAwayTeam": "Melbourne Victory",
 "strHomeTeam": "Melbourne City FC",
+"strSeason": "2026-2027"
+},
+"x4356-espn-13696-espn-5323-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-5323",
+"idEvent": "x4356-espn-13696-espn-5323-2026-12-26",
+"idHomeTeam": "espn-13696",
+"idLeague": "4356",
+"intAwayScore": "2",
+"intHomeScore": "4",
+"strAwayTeam": "Newcastle Jets",
+"strHomeTeam": "Western Sydney Wanderers FC",
 "strSeason": "2026-2027"
 },
 "x4356-espn-13696-espn-8352-2026-12-13": {
@@ -19640,6 +20000,18 @@
 "intAwayScore": "3",
 "intHomeScore": "4",
 "strAwayTeam": "Empoli",
+"strHomeTeam": "US Avellino",
+"strSeason": "2026-2027"
+},
+"x4394-espn-4055-espn-3975-2026-12-26": {
+"dateEvent": "2026-12-26",
+"idAwayTeam": "espn-3975",
+"idEvent": "x4394-espn-4055-espn-3975-2026-12-26",
+"idHomeTeam": "espn-4055",
+"idLeague": "4394",
+"intAwayScore": "0",
+"intHomeScore": "6",
+"strAwayTeam": "Juve Stabia",
 "strHomeTeam": "US Avellino",
 "strSeason": "2026-2027"
 },

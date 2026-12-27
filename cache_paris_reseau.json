@@ -3704,8 +3704,8 @@
    1.53
   ],
   "mise": 0.2128,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2128
  },
  {
   "idEvent": "2494167",
@@ -3722,8 +3722,8 @@
    1.15
   ],
   "mise": 0.1923,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1923
  },
  {
   "idEvent": "2494525",
@@ -3740,6 +3740,60 @@
    2.03
   ],
   "mise": 0.1389,
+  "statut": "perdu",
+  "gain": -0.1389
+ },
+ {
+  "idEvent": "2496832",
+  "date": "2026-12-27",
+  "ligue": "Pro League",
+  "equipeDomicile": "Genk",
+  "equipeExterieur": "Lommel",
+  "issue": "exterieure",
+  "coteBookmaker": 5.6,
+  "bookmaker": "Winamax",
+  "coteModele": 4.57,
+  "butsAttendus": [
+   1.8,
+   1.05
+  ],
+  "mise": 0.1786,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494165",
+  "date": "2026-12-27",
+  "ligue": "Premier League",
+  "equipeDomicile": "Crystal Palace",
+  "equipeExterieur": "Arsenal",
+  "issue": "domicile",
+  "coteBookmaker": 6.25,
+  "bookmaker": "Winamax",
+  "coteModele": 4.51,
+  "butsAttendus": [
+   1.07,
+   1.82
+  ],
+  "mise": 0.16,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494169",
+  "date": "2026-12-27",
+  "ligue": "Premier League",
+  "equipeDomicile": "Coventry City",
+  "equipeExterieur": "Chelsea",
+  "issue": "domicile",
+  "coteBookmaker": 4.4,
+  "bookmaker": "Winamax",
+  "coteModele": 2.94,
+  "butsAttendus": [
+   1.43,
+   1.61
+  ],
+  "mise": 0.2273,
   "statut": "en_attente",
   "gain": null
  }

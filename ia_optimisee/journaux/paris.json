@@ -296,6 +296,21 @@
   "coteModele": 4.82,
   "probaModele": 0.2074,
   "mise": 0.1923,
+  "statut": "perdu",
+  "gain": -0.1923
+ },
+ {
+  "idEvent": "2496832",
+  "date": "2026-12-27",
+  "ligue": "Pro League",
+  "equipeDomicile": "Genk",
+  "equipeExterieur": "Lommel",
+  "issue": "exterieure",
+  "coteBookmaker": 5.6,
+  "bookmaker": "Winamax",
+  "coteModele": 5.0,
+  "probaModele": 0.1999,
+  "mise": 0.1786,
   "statut": "en_attente",
   "gain": null
  }
