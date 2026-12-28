@@ -3758,8 +3758,8 @@
    1.05
   ],
   "mise": 0.1786,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "gagne",
+  "gain": 0.8216
  },
  {
   "idEvent": "2494165",
@@ -3776,8 +3776,8 @@
    1.82
   ],
   "mise": 0.16,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.16
  },
  {
   "idEvent": "2494169",
@@ -3794,6 +3794,24 @@
    1.61
   ],
   "mise": 0.2273,
+  "statut": "perdu",
+  "gain": -0.2273
+ },
+ {
+  "idEvent": "2514070",
+  "date": "2026-12-28",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Porto",
+  "equipeExterieur": "Nacional de Madeira",
+  "issue": "exterieure",
+  "coteBookmaker": 13.5,
+  "bookmaker": "Winamax",
+  "coteModele": 6.62,
+  "butsAttendus": [
+   2.15,
+   0.92
+  ],
+  "mise": 0.0741,
   "statut": "en_attente",
   "gain": null
  }
