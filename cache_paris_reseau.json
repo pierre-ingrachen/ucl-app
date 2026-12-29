@@ -3812,6 +3812,24 @@
    0.92
   ],
   "mise": 0.0741,
+  "statut": "perdu",
+  "gain": -0.0741
+ },
+ {
+  "idEvent": "2494177",
+  "date": "2026-12-29",
+  "ligue": "Premier League",
+  "equipeDomicile": "Hull City",
+  "equipeExterieur": "Leeds United",
+  "issue": "domicile",
+  "coteBookmaker": 4.1,
+  "bookmaker": "Winamax",
+  "coteModele": 2.52,
+  "butsAttendus": [
+   1.44,
+   1.33
+  ],
+  "mise": 0.2439,
   "statut": "en_attente",
   "gain": null
  }
