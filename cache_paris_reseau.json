@@ -3830,6 +3830,114 @@
    1.33
   ],
   "mise": 0.2439,
+  "statut": "perdu",
+  "gain": -0.2439
+ },
+ {
+  "idEvent": "2494170",
+  "date": "2026-12-30",
+  "ligue": "Premier League",
+  "equipeDomicile": "Manchester United",
+  "equipeExterieur": "Sunderland",
+  "issue": "exterieure",
+  "coteBookmaker": 4.9,
+  "bookmaker": "Winamax",
+  "coteModele": 3.13,
+  "butsAttendus": [
+   1.51,
+   1.27
+  ],
+  "mise": 0.2041,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494172",
+  "date": "2026-12-30",
+  "ligue": "Premier League",
+  "equipeDomicile": "Fulham",
+  "equipeExterieur": "Arsenal",
+  "issue": "domicile",
+  "coteBookmaker": 5.9,
+  "bookmaker": "Winamax",
+  "coteModele": 4.43,
+  "butsAttendus": [
+   1.04,
+   1.74
+  ],
+  "mise": 0.1695,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494530",
+  "date": "2026-12-30",
+  "ligue": "Premiership",
+  "equipeDomicile": "Hibernian",
+  "equipeExterieur": "St Mirren",
+  "issue": "exterieure",
+  "coteBookmaker": 4.2,
+  "bookmaker": "Unibet",
+  "coteModele": 2.93,
+  "butsAttendus": [
+   1.39,
+   1.27
+  ],
+  "mise": 0.2381,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494533",
+  "date": "2026-12-30",
+  "ligue": "Premiership",
+  "equipeDomicile": "Rangers",
+  "equipeExterieur": "Dundee",
+  "issue": "exterieure",
+  "coteBookmaker": 12.0,
+  "bookmaker": "Unibet",
+  "coteModele": 7.99,
+  "butsAttendus": [
+   2.5,
+   0.96
+  ],
+  "mise": 0.0833,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494534",
+  "date": "2026-12-30",
+  "ligue": "Premiership",
+  "equipeDomicile": "St Johnstone",
+  "equipeExterieur": "Heart of Midlothian",
+  "issue": "domicile",
+  "coteBookmaker": 4.6,
+  "bookmaker": "Unibet",
+  "coteModele": 3.67,
+  "butsAttendus": [
+   1.35,
+   1.9
+  ],
+  "mise": 0.2174,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494535",
+  "date": "2026-12-30",
+  "ligue": "Premiership",
+  "equipeDomicile": "Dundee United",
+  "equipeExterieur": "Celtic",
+  "issue": "domicile",
+  "coteBookmaker": 4.7,
+  "bookmaker": "Unibet",
+  "coteModele": 3.6,
+  "butsAttendus": [
+   1.19,
+   1.64
+  ],
+  "mise": 0.2128,
   "statut": "en_attente",
   "gain": null
  }
