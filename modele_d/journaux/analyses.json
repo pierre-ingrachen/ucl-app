@@ -14289,7 +14289,7 @@
    3.15,
    2.4
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494170": {
   "date": "2026-12-30",
@@ -14307,7 +14307,7 @@
    4.3,
    4.9
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494171": {
   "date": "2026-12-30",
@@ -14325,7 +14325,7 @@
    3.45,
    3.15
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494172": {
   "date": "2026-12-30",
@@ -14343,7 +14343,7 @@
    4.4,
    1.45
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494175": {
   "date": "2026-12-30",
@@ -14361,7 +14361,7 @@
    3.75,
    1.92
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494176": {
   "date": "2026-12-30",
@@ -14379,7 +14379,7 @@
    4.3,
    1.56
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494178": {
   "date": "2026-12-30",
@@ -14397,7 +14397,7 @@
    3.8,
    2.3
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494179": {
   "date": "2026-12-30",
@@ -14415,7 +14415,7 @@
    3.95,
    1.72
   ],
-  "resultat": null
+  "resultat": "exterieure"
  },
  "2494530": {
   "date": "2026-12-30",
@@ -14433,7 +14433,7 @@
    3.7,
    4.2
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494531": {
   "date": "2026-12-30",
@@ -14451,7 +14451,7 @@
    3.4,
    2.9
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494532": {
   "date": "2026-12-30",
@@ -14469,7 +14469,7 @@
    3.4,
    2.9
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494533": {
   "date": "2026-12-30",
@@ -14487,7 +14487,7 @@
    6.8,
    12.0
   ],
-  "resultat": null
+  "resultat": "domicile"
  },
  "2494534": {
   "date": "2026-12-30",
@@ -14505,7 +14505,7 @@
    4.0,
    1.44
   ],
-  "resultat": null
+  "resultat": "nul"
  },
  "2494535": {
   "date": "2026-12-30",
@@ -14523,6 +14523,6 @@
    4.4,
    1.38
   ],
-  "resultat": null
+  "resultat": "exterieure"
  }
 }

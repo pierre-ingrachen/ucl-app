@@ -3848,8 +3848,8 @@
    1.27
   ],
   "mise": 0.2041,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2041
  },
  {
   "idEvent": "2494172",
@@ -3866,8 +3866,8 @@
    1.74
   ],
   "mise": 0.1695,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.1695
  },
  {
   "idEvent": "2494530",
@@ -3884,8 +3884,8 @@
    1.27
   ],
   "mise": 0.2381,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2381
  },
  {
   "idEvent": "2494533",
@@ -3902,8 +3902,8 @@
    0.96
   ],
   "mise": 0.0833,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.0833
  },
  {
   "idEvent": "2494534",
@@ -3920,8 +3920,8 @@
    1.9
   ],
   "mise": 0.2174,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2174
  },
  {
   "idEvent": "2494535",
@@ -3938,7 +3938,7 @@
    1.64
   ],
   "mise": 0.2128,
-  "statut": "en_attente",
-  "gain": null
+  "statut": "perdu",
+  "gain": -0.2128
  }
 ]
