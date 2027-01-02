@@ -3940,5 +3940,113 @@
   "mise": 0.2128,
   "statut": "perdu",
   "gain": -0.2128
+ },
+ {
+  "idEvent": "2514081",
+  "date": "2027-01-02",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Sporting CP",
+  "equipeExterieur": "Santa Clara",
+  "issue": "exterieure",
+  "coteBookmaker": 7.0,
+  "bookmaker": "Winamax",
+  "coteModele": 3.96,
+  "butsAttendus": [
+   1.69,
+   1.12
+  ],
+  "mise": 0.1429,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494181",
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Liverpool",
+  "equipeExterieur": "Coventry City",
+  "issue": "exterieure",
+  "coteBookmaker": 9.0,
+  "bookmaker": "Winamax",
+  "coteModele": 6.7,
+  "butsAttendus": [
+   2.18,
+   0.93
+  ],
+  "mise": 0.1111,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2494182",
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Arsenal",
+  "equipeExterieur": "Ipswich Town",
+  "issue": "exterieure",
+  "coteBookmaker": 14.0,
+  "bookmaker": "Winamax",
+  "coteModele": 7.45,
+  "butsAttendus": [
+   2.26,
+   0.9
+  ],
+  "mise": 0.0714,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2489590",
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Toulouse",
+  "equipeExterieur": "Angers",
+  "issue": "exterieure",
+  "coteBookmaker": 5.7,
+  "bookmaker": "Winamax",
+  "coteModele": 4.69,
+  "butsAttendus": [
+   1.74,
+   0.98
+  ],
+  "mise": 0.1754,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506343",
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Espanyol",
+  "equipeExterieur": "Barcelona",
+  "issue": "domicile",
+  "coteBookmaker": 12.5,
+  "bookmaker": "Winamax",
+  "coteModele": 5.07,
+  "butsAttendus": [
+   1.11,
+   2.07
+  ],
+  "mise": 0.08,
+  "statut": "en_attente",
+  "gain": null
+ },
+ {
+  "idEvent": "2506347",
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Rayo Vallecano",
+  "equipeExterieur": "Atlético Madrid",
+  "issue": "domicile",
+  "coteBookmaker": 4.5,
+  "bookmaker": "Winamax",
+  "coteModele": 3.51,
+  "butsAttendus": [
+   1.23,
+   1.66
+  ],
+  "mise": 0.2222,
+  "statut": "en_attente",
+  "gain": null
  }
 ]

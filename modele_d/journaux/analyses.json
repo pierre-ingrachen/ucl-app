@@ -14541,6 +14541,474 @@
    3.6,
    4.4
   ],
+  "resultat": "domicile"
+ },
+ "2514081": {
+  "date": "2027-01-02",
+  "ligue": "Primeira Liga",
+  "equipeDomicile": "Sporting CP",
+  "equipeExterieur": "Santa Clara",
+  "probas": [
+   0.6933,
+   0.1908,
+   0.1159
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.32,
+   4.9,
+   7.0
+  ],
+  "resultat": null
+ },
+ "2494180": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Bournemouth",
+  "equipeExterieur": "Aston Villa",
+  "probas": [
+   0.4007,
+   0.2652,
+   0.3341
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.15,
+   3.65,
+   2.7
+  ],
+  "resultat": null
+ },
+ "2494181": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Liverpool",
+  "equipeExterieur": "Coventry City",
+  "probas": [
+   0.7478,
+   0.1609,
+   0.0913
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.23,
+   6.5,
+   9.0
+  ],
+  "resultat": null
+ },
+ "2494182": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Arsenal",
+  "equipeExterieur": "Ipswich Town",
+  "probas": [
+   0.8309,
+   0.1105,
+   0.0586
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.15,
+   8.0,
+   14.0
+  ],
+  "resultat": null
+ },
+ "2494185": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brighton and Hove Albion",
+  "equipeExterieur": "Manchester United",
+  "probas": [
+   0.5835,
+   0.2295,
+   0.187
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.78,
+   4.0,
+   3.45
+  ],
+  "resultat": null
+ },
+ "2494186": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Brentford",
+  "equipeExterieur": "Crystal Palace",
+  "probas": [
+   0.6434,
+   0.2018,
+   0.1548
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.58,
+   4.3,
+   4.5
+  ],
+  "resultat": null
+ },
+ "2494188": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Nottingham Forest",
+  "equipeExterieur": "Fulham",
+  "probas": [
+   0.4735,
+   0.2731,
+   0.2534
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.84,
+   3.65,
+   3.9
+  ],
+  "resultat": null
+ },
+ "2494189": {
+  "date": "2027-01-02",
+  "ligue": "Premier League",
+  "equipeDomicile": "Sunderland",
+  "equipeExterieur": "Hull City",
+  "probas": [
+   0.3643,
+   0.2828,
+   0.3529
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.96,
+   3.35,
+   3.8
+  ],
+  "resultat": null
+ },
+ "2489589": {
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Monaco",
+  "equipeExterieur": "Nice",
+  "probas": [
+   0.5168,
+   0.2451,
+   0.2381
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.88,
+   3.7,
+   3.55
+  ],
+  "resultat": null
+ },
+ "2489590": {
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Toulouse",
+  "equipeExterieur": "Angers",
+  "probas": [
+   0.5905,
+   0.2299,
+   0.1795
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.48,
+   4.7,
+   5.7
+  ],
+  "resultat": null
+ },
+ "2489591": {
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Lorient",
+  "equipeExterieur": "Auxerre",
+  "probas": [
+   0.5337,
+   0.2555,
+   0.2108
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.64,
+   3.9,
+   5.1
+  ],
+  "resultat": null
+ },
+ "2489592": {
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Brest",
+  "equipeExterieur": "Marseille",
+  "probas": [
+   0.325,
+   0.2723,
+   0.4028
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.6,
+   3.65,
+   2.35
+  ],
+  "resultat": null
+ },
+ "2489593": {
+  "date": "2027-01-02",
+  "ligue": "Ligue 1",
+  "equipeDomicile": "Troyes",
+  "equipeExterieur": "Rennes",
+  "probas": [
+   0.2398,
+   0.2372,
+   0.523
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.3,
+   3.85,
+   1.9
+  ],
+  "resultat": null
+ },
+ "2506342": {
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Levante",
+  "equipeExterieur": "Valencia",
+  "probas": [
+   0.3751,
+   0.2859,
+   0.339
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.5,
+   3.3,
+   2.6
+  ],
+  "resultat": null
+ },
+ "2506343": {
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Espanyol",
+  "equipeExterieur": "Barcelona",
+  "probas": [
+   0.1153,
+   0.1605,
+   0.7242
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   12.5,
+   8.0,
+   1.15
+  ],
+  "resultat": null
+ },
+ "2506346": {
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Real Sociedad",
+  "equipeExterieur": "Osasuna",
+  "probas": [
+   0.4904,
+   0.2651,
+   0.2446
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.58,
+   4.3,
+   4.5
+  ],
+  "resultat": null
+ },
+ "2506347": {
+  "date": "2027-01-02",
+  "ligue": "La Liga",
+  "equipeDomicile": "Rayo Vallecano",
+  "equipeExterieur": "Atlético Madrid",
+  "probas": [
+   0.2334,
+   0.2557,
+   0.5108
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   4.5,
+   3.95,
+   1.64
+  ],
+  "resultat": null
+ },
+ "2482298": {
+  "date": "2027-01-02",
+  "ligue": "Serie A",
+  "equipeDomicile": "Cagliari",
+  "equipeExterieur": "Genoa",
+  "probas": [
+   0.3996,
+   0.3015,
+   0.2989
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.65,
+   3.0,
+   2.8
+  ],
+  "resultat": null
+ },
+ "2482300": {
+  "date": "2027-01-02",
+  "ligue": "Serie A",
+  "equipeDomicile": "Roma",
+  "equipeExterieur": "Frosinone",
+  "probas": [
+   0.6996,
+   0.1658,
+   0.1345
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   1.41,
+   5.6,
+   4.6
+  ],
+  "resultat": null
+ },
+ "2482302": {
+  "date": "2027-01-02",
+  "ligue": "Serie A",
+  "equipeDomicile": "Fiorentina",
+  "equipeExterieur": "Lazio",
+  "probas": [
+   0.1893,
+   0.216,
+   0.5948
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   3.35,
+   3.9,
+   1.88
+  ],
+  "resultat": null
+ },
+ "2482303": {
+  "date": "2027-01-02",
+  "ligue": "Serie A",
+  "equipeDomicile": "Torino",
+  "equipeExterieur": "Venezia",
+  "probas": [
+   0.5309,
+   0.2681,
+   0.201
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   2.2,
+   3.25,
+   3.15
+  ],
+  "resultat": null
+ },
+ "2482307": {
+  "date": "2027-01-02",
+  "ligue": "Serie A",
+  "equipeDomicile": "Monza",
+  "equipeExterieur": "AC Milan",
+  "probas": [
+   0.1781,
+   0.2365,
+   0.5854
+  ],
+  "bookmaker": "Winamax",
+  "cotes": [
+   4.1,
+   3.8,
+   1.74
+  ],
+  "resultat": null
+ },
+ "2494537": {
+  "date": "2027-01-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Dundee",
+  "equipeExterieur": "Dundee United",
+  "probas": [
+   0.3567,
+   0.2797,
+   0.3636
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   2.75,
+   3.4,
+   2.0
+  ],
+  "resultat": null
+ },
+ "2494538": {
+  "date": "2027-01-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Heart of Midlothian",
+  "equipeExterieur": "Kilmarnock",
+  "probas": [
+   0.7349,
+   0.1642,
+   0.1009
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.24,
+   5.0,
+   6.5
+  ],
+  "resultat": null
+ },
+ "2494539": {
+  "date": "2027-01-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Motherwell",
+  "equipeExterieur": "St Johnstone",
+  "probas": [
+   0.507,
+   0.2604,
+   0.2326
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   1.8,
+   3.3,
+   3.3
+  ],
+  "resultat": null
+ },
+ "2494541": {
+  "date": "2027-01-02",
+  "ligue": "Premiership",
+  "equipeDomicile": "Falkirk",
+  "equipeExterieur": "Hibernian",
+  "probas": [
+   0.4349,
+   0.2724,
+   0.2927
+  ],
+  "bookmaker": "Unibet",
+  "cotes": [
+   2.9,
+   3.2,
+   1.98
+  ],
   "resultat": null
  }
 }
